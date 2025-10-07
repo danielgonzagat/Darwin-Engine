@@ -1,0 +1,88 @@
+✓ Incompletude Infinita carregada automaticamente
+INFO:emergence_runner_storm:=== EMERGENCE BLOCK RUNNER - MUTATION STORM ===
+INFO:core.darwin_evolution_system_FIXED:   🧠 Meta-Cognition Engine initialized
+INFO:core.darwin_evolution_system_FIXED:   🔗 Dynamic Synapse Engine initialized
+INFO:core.auto_calibration_engine:   📏 Registered parameter: novelty_weight = 0.2 [0.0, 0.5]
+INFO:core.darwin_evolution_system_FIXED:   🎛️  Auto-Calibration Engine initialized
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:🧬 DARWIN EVOLUTION SYSTEM - VERSÃO CORRIGIDA
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:
+✅ CORREÇÕES APLICADAS:
+INFO:core.darwin_evolution_system_FIXED:  1. Treino real de modelos
+INFO:core.darwin_evolution_system_FIXED:  2. População 100, Gerações 100
+INFO:core.darwin_evolution_system_FIXED:  3. Paralelização (8 CPUs)
+INFO:core.darwin_evolution_system_FIXED:  4. Elitismo garantido
+INFO:core.darwin_evolution_system_FIXED:  5. Crossover de ponto único
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 1.2: Parallel workers: 46 (enabled)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 1.3: NoveltyArchiveSOTA (scipy-accelerated k-NN)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 2.1: Auto-Architecture (NEAT-style topology evolution)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 2.2: Meta-Cognition (self-reflection engine)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 3.1: Dynamic Synapses (real-time connection adjustment)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 3.2: Curiosity Engine (active novelty seeking)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 3.3: Infinite Loop (24/7 self-sustaining evolution)
+INFO:core.darwin_evolution_system_FIXED:  ✅ FASE 3.4: Auto-Calibration (automatic hyper-tuning)
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+WARNING:core.darwin_evolution_system_FIXED:⚠️  Possible incompletude hooks detected (user/sitecustomize or patched autograd). Run with PYTHONNOUSERSITE=1 for clean runs.
+INFO:emergence_runner_storm:[BLOCK] MNIST: gens=100, pop=30, MUTATION STORM 🔥
+INFO:core.darwin_evolution_system_FIXED:
+================================================================================
+INFO:core.darwin_evolution_system_FIXED:🎯 EVOLUÇÃO: MNIST CLASSIFIER (VERSÃO CORRIGIDA)
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:População: 30 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:Gerações: 100 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:
+🧬 Geração 1/100
+INFO:core.darwin_evolution_system_FIXED:   🚀 Parallel evaluation (46 workers)...
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+✓ Incompletude Infinita carregada automaticamente
+WARNING:core.darwin_evolution_system_FIXED:   ⚠️ Parallel eval failed: , falling back to sequential
+INFO:core.darwin_evolution_system_FIXED:   Progresso: 0/30
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

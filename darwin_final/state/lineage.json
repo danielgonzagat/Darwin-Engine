@@ -1,0 +1,29 @@
+{
+  "neuron_id": "n17585115122887",
+  "birth_time": "2025-09-22T03:25:12.476653",
+  "age": 1,
+  "architecture": {
+    "input_dim": 16,
+    "width": 10,
+    "activation": "silu",
+    "is_deeper": false,
+    "total_params": 181
+  },
+  "evolution": {
+    "total_mutations": 1,
+    "survival_rounds": 1,
+    "consciousness_score": 0.23584238743643157,
+    "structural_edits": 0
+  },
+  "performance": {
+    "last_train_loss": 1.4603028297424316,
+    "last_ssl_loss": 0.0803847461938858,
+    "robustness": 0.9889492495762106,
+    "autonomous_steps": 90
+  },
+  "width": 10,
+  "act": "silu",
+  "last_loss": 1.4603028297424316,
+  "total_mutations": 1,
+  "consciousness_score": 0.7272727272727274
+}

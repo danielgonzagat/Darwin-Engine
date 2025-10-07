@@ -1,0 +1,19 @@
+{
+  "paths": {
+    "worm_log": "/root/darwin_test/worm_promote.log",
+    "manifest": "/root/darwin_test/manifest_promote.json",
+    "heritage_dir": "/root/darwin_test/heritage",
+    "agents_dir": "/root/darwin_test/agents",
+    "teis_worm_log": "/root/darwin_test/teis_worm_fake.log"
+  },
+  "thresholds": {
+    "delta_linf_min": 0.0,
+    "caos_ratio_min": 0.90,
+    "I_min": 0.0,
+    "P_min": 0.0,
+    "novelty_min": 0.0
+  },
+  "births": { "deaths_per_birth": 2 },
+  "metrics": { "port": 9193 },
+  "operational": { "interval_seconds": 1, "dry_run": false, "fail_closed": true, "max_agents": 16, "seed": 7 }
+}

@@ -1,0 +1,13 @@
+{
+  "agents": [
+    {
+      "id": "agent_0",
+      "born_ts": 1758501012.9495106,
+      "meta": {
+        "origin": "bootstrap"
+      }
+    }
+  ],
+  "next_id": 1,
+  "death_counter": 0
+}

@@ -1,0 +1,106 @@
+{
+  "survivors": [
+    {
+      "neuron_id": "n17585114539195",
+      "round": 1758511453,
+      "snapshot": {
+        "neuron_id": "n17585114539195",
+        "birth_time": "2025-09-22T03:24:13.064639",
+        "age": 1,
+        "architecture": {
+          "input_dim": 16,
+          "width": 7,
+          "activation": "silu",
+          "is_deeper": false,
+          "total_params": 127
+        },
+        "evolution": {
+          "total_mutations": 1,
+          "survival_rounds": 1,
+          "consciousness_score": 0.21692312138196418,
+          "structural_edits": 1
+        },
+        "performance": {
+          "last_train_loss": 1.5097010135650635,
+          "last_ssl_loss": 0.14091716706752777,
+          "robustness": 0.9878208092130945,
+          "autonomous_steps": 90
+        },
+        "width": 7,
+        "act": "silu",
+        "last_loss": 1.5097010135650635,
+        "total_mutations": 1,
+        "consciousness_score": 0.8484848484848486
+      },
+      "timestamp": "2025-09-22T03:24:14.252635Z"
+    },
+    {
+      "neuron_id": "n17585115049864",
+      "round": 1758511504,
+      "snapshot": {
+        "neuron_id": "n17585115049864",
+        "birth_time": "2025-09-22T03:25:04.827705",
+        "age": 1,
+        "architecture": {
+          "input_dim": 16,
+          "width": 8,
+          "activation": "silu",
+          "is_deeper": false,
+          "total_params": 145
+        },
+        "evolution": {
+          "total_mutations": 1,
+          "survival_rounds": 1,
+          "consciousness_score": 0.22239225005181365,
+          "structural_edits": 1
+        },
+        "performance": {
+          "last_train_loss": 1.2151881456375122,
+          "last_ssl_loss": 0.1176200658082962,
+          "robustness": 0.9826150003454244,
+          "autonomous_steps": 90
+        },
+        "width": 8,
+        "act": "silu",
+        "last_loss": 1.2151881456375122,
+        "total_mutations": 1,
+        "consciousness_score": 0.8484848484848486
+      },
+      "timestamp": "2025-09-22T03:25:06.068037Z"
+    },
+    {
+      "neuron_id": "n17585115122887",
+      "round": 1758511512,
+      "snapshot": {
+        "neuron_id": "n17585115122887",
+        "birth_time": "2025-09-22T03:25:12.476653",
+        "age": 1,
+        "architecture": {
+          "input_dim": 16,
+          "width": 10,
+          "activation": "silu",
+          "is_deeper": false,
+          "total_params": 181
+        },
+        "evolution": {
+          "total_mutations": 1,
+          "survival_rounds": 1,
+          "consciousness_score": 0.23584238743643157,
+          "structural_edits": 0
+        },
+        "performance": {
+          "last_train_loss": 1.4603028297424316,
+          "last_ssl_loss": 0.0803847461938858,
+          "robustness": 0.9889492495762106,
+          "autonomous_steps": 90
+        },
+        "width": 10,
+        "act": "silu",
+        "last_loss": 1.4603028297424316,
+        "total_mutations": 1,
+        "consciousness_score": 0.7272727272727274
+      },
+      "timestamp": "2025-09-22T03:25:13.686151Z"
+    }
+  ]
+}

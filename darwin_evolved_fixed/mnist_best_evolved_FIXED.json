@@ -1,0 +1,14 @@
+{
+  "genome": {
+    "hidden_size": 512,
+    "learning_rate": 0.0013142640533296507,
+    "batch_size": 64,
+    "dropout": 0.1370883222262252,
+    "num_layers": 2,
+    "activation": "relu",
+    "n_epochs": 2
+  },
+  "fitness": 0.4361419425093495,
+  "generations": 1,
+  "population_size": 3
+}

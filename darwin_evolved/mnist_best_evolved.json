@@ -1,0 +1,11 @@
+{
+  "genome": {
+    "hidden_size": 64,
+    "learning_rate": 0.001775670886400815,
+    "batch_size": 128,
+    "dropout": 0.3184026397420491,
+    "num_layers": 2
+  },
+  "fitness": 0.158495,
+  "generations": 10
+}

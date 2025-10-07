@@ -1,0 +1,8 @@
+✓ Incompletude Infinita carregada automaticamente
+/usr/lib/python3.10/http/server.py:421: RuntimeWarning: coroutine 'Handler.do_GET' was never awaited
+  method()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+207.90.244.21 - - [05/Oct/2025 15:39:16] code 400, message Bad HTTP/0.9 request type ('\\x00\\x00\\x00\\x1a\\x00\\x03\\x00\\x00\\x00\\x00\\x00\\x01\\x00')
+207.90.244.21 - - [05/Oct/2025 15:39:16] "\x00\x00\x00\x1a\x00\x03\x00\x00\x00\x00\x00\x01\x00\x0ckafka-python\x00\x00\x00\x00" 400 -
+143.110.239.2 - - [05/Oct/2025 15:40:13] code 400, message Bad HTTP/0.9 request type ('\\x00\\x00\\x00\\x1a\\x00\\x03\\x00\\x00\\x00\\x00\\x00\\x01\\x00')
+143.110.239.2 - - [05/Oct/2025 15:40:13] "\x00\x00\x00\x1a\x00\x03\x00\x00\x00\x00\x00\x01\x00\x0ckafka-python\x00\x00\x00\x00" 400 -

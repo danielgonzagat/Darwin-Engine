@@ -1,0 +1,1088 @@
+[2025-10-05 20:24:41] ═══════════════════════════════════════════════════════════
+[2025-10-05 20:24:41] 🧬 DARWIN CONTINUITY GUARDIAN INICIADO
+[2025-10-05 20:24:41] ═══════════════════════════════════════════════════════════
+[2025-10-05 20:24:41] ✅ Darwin rodando normalmente
+[2025-10-05 20:29:43] ✅ Darwin rodando normalmente
+[2025-10-05 20:34:45] ✅ Darwin rodando normalmente
+[2025-10-05 20:39:44] ✅ Darwin rodando normalmente
+[2025-10-05 20:44:14] ✅ Darwin rodando normalmente
+[2025-10-05 20:49:18] ✅ Darwin rodando normalmente
+[2025-10-05 20:54:14] ✅ Darwin rodando normalmente
+[2025-10-05 20:59:16] ✅ Darwin rodando normalmente
+[2025-10-05 21:04:02] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-05 21:04:12] ✅ Darwin REINICIADO com sucesso
+[2025-10-05 21:09:37] ✅ Darwin rodando normalmente
+[2025-10-05 21:14:45] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 52: 3844445 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-05 21:19:26] ✅ Darwin rodando normalmente
+[2025-10-05 21:23:59] ✅ Darwin rodando normalmente
+[2025-10-05 21:28:31] ✅ Darwin rodando normalmente
+[2025-10-05 21:33:29] ✅ Darwin rodando normalmente
+[2025-10-05 21:38:50] ✅ Darwin rodando normalmente
+[2025-10-05 21:44:17] ✅ Darwin rodando normalmente
+[2025-10-05 21:48:48] ✅ Darwin rodando normalmente
+[2025-10-05 21:53:47] ✅ Darwin rodando normalmente
+[2025-10-05 21:58:21] ✅ Darwin rodando normalmente
+[2025-10-05 22:03:38] ✅ Darwin rodando normalmente
+[2025-10-05 22:08:32] ✅ Darwin rodando normalmente
+[2025-10-05 22:13:14] ✅ Darwin rodando normalmente
+[2025-10-05 22:18:05] ✅ Darwin rodando normalmente
+[2025-10-05 22:23:13] ✅ Darwin rodando normalmente
+[2025-10-05 22:28:14] ✅ Darwin rodando normalmente
+[2025-10-05 22:33:42] ✅ Darwin rodando normalmente
+[2025-10-05 22:38:24] ✅ Darwin rodando normalmente
+[2025-10-05 22:43:54] ✅ Darwin rodando normalmente
+[2025-10-05 22:49:01] ✅ Darwin rodando normalmente
+[2025-10-05 22:53:36] ✅ Darwin rodando normalmente
+[2025-10-05 22:58:46] ✅ Darwin rodando normalmente
+[2025-10-05 23:04:14] ✅ Darwin rodando normalmente
+[2025-10-05 23:08:52] ✅ Darwin rodando normalmente
+[2025-10-05 23:13:49] ✅ Darwin rodando normalmente
+[2025-10-05 23:18:24] ✅ Darwin rodando normalmente
+[2025-10-05 23:23:23] ✅ Darwin rodando normalmente
+[2025-10-05 23:28:49] ✅ Darwin rodando normalmente
+[2025-10-05 23:33:30] ✅ Darwin rodando normalmente
+[2025-10-05 23:38:33] ✅ Darwin rodando normalmente
+[2025-10-05 23:43:22] ✅ Darwin rodando normalmente
+[2025-10-05 23:48:36] ✅ Darwin rodando normalmente
+[2025-10-05 23:53:22] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-05 23:53:32] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 1290050 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-05 23:58:46] ✅ Darwin rodando normalmente
+[2025-10-06 00:03:59] ✅ Darwin rodando normalmente
+[2025-10-06 00:09:04] ✅ Darwin rodando normalmente
+[2025-10-06 00:13:48] ✅ Darwin rodando normalmente
+[2025-10-06 00:18:32] ✅ Darwin rodando normalmente
+[2025-10-06 00:23:54] ✅ Darwin rodando normalmente
+[2025-10-06 00:28:32] ✅ Darwin rodando normalmente
+[2025-10-06 00:33:53] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 00:34:03] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 1453560 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 00:39:17] ✅ Darwin rodando normalmente
+[2025-10-06 00:44:05] ✅ Darwin rodando normalmente
+[2025-10-06 00:49:04] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 00:49:14] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 1514045 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 00:54:39] ✅ Darwin rodando normalmente
+[2025-10-06 00:59:09] ✅ Darwin rodando normalmente
+[2025-10-06 01:03:51] ✅ Darwin rodando normalmente
+[2025-10-06 01:09:19] ✅ Darwin rodando normalmente
+[2025-10-06 01:14:39] ✅ Darwin rodando normalmente
+[2025-10-06 01:19:50] ✅ Darwin rodando normalmente
+[2025-10-06 01:24:23] ✅ Darwin rodando normalmente
+[2025-10-06 01:29:14] ✅ Darwin rodando normalmente
+[2025-10-06 01:34:00] ✅ Darwin rodando normalmente
+[2025-10-06 01:38:32] ✅ Darwin rodando normalmente
+[2025-10-06 01:43:49] ✅ Darwin rodando normalmente
+[2025-10-06 01:48:57] ✅ Darwin rodando normalmente
+[2025-10-06 01:54:24] ✅ Darwin rodando normalmente
+[2025-10-06 01:59:52] ✅ Darwin rodando normalmente
+[2025-10-06 02:04:47] ✅ Darwin rodando normalmente
+[2025-10-06 02:09:53] ✅ Darwin rodando normalmente
+[2025-10-06 02:14:30] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 02:14:40] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 1879111 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 02:19:44] ✅ Darwin rodando normalmente
+[2025-10-06 02:24:15] ✅ Darwin rodando normalmente
+[2025-10-06 02:29:39] ✅ Darwin rodando normalmente
+[2025-10-06 02:34:29] ✅ Darwin rodando normalmente
+[2025-10-06 02:39:49] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 02:39:59] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 02:44:45] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 52: 1983886 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 02:50:13] ✅ Darwin rodando normalmente
+[2025-10-06 02:55:12] ✅ Darwin rodando normalmente
+[2025-10-06 03:00:13] ✅ Darwin rodando normalmente
+[2025-10-06 03:04:47] ✅ Darwin rodando normalmente
+[2025-10-06 03:09:41] ✅ Darwin rodando normalmente
+[2025-10-06 03:14:24] ✅ Darwin rodando normalmente
+[2025-10-06 03:19:40] ✅ Darwin rodando normalmente
+[2025-10-06 03:24:32] ✅ Darwin rodando normalmente
+[2025-10-06 03:29:43] ✅ Darwin rodando normalmente
+[2025-10-06 03:35:02] ✅ Darwin rodando normalmente
+[2025-10-06 03:40:21] ✅ Darwin rodando normalmente
+[2025-10-06 03:45:29] ✅ Darwin rodando normalmente
+[2025-10-06 03:50:57] ✅ Darwin rodando normalmente
+[2025-10-06 03:55:32] ✅ Darwin rodando normalmente
+[2025-10-06 04:00:23] ✅ Darwin rodando normalmente
+[2025-10-06 04:04:59] ✅ Darwin rodando normalmente
+[2025-10-06 04:09:57] ✅ Darwin rodando normalmente
+[2025-10-06 04:15:20] ✅ Darwin rodando normalmente
+[2025-10-06 04:20:39] ✅ Darwin rodando normalmente
+[2025-10-06 04:26:07] ✅ Darwin rodando normalmente
+[2025-10-06 04:31:02] ✅ Darwin rodando normalmente
+[2025-10-06 04:36:23] ✅ Darwin rodando normalmente
+[2025-10-06 04:41:22] ✅ Darwin rodando normalmente
+[2025-10-06 04:45:53] ✅ Darwin rodando normalmente
+[2025-10-06 04:50:28] ✅ Darwin rodando normalmente
+[2025-10-06 04:55:16] ✅ Darwin rodando normalmente
+[2025-10-06 04:59:51] ✅ Darwin rodando normalmente
+[2025-10-06 05:04:25] ✅ Darwin rodando normalmente
+[2025-10-06 05:09:13] ✅ Darwin rodando normalmente
+[2025-10-06 05:14:17] ✅ Darwin rodando normalmente
+[2025-10-06 05:19:08] ✅ Darwin rodando normalmente
+[2025-10-06 05:23:47] ✅ Darwin rodando normalmente
+[2025-10-06 05:28:33] ✅ Darwin rodando normalmente
+[2025-10-06 05:33:26] ✅ Darwin rodando normalmente
+[2025-10-06 05:38:53] ✅ Darwin rodando normalmente
+[2025-10-06 05:43:58] ✅ Darwin rodando normalmente
+[2025-10-06 05:49:07] ✅ Darwin rodando normalmente
+[2025-10-06 05:53:42] ✅ Darwin rodando normalmente
+[2025-10-06 05:58:55] ✅ Darwin rodando normalmente
+[2025-10-06 06:03:29] ✅ Darwin rodando normalmente
+[2025-10-06 06:08:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:13:56] ✅ Darwin rodando normalmente
+[2025-10-06 06:18:59] ✅ Darwin rodando normalmente
+[2025-10-06 06:23:34] ✅ Darwin rodando normalmente
+[2025-10-06 06:28:09] ✅ Darwin rodando normalmente
+[2025-10-06 06:33:16] ✅ Darwin rodando normalmente
+[2025-10-06 06:37:54] ✅ Darwin rodando normalmente
+[2025-10-06 06:42:43] ✅ Darwin rodando normalmente
+[2025-10-06 06:47:27] ✅ Darwin rodando normalmente
+[2025-10-06 06:52:36] ✅ Darwin rodando normalmente
+[2025-10-06 06:57:11] ✅ Darwin rodando normalmente
+[2025-10-06 07:01:55] ✅ Darwin rodando normalmente
+[2025-10-06 07:07:03] ✅ Darwin rodando normalmente
+[2025-10-06 07:11:58] ✅ Darwin rodando normalmente
+[2025-10-06 07:16:56] ✅ Darwin rodando normalmente
+[2025-10-06 07:21:49] ✅ Darwin rodando normalmente
+[2025-10-06 07:27:07] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 07:27:17] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 3219084 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 07:32:22] ✅ Darwin rodando normalmente
+[2025-10-06 07:37:10] ✅ Darwin rodando normalmente
+[2025-10-06 07:41:40] ✅ Darwin rodando normalmente
+[2025-10-06 07:46:24] ✅ Darwin rodando normalmente
+[2025-10-06 07:51:53] ✅ Darwin rodando normalmente
+[2025-10-06 07:57:16] ✅ Darwin rodando normalmente
+[2025-10-06 08:02:26] ✅ Darwin rodando normalmente
+[2025-10-06 08:07:54] ✅ Darwin rodando normalmente
+[2025-10-06 08:12:28] ✅ Darwin rodando normalmente
+[2025-10-06 08:17:38] ✅ Darwin rodando normalmente
+[2025-10-06 08:22:22] ✅ Darwin rodando normalmente
+[2025-10-06 08:27:25] ✅ Darwin rodando normalmente
+[2025-10-06 08:32:26] ✅ Darwin rodando normalmente
+[2025-10-06 08:37:48] ✅ Darwin rodando normalmente
+[2025-10-06 08:42:45] ✅ Darwin rodando normalmente
+[2025-10-06 08:48:11] ✅ Darwin rodando normalmente
+[2025-10-06 08:52:57] ✅ Darwin rodando normalmente
+[2025-10-06 08:58:16] ✅ Darwin rodando normalmente
+[2025-10-06 09:03:28] ✅ Darwin rodando normalmente
+[2025-10-06 09:08:12] ✅ Darwin rodando normalmente
+[2025-10-06 09:12:51] ✅ Darwin rodando normalmente
+[2025-10-06 09:17:56] ✅ Darwin rodando normalmente
+[2025-10-06 09:23:07] ✅ Darwin rodando normalmente
+[2025-10-06 09:27:48] ✅ Darwin rodando normalmente
+[2025-10-06 09:32:24] ✅ Darwin rodando normalmente
+[2025-10-06 09:37:22] ✅ Darwin rodando normalmente
+[2025-10-06 09:42:12] ✅ Darwin rodando normalmente
+[2025-10-06 09:46:45] ✅ Darwin rodando normalmente
+[2025-10-06 09:52:02] ✅ Darwin rodando normalmente
+[2025-10-06 09:57:25] ✅ Darwin rodando normalmente
+[2025-10-06 10:02:45] ✅ Darwin rodando normalmente
+[2025-10-06 10:08:07] ✅ Darwin rodando normalmente
+[2025-10-06 10:13:13] ✅ Darwin rodando normalmente
+[2025-10-06 10:18:00] ✅ Darwin rodando normalmente
+[2025-10-06 10:23:11] ✅ Darwin rodando normalmente
+[2025-10-06 10:28:00] ✅ Darwin rodando normalmente
+[2025-10-06 10:33:17] ✅ Darwin rodando normalmente
+[2025-10-06 10:37:51] ✅ Darwin rodando normalmente
+[2025-10-06 10:43:06] ✅ Darwin rodando normalmente
+[2025-10-06 10:48:05] ✅ Darwin rodando normalmente
+[2025-10-06 10:52:42] ✅ Darwin rodando normalmente
+[2025-10-06 10:57:40] ✅ Darwin rodando normalmente
+[2025-10-06 11:02:36] ✅ Darwin rodando normalmente
+[2025-10-06 11:07:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:13:04] ✅ Darwin rodando normalmente
+[2025-10-06 11:18:31] ✅ Darwin rodando normalmente
+[2025-10-06 11:23:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:28:32] ✅ Darwin rodando normalmente
+[2025-10-06 11:33:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:39:23] ✅ Darwin rodando normalmente
+[2025-10-06 11:44:23] ✅ Darwin rodando normalmente
+[2025-10-06 11:49:05] ✅ Darwin rodando normalmente
+[2025-10-06 11:54:12] ✅ Darwin rodando normalmente
+[2025-10-06 11:59:22] ✅ Darwin rodando normalmente
+[2025-10-06 12:04:06] ✅ Darwin rodando normalmente
+[2025-10-06 12:08:52] ✅ Darwin rodando normalmente
+[2025-10-06 12:14:11] ✅ Darwin rodando normalmente
+[2025-10-06 12:19:27] ✅ Darwin rodando normalmente
+[2025-10-06 12:24:25] ✅ Darwin rodando normalmente
+[2025-10-06 12:29:33] ✅ Darwin rodando normalmente
+[2025-10-06 12:35:00] ✅ Darwin rodando normalmente
+[2025-10-06 12:40:06] ✅ Darwin rodando normalmente
+[2025-10-06 12:45:23] ✅ Darwin rodando normalmente
+[2025-10-06 12:50:45] ✅ Darwin rodando normalmente
+[2025-10-06 12:55:56] ✅ Darwin rodando normalmente
+[2025-10-06 13:00:37] ✅ Darwin rodando normalmente
+[2025-10-06 13:06:00] ✅ Darwin rodando normalmente
+[2025-10-06 13:11:09] ✅ Darwin rodando normalmente
+[2025-10-06 13:15:42] ✅ Darwin rodando normalmente
+[2025-10-06 13:21:11] ✅ Darwin rodando normalmente
+[2025-10-06 13:25:53] ✅ Darwin rodando normalmente
+[2025-10-06 13:31:08] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 13:31:18] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 561009 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 13:36:29] ✅ Darwin rodando normalmente
+[2025-10-06 13:41:25] ✅ Darwin rodando normalmente
+[2025-10-06 13:46:47] ✅ Darwin rodando normalmente
+[2025-10-06 13:51:17] ✅ Darwin rodando normalmente
+[2025-10-06 13:56:22] ✅ Darwin rodando normalmente
+[2025-10-06 14:01:05] ✅ Darwin rodando normalmente
+[2025-10-06 14:05:40] ✅ Darwin rodando normalmente
+[2025-10-06 14:10:33] ✅ Darwin rodando normalmente
+[2025-10-06 14:15:30] ✅ Darwin rodando normalmente
+[2025-10-06 14:20:59] ✅ Darwin rodando normalmente
+[2025-10-06 14:25:29] ✅ Darwin rodando normalmente
+[2025-10-06 14:30:05] ✅ Darwin rodando normalmente
+[2025-10-06 14:35:26] ✅ Darwin rodando normalmente
+[2025-10-06 14:40:52] ✅ Darwin rodando normalmente
+[2025-10-06 14:46:17] ✅ Darwin rodando normalmente
+[2025-10-06 14:51:37] ✅ Darwin rodando normalmente
+[2025-10-06 14:56:33] ✅ Darwin rodando normalmente
+[2025-10-06 15:01:32] ✅ Darwin rodando normalmente
+[2025-10-06 15:06:23] ✅ Darwin rodando normalmente
+[2025-10-06 15:11:52] ✅ Darwin rodando normalmente
+[2025-10-06 15:16:57] ✅ Darwin rodando normalmente
+[2025-10-06 15:21:55] ✅ Darwin rodando normalmente
+[2025-10-06 15:27:20] ✅ Darwin rodando normalmente
+[2025-10-06 15:32:47] ✅ Darwin rodando normalmente
+[2025-10-06 15:38:17] ✅ Darwin rodando normalmente
+[2025-10-06 15:43:44] ✅ Darwin rodando normalmente
+[2025-10-06 15:48:41] ✅ Darwin rodando normalmente
+[2025-10-06 15:54:10] ✅ Darwin rodando normalmente
+[2025-10-06 15:59:05] ✅ Darwin rodando normalmente
+[2025-10-06 16:03:59] ✅ Darwin rodando normalmente
+[2025-10-06 16:08:54] ✅ Darwin rodando normalmente
+[2025-10-06 16:13:31] ✅ Darwin rodando normalmente
+[2025-10-06 16:18:11] ✅ Darwin rodando normalmente
+[2025-10-06 16:22:43] ✅ Darwin rodando normalmente
+[2025-10-06 16:27:39] ✅ Darwin rodando normalmente
+[2025-10-06 16:32:41] ✅ Darwin rodando normalmente
+[2025-10-06 16:37:35] ✅ Darwin rodando normalmente
+[2025-10-06 16:42:28] ✅ Darwin rodando normalmente
+[2025-10-06 16:47:43] ✅ Darwin rodando normalmente
+[2025-10-06 16:52:49] ✅ Darwin rodando normalmente
+[2025-10-06 16:57:47] ✅ Darwin rodando normalmente
+[2025-10-06 17:02:26] ✅ Darwin rodando normalmente
+[2025-10-06 17:07:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:12:54] ✅ Darwin rodando normalmente
+[2025-10-06 17:17:45] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:17:55] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 2403930 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 17:23:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:28:01] ✅ Darwin rodando normalmente
+[2025-10-06 17:33:14] ✅ Darwin rodando normalmente
+[2025-10-06 17:38:44] ✅ Darwin rodando normalmente
+[2025-10-06 17:44:10] ✅ Darwin rodando normalmente
+[2025-10-06 17:49:04] ✅ Darwin rodando normalmente
+[2025-10-06 17:54:07] ✅ Darwin rodando normalmente
+[2025-10-06 17:59:21] ✅ Darwin rodando normalmente
+[2025-10-06 18:04:02] ✅ Darwin rodando normalmente
+[2025-10-06 18:08:35] ✅ Darwin rodando normalmente
+[2025-10-06 18:13:10] ✅ Darwin rodando normalmente
+[2025-10-06 18:18:11] ✅ Darwin rodando normalmente
+[2025-10-06 18:23:25] ✅ Darwin rodando normalmente
+[2025-10-06 18:28:43] ✅ Darwin rodando normalmente
+[2025-10-06 18:33:45] ✅ Darwin rodando normalmente
+[2025-10-06 18:39:14] ✅ Darwin rodando normalmente
+[2025-10-06 18:44:34] ✅ Darwin rodando normalmente
+[2025-10-06 18:49:38] ✅ Darwin rodando normalmente
+[2025-10-06 18:55:02] ✅ Darwin rodando normalmente
+[2025-10-06 18:59:41] ✅ Darwin rodando normalmente
+[2025-10-06 19:04:43] ✅ Darwin rodando normalmente
+[2025-10-06 19:09:35] ✅ Darwin rodando normalmente
+[2025-10-06 19:14:25] ✅ Darwin rodando normalmente
+[2025-10-06 19:19:00] ✅ Darwin rodando normalmente
+[2025-10-06 19:24:14] ✅ Darwin rodando normalmente
+[2025-10-06 19:29:37] ✅ Darwin rodando normalmente
+[2025-10-06 19:34:51] ✅ Darwin rodando normalmente
+[2025-10-06 19:40:15] ✅ Darwin rodando normalmente
+[2025-10-06 19:44:56] ✅ Darwin rodando normalmente
+[2025-10-06 19:49:35] ✅ Darwin rodando normalmente
+[2025-10-06 19:54:08] ✅ Darwin rodando normalmente
+[2025-10-06 19:59:00] ✅ Darwin rodando normalmente
+[2025-10-06 20:03:58] ✅ Darwin rodando normalmente
+[2025-10-06 20:09:23] ✅ Darwin rodando normalmente
+[2025-10-06 20:14:45] ✅ Darwin rodando normalmente
+[2025-10-06 20:19:47] ✅ Darwin rodando normalmente
+[2025-10-06 20:25:11] ✅ Darwin rodando normalmente
+[2025-10-06 20:30:23] ✅ Darwin rodando normalmente
+[2025-10-06 20:34:56] ✅ Darwin rodando normalmente
+[2025-10-06 20:40:18] ✅ Darwin rodando normalmente
+[2025-10-06 20:45:33] ✅ Darwin rodando normalmente
+[2025-10-06 20:50:55] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 20:51:05] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 20:55:38] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 52: 3834541 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 21:00:52] ✅ Darwin rodando normalmente
+[2025-10-06 21:06:03] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 21:06:13] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 52: 3909941 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 21:11:26] ✅ Darwin rodando normalmente
+[2025-10-06 21:16:23] ✅ Darwin rodando normalmente
+[2025-10-06 21:21:09] ✅ Darwin rodando normalmente
+[2025-10-06 21:26:08] ✅ Darwin rodando normalmente
+[2025-10-06 21:30:40] ✅ Darwin rodando normalmente
+[2025-10-06 21:35:14] ✅ Darwin rodando normalmente
+[2025-10-06 21:40:13] ✅ Darwin rodando normalmente
+[2025-10-06 21:45:20] ✅ Darwin rodando normalmente
+[2025-10-06 21:50:18] ✅ Darwin rodando normalmente
+[2025-10-06 21:55:23] ✅ Darwin rodando normalmente
+[2025-10-06 22:00:53] ✅ Darwin rodando normalmente
+[2025-10-06 22:05:47] ✅ Darwin rodando normalmente
+[2025-10-06 22:10:27] ✅ Darwin rodando normalmente
+[2025-10-06 22:15:15] ✅ Darwin rodando normalmente
+[2025-10-06 22:20:22] ✅ Darwin rodando normalmente
+[2025-10-06 22:25:12] ✅ Darwin rodando normalmente
+[2025-10-06 22:30:36] ✅ Darwin rodando normalmente
+[2025-10-06 22:35:37] ✅ Darwin rodando normalmente
+[2025-10-06 22:40:49] ✅ Darwin rodando normalmente
+[2025-10-06 22:45:23] ✅ Darwin rodando normalmente
+[2025-10-06 22:50:39] ✅ Darwin rodando normalmente
+[2025-10-06 22:56:23] ✅ Darwin rodando normalmente
+[2025-10-06 23:01:34] ✅ Darwin rodando normalmente
+[2025-10-06 23:06:07] ✅ Darwin rodando normalmente
+[2025-10-06 23:11:39] ✅ Darwin rodando normalmente
+[2025-10-06 23:17:03] ✅ Darwin rodando normalmente
+[2025-10-06 23:21:35] ✅ Darwin rodando normalmente
+[2025-10-06 23:27:26] ✅ Darwin rodando normalmente
+[2025-10-06 23:32:31] ✅ Darwin rodando normalmente
+[2025-10-06 23:37:02] ✅ Darwin rodando normalmente
+[2025-10-06 23:41:36] ✅ Darwin rodando normalmente
+[2025-10-06 23:46:25] ✅ Darwin rodando normalmente
+[2025-10-06 23:51:21] ✅ Darwin rodando normalmente
+[2025-10-06 23:56:42] ✅ Darwin rodando normalmente
+[2025-10-07 00:01:45] ✅ Darwin rodando normalmente
+[2025-10-07 00:06:21] ✅ Darwin rodando normalmente
+[2025-10-07 00:11:31] ✅ Darwin rodando normalmente
+[2025-10-07 00:16:10] ✅ Darwin rodando normalmente
+[2025-10-07 00:20:57] ✅ Darwin rodando normalmente
+[2025-10-07 00:25:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:30:27] ✅ Darwin rodando normalmente
+[2025-10-07 00:35:57] ✅ Darwin rodando normalmente
+[2025-10-07 00:41:06] ✅ Darwin rodando normalmente
+[2025-10-07 00:46:10] ✅ Darwin rodando normalmente
+[2025-10-07 00:51:32] ✅ Darwin rodando normalmente
+[2025-10-07 00:56:12] ✅ Darwin rodando normalmente
+[2025-10-07 01:01:14] ✅ Darwin rodando normalmente
+win rodando normalmente
+[2025-10-06 06:16:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:18:59] ✅ Darwin rodando normalmente
+[2025-10-06 06:21:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:21:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:23:34] ✅ Darwin rodando normalmente
+[2025-10-06 06:26:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:26:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:28:09] ✅ Darwin rodando normalmente
+[2025-10-06 06:31:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:31:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:33:16] ✅ Darwin rodando normalmente
+[2025-10-06 06:36:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:36:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:37:54] ✅ Darwin rodando normalmente
+[2025-10-06 06:41:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:41:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:42:43] ✅ Darwin rodando normalmente
+[2025-10-06 06:46:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:46:51] ✅ Darwin rodando normalmente
+[2025-10-06 06:47:27] ✅ Darwin rodando normalmente
+[2025-10-06 06:51:52] ✅ Darwin rodando normalmente
+[2025-10-06 06:51:52] ✅ Darwin rodando normalmente
+[2025-10-06 06:52:36] ✅ Darwin rodando normalmente
+[2025-10-06 06:56:52] ✅ Darwin rodando normalmente
+[2025-10-06 06:56:52] ✅ Darwin rodando normalmente
+[2025-10-06 06:57:11] ✅ Darwin rodando normalmente
+[2025-10-06 07:01:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:01:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:01:55] ✅ Darwin rodando normalmente
+[2025-10-06 07:06:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:06:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:07:03] ✅ Darwin rodando normalmente
+[2025-10-06 07:11:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:11:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:11:58] ✅ Darwin rodando normalmente
+[2025-10-06 07:16:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:16:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:16:56] ✅ Darwin rodando normalmente
+[2025-10-06 07:21:49] ✅ Darwin rodando normalmente
+[2025-10-06 07:21:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:21:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:26:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:26:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:27:07] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 07:27:17] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 07:31:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:31:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:32:22] ✅ Darwin rodando normalmente
+[2025-10-06 07:36:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:36:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:37:10] ✅ Darwin rodando normalmente
+[2025-10-06 07:41:40] ✅ Darwin rodando normalmente
+[2025-10-06 07:41:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:41:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:46:24] ✅ Darwin rodando normalmente
+[2025-10-06 07:46:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:46:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:51:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:51:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:51:53] ✅ Darwin rodando normalmente
+[2025-10-06 07:56:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:56:52] ✅ Darwin rodando normalmente
+[2025-10-06 07:57:16] ✅ Darwin rodando normalmente
+[2025-10-06 08:01:52] ✅ Darwin rodando normalmente
+[2025-10-06 08:01:52] ✅ Darwin rodando normalmente
+[2025-10-06 08:02:26] ✅ Darwin rodando normalmente
+[2025-10-06 08:06:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:06:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:07:54] ✅ Darwin rodando normalmente
+[2025-10-06 08:11:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:11:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:12:28] ✅ Darwin rodando normalmente
+[2025-10-06 08:16:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:16:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:17:38] ✅ Darwin rodando normalmente
+[2025-10-06 08:21:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:21:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:22:22] ✅ Darwin rodando normalmente
+[2025-10-06 08:26:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:26:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:27:25] ✅ Darwin rodando normalmente
+[2025-10-06 08:31:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:31:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:32:26] ✅ Darwin rodando normalmente
+[2025-10-06 08:36:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:36:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:37:48] ✅ Darwin rodando normalmente
+[2025-10-06 08:41:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:41:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:42:45] ✅ Darwin rodando normalmente
+[2025-10-06 08:46:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:46:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:48:11] ✅ Darwin rodando normalmente
+[2025-10-06 08:51:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:51:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:52:57] ✅ Darwin rodando normalmente
+[2025-10-06 08:56:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:56:53] ✅ Darwin rodando normalmente
+[2025-10-06 08:58:16] ✅ Darwin rodando normalmente
+[2025-10-06 09:01:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:01:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:03:28] ✅ Darwin rodando normalmente
+[2025-10-06 09:06:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:06:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:08:12] ✅ Darwin rodando normalmente
+[2025-10-06 09:11:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:11:53] ✅ Darwin rodando normalmente
+[2025-10-06 09:12:51] ✅ Darwin rodando normalmente
+[2025-10-06 09:16:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:16:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:17:56] ✅ Darwin rodando normalmente
+[2025-10-06 09:21:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:21:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:23:07] ✅ Darwin rodando normalmente
+[2025-10-06 09:26:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:26:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:27:48] ✅ Darwin rodando normalmente
+[2025-10-06 09:31:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:31:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:32:24] ✅ Darwin rodando normalmente
+[2025-10-06 09:36:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:36:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:37:22] ✅ Darwin rodando normalmente
+[2025-10-06 09:41:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:41:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:42:12] ✅ Darwin rodando normalmente
+[2025-10-06 09:46:45] ✅ Darwin rodando normalmente
+[2025-10-06 09:46:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:46:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:51:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:51:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:52:02] ✅ Darwin rodando normalmente
+[2025-10-06 09:56:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:56:54] ✅ Darwin rodando normalmente
+[2025-10-06 09:57:25] ✅ Darwin rodando normalmente
+[2025-10-06 10:01:54] ✅ Darwin rodando normalmente
+[2025-10-06 10:01:54] ✅ Darwin rodando normalmente
+[2025-10-06 10:02:45] ✅ Darwin rodando normalmente
+[2025-10-06 10:06:54] ✅ Darwin rodando normalmente
+[2025-10-06 10:06:54] ✅ Darwin rodando normalmente
+[2025-10-06 10:08:07] ✅ Darwin rodando normalmente
+[2025-10-06 10:11:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:11:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:13:13] ✅ Darwin rodando normalmente
+[2025-10-06 10:16:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:16:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:18:00] ✅ Darwin rodando normalmente
+[2025-10-06 10:21:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:21:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:23:11] ✅ Darwin rodando normalmente
+[2025-10-06 10:26:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:26:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:28:00] ✅ Darwin rodando normalmente
+[2025-10-06 10:31:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:31:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:33:17] ✅ Darwin rodando normalmente
+[2025-10-06 10:36:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:36:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:37:51] ✅ Darwin rodando normalmente
+[2025-10-06 10:41:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:41:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:43:06] ✅ Darwin rodando normalmente
+[2025-10-06 10:46:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:46:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:48:05] ✅ Darwin rodando normalmente
+[2025-10-06 10:51:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:51:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:52:42] ✅ Darwin rodando normalmente
+[2025-10-06 10:56:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:56:55] ✅ Darwin rodando normalmente
+[2025-10-06 10:57:40] ✅ Darwin rodando normalmente
+[2025-10-06 11:01:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:01:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:02:36] ✅ Darwin rodando normalmente
+[2025-10-06 11:06:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:06:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:07:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:11:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:11:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:13:04] ✅ Darwin rodando normalmente
+[2025-10-06 11:16:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:16:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:18:31] ✅ Darwin rodando normalmente
+[2025-10-06 11:21:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:21:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:23:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:26:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:26:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:28:32] ✅ Darwin rodando normalmente
+[2025-10-06 11:31:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:31:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:33:55] ✅ Darwin rodando normalmente
+[2025-10-06 11:36:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:36:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:39:23] ✅ Darwin rodando normalmente
+[2025-10-06 11:41:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:41:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:44:23] ✅ Darwin rodando normalmente
+[2025-10-06 11:46:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:46:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:49:05] ✅ Darwin rodando normalmente
+[2025-10-06 11:51:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:51:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:54:12] ✅ Darwin rodando normalmente
+[2025-10-06 11:56:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:56:56] ✅ Darwin rodando normalmente
+[2025-10-06 11:59:22] ✅ Darwin rodando normalmente
+[2025-10-06 12:01:56] ✅ Darwin rodando normalmente
+[2025-10-06 12:01:56] ✅ Darwin rodando normalmente
+[2025-10-06 12:04:06] ✅ Darwin rodando normalmente
+[2025-10-06 12:06:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:06:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:08:52] ✅ Darwin rodando normalmente
+[2025-10-06 12:11:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:11:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:14:11] ✅ Darwin rodando normalmente
+[2025-10-06 12:16:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:16:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:19:27] ✅ Darwin rodando normalmente
+[2025-10-06 12:21:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:21:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:24:25] ✅ Darwin rodando normalmente
+[2025-10-06 12:26:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:26:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:29:33] ✅ Darwin rodando normalmente
+[2025-10-06 12:31:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:31:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:35:00] ✅ Darwin rodando normalmente
+[2025-10-06 12:36:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:36:57] ✅ Darwin rodando normalmente
+[2025-10-06 12:40:06] ✅ Darwin rodando normalmente
+[2025-10-06 12:41:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:41:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:45:23] ✅ Darwin rodando normalmente
+[2025-10-06 12:46:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:46:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:50:45] ✅ Darwin rodando normalmente
+[2025-10-06 12:51:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:51:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:55:56] ✅ Darwin rodando normalmente
+[2025-10-06 12:56:58] ✅ Darwin rodando normalmente
+[2025-10-06 12:56:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:00:37] ✅ Darwin rodando normalmente
+[2025-10-06 13:01:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:01:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:06:00] ✅ Darwin rodando normalmente
+[2025-10-06 13:06:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:06:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:11:09] ✅ Darwin rodando normalmente
+[2025-10-06 13:11:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:11:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:15:42] ✅ Darwin rodando normalmente
+[2025-10-06 13:16:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:16:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:21:11] ✅ Darwin rodando normalmente
+[2025-10-06 13:21:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:21:58] ✅ Darwin rodando normalmente
+[2025-10-06 13:25:53] ✅ Darwin rodando normalmente
+[2025-10-06 13:26:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:26:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:31:08] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 13:31:18] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 13:31:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:31:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:36:29] ✅ Darwin rodando normalmente
+[2025-10-06 13:36:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:36:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:41:25] ✅ Darwin rodando normalmente
+[2025-10-06 13:41:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:41:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:46:47] ✅ Darwin rodando normalmente
+[2025-10-06 13:46:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:46:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:51:17] ✅ Darwin rodando normalmente
+[2025-10-06 13:51:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:51:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:56:22] ✅ Darwin rodando normalmente
+[2025-10-06 13:56:59] ✅ Darwin rodando normalmente
+[2025-10-06 13:56:59] ✅ Darwin rodando normalmente
+[2025-10-06 14:01:05] ✅ Darwin rodando normalmente
+[2025-10-06 14:01:59] ✅ Darwin rodando normalmente
+[2025-10-06 14:01:59] ✅ Darwin rodando normalmente
+[2025-10-06 14:05:40] ✅ Darwin rodando normalmente
+[2025-10-06 14:07:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:07:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:10:33] ✅ Darwin rodando normalmente
+[2025-10-06 14:12:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:12:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:15:30] ✅ Darwin rodando normalmente
+[2025-10-06 14:17:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:17:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:20:59] ✅ Darwin rodando normalmente
+[2025-10-06 14:22:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:22:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:25:29] ✅ Darwin rodando normalmente
+[2025-10-06 14:27:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:27:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:30:05] ✅ Darwin rodando normalmente
+[2025-10-06 14:32:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:32:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:35:26] ✅ Darwin rodando normalmente
+[2025-10-06 14:37:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:37:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:40:52] ✅ Darwin rodando normalmente
+[2025-10-06 14:42:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:42:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:46:17] ✅ Darwin rodando normalmente
+[2025-10-06 14:47:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:47:00] ✅ Darwin rodando normalmente
+[2025-10-06 14:51:37] ✅ Darwin rodando normalmente
+[2025-10-06 14:52:01] ✅ Darwin rodando normalmente
+[2025-10-06 14:52:01] ✅ Darwin rodando normalmente
+[2025-10-06 14:56:33] ✅ Darwin rodando normalmente
+[2025-10-06 14:57:01] ✅ Darwin rodando normalmente
+[2025-10-06 14:57:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:01:32] ✅ Darwin rodando normalmente
+[2025-10-06 15:02:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:02:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:06:23] ✅ Darwin rodando normalmente
+[2025-10-06 15:07:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:07:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:11:52] ✅ Darwin rodando normalmente
+[2025-10-06 15:12:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:12:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:16:57] ✅ Darwin rodando normalmente
+[2025-10-06 15:17:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:17:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:21:55] ✅ Darwin rodando normalmente
+[2025-10-06 15:22:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:22:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:27:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:27:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:27:20] ✅ Darwin rodando normalmente
+[2025-10-06 15:32:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:32:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:32:47] ✅ Darwin rodando normalmente
+[2025-10-06 15:37:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:37:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:38:17] ✅ Darwin rodando normalmente
+[2025-10-06 15:42:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:42:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:43:44] ✅ Darwin rodando normalmente
+[2025-10-06 15:47:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:47:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:48:41] ✅ Darwin rodando normalmente
+[2025-10-06 15:52:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:52:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:54:10] ✅ Darwin rodando normalmente
+[2025-10-06 15:57:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:57:01] ✅ Darwin rodando normalmente
+[2025-10-06 15:59:05] ✅ Darwin rodando normalmente
+[2025-10-06 16:02:01] ✅ Darwin rodando normalmente
+[2025-10-06 16:02:01] ✅ Darwin rodando normalmente
+[2025-10-06 16:03:59] ✅ Darwin rodando normalmente
+[2025-10-06 16:07:02] ✅ Darwin rodando normalmente
+[2025-10-06 16:07:02] ✅ Darwin rodando normalmente
+[2025-10-06 16:08:54] ✅ Darwin rodando normalmente
+[2025-10-06 16:12:02] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:12:02] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:12:12] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:12:12] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:13:31] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2087301 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 16:17:12] ✅ Darwin rodando normalmente
+[2025-10-06 16:17:12] ✅ Darwin rodando normalmente
+[2025-10-06 16:18:11] ✅ Darwin rodando normalmente
+[2025-10-06 16:22:12] ✅ Darwin rodando normalmente
+[2025-10-06 16:22:12] ✅ Darwin rodando normalmente
+[2025-10-06 16:22:43] ✅ Darwin rodando normalmente
+[2025-10-06 16:27:12] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:27:12] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:27:22] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:27:22] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:27:39] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2158010 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 16:32:22] ✅ Darwin rodando normalmente
+[2025-10-06 16:32:22] ✅ Darwin rodando normalmente
+[2025-10-06 16:32:41] ✅ Darwin rodando normalmente
+[2025-10-06 16:37:22] ✅ Darwin rodando normalmente
+[2025-10-06 16:37:22] ✅ Darwin rodando normalmente
+[2025-10-06 16:37:35] ✅ Darwin rodando normalmente
+[2025-10-06 16:42:22] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:42:22] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:42:28] ✅ Darwin rodando normalmente
+[2025-10-06 16:42:32] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:42:32] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 38: 2227752 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 16:47:32] ✅ Darwin rodando normalmente
+[2025-10-06 16:47:32] ✅ Darwin rodando normalmente
+[2025-10-06 16:47:43] ✅ Darwin rodando normalmente
+[2025-10-06 16:52:32] ✅ Darwin rodando normalmente
+[2025-10-06 16:52:32] ✅ Darwin rodando normalmente
+[2025-10-06 16:52:49] ✅ Darwin rodando normalmente
+[2025-10-06 16:57:32] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:57:32] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 16:57:42] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:57:42] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 16:57:47] ✅ Darwin rodando normalmente
+[2025-10-06 17:02:26] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2309470 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 17:02:42] ✅ Darwin rodando normalmente
+[2025-10-06 17:02:42] ✅ Darwin rodando normalmente
+[2025-10-06 17:07:43] ✅ Darwin rodando normalmente
+[2025-10-06 17:07:43] ✅ Darwin rodando normalmente
+[2025-10-06 17:07:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:12:43] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:12:43] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:12:53] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:12:53] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:12:54] ✅ Darwin rodando normalmente
+[2025-10-06 17:17:45] ⚠️ Darwin NÃO está rodando! Iniciando...
+/root/darwin_continuity_guardian.sh: line 38: 2382040 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 17:17:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:17:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:17:55] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:22:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:22:53] ✅ Darwin rodando normalmente
+[2025-10-06 17:23:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:27:53] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:27:53] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:28:01] ✅ Darwin rodando normalmente
+[2025-10-06 17:28:03] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:28:03] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 38: 2456501 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 17:33:03] ✅ Darwin rodando normalmente
+[2025-10-06 17:33:03] ✅ Darwin rodando normalmente
+[2025-10-06 17:33:14] ✅ Darwin rodando normalmente
+[2025-10-06 17:38:03] ✅ Darwin rodando normalmente
+[2025-10-06 17:38:03] ✅ Darwin rodando normalmente
+[2025-10-06 17:38:44] ✅ Darwin rodando normalmente
+[2025-10-06 17:43:03] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:43:03] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:43:13] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:43:13] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:44:10] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2522807 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 17:48:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:48:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:49:04] ✅ Darwin rodando normalmente
+[2025-10-06 17:53:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:53:13] ✅ Darwin rodando normalmente
+[2025-10-06 17:54:07] ✅ Darwin rodando normalmente
+[2025-10-06 17:58:13] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:58:13] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 17:58:23] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:58:23] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 17:59:21] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2593928 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 18:03:24] ✅ Darwin rodando normalmente
+[2025-10-06 18:03:24] ✅ Darwin rodando normalmente
+[2025-10-06 18:04:02] ✅ Darwin rodando normalmente
+[2025-10-06 18:08:24] ✅ Darwin rodando normalmente
+[2025-10-06 18:08:24] ✅ Darwin rodando normalmente
+[2025-10-06 18:08:35] ✅ Darwin rodando normalmente
+[2025-10-06 18:13:10] ✅ Darwin rodando normalmente
+[2025-10-06 18:13:24] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:13:24] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:13:34] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 18:13:34] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 18:18:11] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2698106 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 18:18:34] ✅ Darwin rodando normalmente
+[2025-10-06 18:18:34] ✅ Darwin rodando normalmente
+[2025-10-06 18:23:25] ✅ Darwin rodando normalmente
+[2025-10-06 18:23:34] ✅ Darwin rodando normalmente
+[2025-10-06 18:23:34] ✅ Darwin rodando normalmente
+[2025-10-06 18:28:34] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:28:34] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:28:43] ✅ Darwin rodando normalmente
+[2025-10-06 18:28:44] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 18:28:44] ✅ Darwin REINICIADO com sucesso
+/root/darwin_continuity_guardian.sh: line 38: 3013083 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 18:33:44] ✅ Darwin rodando normalmente
+[2025-10-06 18:33:44] ✅ Darwin rodando normalmente
+[2025-10-06 18:33:45] ✅ Darwin rodando normalmente
+[2025-10-06 18:38:44] ✅ Darwin rodando normalmente
+[2025-10-06 18:38:44] ✅ Darwin rodando normalmente
+[2025-10-06 18:39:14] ✅ Darwin rodando normalmente
+[2025-10-06 18:43:44] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:43:44] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 18:43:54] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 18:43:54] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 18:44:34] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 3230472 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-06 18:48:54] ✅ Darwin rodando normalmente
+[2025-10-06 18:48:54] ✅ Darwin rodando normalmente
+[2025-10-06 18:49:38] ✅ Darwin rodando normalmente
+[2025-10-06 18:53:54] ✅ Darwin rodando normalmente
+[2025-10-06 18:53:54] ✅ Darwin rodando normalmente
+[2025-10-06 18:55:02] ✅ Darwin rodando normalmente
+[2025-10-06 18:58:55] ✅ Darwin rodando normalmente
+[2025-10-06 18:58:55] ✅ Darwin rodando normalmente
+[2025-10-06 18:59:41] ✅ Darwin rodando normalmente
+[2025-10-06 19:03:55] ✅ Darwin rodando normalmente
+[2025-10-06 19:03:55] ✅ Darwin rodando normalmente
+[2025-10-06 19:04:43] ✅ Darwin rodando normalmente
+[2025-10-06 19:09:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:09:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:09:35] ✅ Darwin rodando normalmente
+[2025-10-06 19:14:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:14:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:14:25] ✅ Darwin rodando normalmente
+[2025-10-06 19:19:00] ✅ Darwin rodando normalmente
+[2025-10-06 19:19:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:19:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:24:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:24:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:24:14] ✅ Darwin rodando normalmente
+[2025-10-06 19:29:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:29:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:29:37] ✅ Darwin rodando normalmente
+[2025-10-06 19:34:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:34:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:34:51] ✅ Darwin rodando normalmente
+[2025-10-06 19:39:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:39:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:40:15] ✅ Darwin rodando normalmente
+[2025-10-06 19:44:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:44:03] ✅ Darwin rodando normalmente
+[2025-10-06 19:44:56] ✅ Darwin rodando normalmente
+[2025-10-06 19:49:35] ✅ Darwin rodando normalmente
+[2025-10-06 19:49:52] ✅ Darwin rodando normalmente
+[2025-10-06 19:49:52] ✅ Darwin rodando normalmente
+[2025-10-06 19:54:08] ✅ Darwin rodando normalmente
+[2025-10-06 19:54:52] ✅ Darwin rodando normalmente
+[2025-10-06 19:54:52] ✅ Darwin rodando normalmente
+[2025-10-06 19:59:00] ✅ Darwin rodando normalmente
+[2025-10-06 19:59:52] ✅ Darwin rodando normalmente
+[2025-10-06 19:59:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:03:58] ✅ Darwin rodando normalmente
+[2025-10-06 20:04:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:04:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:09:23] ✅ Darwin rodando normalmente
+[2025-10-06 20:09:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:09:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:14:45] ✅ Darwin rodando normalmente
+[2025-10-06 20:14:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:14:52] ✅ Darwin rodando normalmente
+[2025-10-06 20:19:47] ✅ Darwin rodando normalmente
+[2025-10-06 20:19:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:19:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:24:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:24:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:25:11] ✅ Darwin rodando normalmente
+[2025-10-06 20:29:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:29:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:30:23] ✅ Darwin rodando normalmente
+[2025-10-06 20:34:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:34:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:34:56] ✅ Darwin rodando normalmente
+[2025-10-06 20:39:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:39:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:40:18] ✅ Darwin rodando normalmente
+[2025-10-06 20:44:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:44:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:45:33] ✅ Darwin rodando normalmente
+[2025-10-06 20:49:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:49:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:50:55] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 20:51:05] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 20:54:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:54:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:55:38] ✅ Darwin rodando normalmente
+[2025-10-06 20:59:53] ✅ Darwin rodando normalmente
+[2025-10-06 20:59:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:00:52] ✅ Darwin rodando normalmente
+[2025-10-06 21:04:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:04:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:06:03] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-06 21:06:13] ✅ Darwin REINICIADO com sucesso
+[2025-10-06 21:09:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:09:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:11:26] ✅ Darwin rodando normalmente
+[2025-10-06 21:14:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:14:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:16:23] ✅ Darwin rodando normalmente
+[2025-10-06 21:19:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:19:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:21:09] ✅ Darwin rodando normalmente
+[2025-10-06 21:24:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:24:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:26:08] ✅ Darwin rodando normalmente
+[2025-10-06 21:29:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:29:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:30:40] ✅ Darwin rodando normalmente
+[2025-10-06 21:34:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:34:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:35:14] ✅ Darwin rodando normalmente
+[2025-10-06 21:39:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:39:53] ✅ Darwin rodando normalmente
+[2025-10-06 21:40:13] ✅ Darwin rodando normalmente
+[2025-10-06 21:44:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:44:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:45:20] ✅ Darwin rodando normalmente
+[2025-10-06 21:49:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:49:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:50:18] ✅ Darwin rodando normalmente
+[2025-10-06 21:54:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:54:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:55:23] ✅ Darwin rodando normalmente
+[2025-10-06 21:59:54] ✅ Darwin rodando normalmente
+[2025-10-06 21:59:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:00:53] ✅ Darwin rodando normalmente
+[2025-10-06 22:04:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:04:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:05:47] ✅ Darwin rodando normalmente
+[2025-10-06 22:09:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:09:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:10:27] ✅ Darwin rodando normalmente
+[2025-10-06 22:14:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:14:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:15:15] ✅ Darwin rodando normalmente
+[2025-10-06 22:19:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:19:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:20:22] ✅ Darwin rodando normalmente
+[2025-10-06 22:24:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:24:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:25:12] ✅ Darwin rodando normalmente
+[2025-10-06 22:29:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:29:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:30:36] ✅ Darwin rodando normalmente
+[2025-10-06 22:34:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:34:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:35:37] ✅ Darwin rodando normalmente
+[2025-10-06 22:39:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:39:54] ✅ Darwin rodando normalmente
+[2025-10-06 22:40:49] ✅ Darwin rodando normalmente
+[2025-10-06 22:44:55] ✅ Darwin rodando normalmente
+[2025-10-06 22:44:55] ✅ Darwin rodando normalmente
+[2025-10-06 22:45:23] ✅ Darwin rodando normalmente
+[2025-10-06 22:49:59] ✅ Darwin rodando normalmente
+[2025-10-06 22:49:59] ✅ Darwin rodando normalmente
+[2025-10-06 22:50:39] ✅ Darwin rodando normalmente
+[2025-10-06 22:56:00] ✅ Darwin rodando normalmente
+[2025-10-06 22:56:00] ✅ Darwin rodando normalmente
+[2025-10-06 22:56:23] ✅ Darwin rodando normalmente
+[2025-10-06 23:01:00] ✅ Darwin rodando normalmente
+[2025-10-06 23:01:00] ✅ Darwin rodando normalmente
+[2025-10-06 23:01:34] ✅ Darwin rodando normalmente
+[2025-10-06 23:06:00] ✅ Darwin rodando normalmente
+[2025-10-06 23:06:00] ✅ Darwin rodando normalmente
+[2025-10-06 23:06:07] ✅ Darwin rodando normalmente
+[2025-10-06 23:11:39] ✅ Darwin rodando normalmente
+[2025-10-06 23:11:48] ✅ Darwin rodando normalmente
+[2025-10-06 23:11:48] ✅ Darwin rodando normalmente
+[2025-10-06 23:17:03] ✅ Darwin rodando normalmente
+[2025-10-06 23:17:19] ✅ Darwin rodando normalmente
+[2025-10-06 23:17:19] ✅ Darwin rodando normalmente
+[2025-10-06 23:21:35] ✅ Darwin rodando normalmente
+[2025-10-06 23:22:19] ✅ Darwin rodando normalmente
+[2025-10-06 23:22:19] ✅ Darwin rodando normalmente
+[2025-10-06 23:27:26] ✅ Darwin rodando normalmente
+[2025-10-06 23:27:49] ✅ Darwin rodando normalmente
+[2025-10-06 23:27:49] ✅ Darwin rodando normalmente
+[2025-10-06 23:32:31] ✅ Darwin rodando normalmente
+[2025-10-06 23:32:49] ✅ Darwin rodando normalmente
+[2025-10-06 23:32:49] ✅ Darwin rodando normalmente
+[2025-10-06 23:37:02] ✅ Darwin rodando normalmente
+[2025-10-06 23:37:52] ✅ Darwin rodando normalmente
+[2025-10-06 23:37:52] ✅ Darwin rodando normalmente
+[2025-10-06 23:41:36] ✅ Darwin rodando normalmente
+[2025-10-06 23:42:53] ✅ Darwin rodando normalmente
+[2025-10-06 23:42:53] ✅ Darwin rodando normalmente
+[2025-10-06 23:46:25] ✅ Darwin rodando normalmente
+[2025-10-06 23:47:53] ✅ Darwin rodando normalmente
+[2025-10-06 23:47:53] ✅ Darwin rodando normalmente
+[2025-10-06 23:51:21] ✅ Darwin rodando normalmente
+[2025-10-06 23:52:54] ✅ Darwin rodando normalmente
+[2025-10-06 23:52:54] ✅ Darwin rodando normalmente
+[2025-10-06 23:56:42] ✅ Darwin rodando normalmente
+[2025-10-06 23:57:54] ✅ Darwin rodando normalmente
+[2025-10-06 23:57:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:01:45] ✅ Darwin rodando normalmente
+[2025-10-07 00:02:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:02:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:06:21] ✅ Darwin rodando normalmente
+[2025-10-07 00:07:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:07:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:11:31] ✅ Darwin rodando normalmente
+[2025-10-07 00:12:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:12:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:16:10] ✅ Darwin rodando normalmente
+[2025-10-07 00:17:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:17:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:20:57] ✅ Darwin rodando normalmente
+[2025-10-07 00:22:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:22:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:25:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:27:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:27:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:30:27] ✅ Darwin rodando normalmente
+[2025-10-07 00:32:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:32:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:35:57] ✅ Darwin rodando normalmente
+[2025-10-07 00:37:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:37:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:41:06] ✅ Darwin rodando normalmente
+[2025-10-07 00:42:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:42:54] ✅ Darwin rodando normalmente
+[2025-10-07 00:46:10] ✅ Darwin rodando normalmente
+[2025-10-07 00:47:54] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-07 00:47:54] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-07 00:48:04] ✅ Darwin REINICIADO com sucesso
+[2025-10-07 00:48:04] ✅ Darwin REINICIADO com sucesso
+[2025-10-07 00:51:32] ✅ Darwin rodando normalmente
+/root/darwin_continuity_guardian.sh: line 38: 2812081 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-07 00:53:04] ✅ Darwin rodando normalmente
+[2025-10-07 00:53:04] ✅ Darwin rodando normalmente
+[2025-10-07 00:56:12] ✅ Darwin rodando normalmente
+[2025-10-07 00:58:04] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-07 00:58:04] ⚠️ Darwin NÃO está rodando! Iniciando...
+/root/darwin_continuity_guardian.sh: line 38: 2982110 Killed                  nohup python3 -u darwin_runner.py >> "$DARWIN_LOG" 2>&1
+[2025-10-07 00:58:15] ❌ FALHA ao reiniciar Darwin!
+[2025-10-07 00:58:15] ❌ FALHA ao reiniciar Darwin!
+[2025-10-07 01:01:14] ✅ Darwin rodando normalmente
+[2025-10-07 01:03:15] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-07 01:03:15] ⚠️ Darwin NÃO está rodando! Iniciando...
+[2025-10-07 01:03:25] ✅ Darwin REINICIADO com sucesso
+[2025-10-07 01:03:25] ✅ Darwin REINICIADO com sucesso

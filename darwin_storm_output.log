@@ -1,0 +1,26 @@
+✓ Incompletude Infinita carregada automaticamente
+INFO:emergence_runner_storm:=== EMERGENCE BLOCK RUNNER - MUTATION STORM ===
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:🧬 DARWIN EVOLUTION SYSTEM - VERSÃO CORRIGIDA
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:
+✅ CORREÇÕES APLICADAS:
+INFO:core.darwin_evolution_system_FIXED:  1. Treino real de modelos
+INFO:core.darwin_evolution_system_FIXED:  2. População 100, Gerações 100
+INFO:core.darwin_evolution_system_FIXED:  3. Paralelização (8 CPUs)
+INFO:core.darwin_evolution_system_FIXED:  4. Elitismo garantido
+INFO:core.darwin_evolution_system_FIXED:  5. Crossover de ponto único
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:emergence_runner_storm:[BLOCK] MNIST: gens=100, pop=30, MUTATION STORM 🔥
+INFO:core.darwin_evolution_system_FIXED:
+================================================================================
+INFO:core.darwin_evolution_system_FIXED:🎯 EVOLUÇÃO: MNIST CLASSIFIER (VERSÃO CORRIGIDA)
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:População: 30 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:Gerações: 100 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:
+🧬 Geração 1/100
+INFO:core.darwin_evolution_system_FIXED:   Progresso: 0/30
+/root/darwin-engine-intelligence/core/darwin_evolution_system_FIXED.py:265: RuntimeWarning: coroutine 'backward_with_incompletude' was never awaited
+  loss.backward()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback

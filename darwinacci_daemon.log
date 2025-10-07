@@ -1,0 +1,153 @@
+✓ Incompletude Infinita carregada automaticamente
+2025-10-07 00:31:44,247 - INFO - 🧠 Darwinacci Daemon INICIADO
+2025-10-07 00:31:44,247 - INFO -    interval=120s pop=24 cycles=3 seed=77
+2025-10-07 00:31:44,248 - INFO - ✅ Diretórios críticos Darwinacci verificados/criados
+2025-10-07 00:31:44,248 - INFO - 🌟 DarwinacciOrchestrator initialized
+2025-10-07 00:31:44,248 - INFO -    Population: 24
+2025-10-07 00:31:44,248 - INFO -    Max cycles/call: 3
+2025-10-07 00:31:44,248 - INFO -    Darwinacci-Ω: AVAILABLE
+2025-10-07 00:31:44,259 - INFO - [Darwinacci] 📡 Prometheus on :8011
+2025-10-07 00:31:44,259 - INFO - [Darwinacci] Engine initialized: pop_size=24, max_cycles=3, seed=77, bins=89, novelty=(k=7, max=2000), arena_hist=8
+2025-10-07 00:31:44,259 - INFO - 🔥 Darwinacci-Ω ACTIVATED
+2025-10-07 00:31:44,259 - INFO -    Golden Spiral QD: 89 bins
+2025-10-07 00:31:44,259 - INFO -    Gödel-kick: Auto anti-stagnation
+2025-10-07 00:31:44,259 - INFO -    Fibonacci Time-Crystal: Adaptive scheduling
+2025-10-07 00:31:44,259 - INFO -    Novelty K-NN: Active search (k=7)
+2025-10-07 00:31:44,259 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:29:38.798881', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:31:44,387 - INFO - [Darwinacci] c=01 best=0.0000 acc=True cov=0.06 mut=0.105 cx=0.611 elite=4 worm=cdf4aae370
+2025-10-07 00:31:44,411 - INFO - [Darwinacci] c=02 best=0.3896 acc=True cov=0.06 mut=0.089 cx=0.697 elite=4 worm=de9031052a
+2025-10-07 00:31:44,440 - INFO - [Darwinacci] c=03 best=0.3907 acc=True cov=0.06 mut=0.114 cx=0.558 elite=4 worm=22ba97d4f5
+2025-10-07 00:31:44,441 - INFO - 🧬 Darwinacci Gen 1: best=0.3907, avg=0.0286, coverage=5.62%, novelty_archive=72
+2025-10-07 00:31:44,441 - INFO - 🧬 Darwinacci: gen=1 best=0.3907 avg=0.0286 cov=5.62% nnov=72
+2025-10-07 00:31:44,441 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:33:44,539 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:29:38.798881', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:33:44,643 - INFO - 🌡️ CPU high (97.8%): cycles 3 → 2
+2025-10-07 00:33:44,695 - INFO - [Darwinacci] c=01 best=0.3910 acc=True cov=0.06 mut=0.099 cx=0.644 elite=4 worm=fbddcdc844
+2025-10-07 00:33:44,736 - INFO - [Darwinacci] c=02 best=0.3912 acc=True cov=0.06 mut=0.084 cx=0.730 elite=4 worm=e3289fb8ac
+2025-10-07 00:33:44,739 - INFO - 🧬 Darwinacci Gen 2: best=0.3912, avg=0.0286, coverage=5.62%, novelty_archive=120
+2025-10-07 00:33:44,739 - INFO - 🧬 Darwinacci: gen=2 best=0.3912 avg=0.0286 cov=5.62% nnov=120
+2025-10-07 00:33:44,740 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:35:44,843 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:35:05.720119', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:35:44,947 - INFO - 🌡️ CPU high (96.4%): cycles 2 → 1
+2025-10-07 00:35:45,025 - INFO - [Darwinacci] c=01 best=0.3915 acc=True cov=0.06 mut=0.108 cx=0.591 elite=4 worm=d09a4d9599
+2025-10-07 00:35:45,031 - INFO - 🧬 Darwinacci Gen 3: best=0.3915, avg=0.0286, coverage=5.62%, novelty_archive=144
+2025-10-07 00:35:45,031 - INFO - 🧬 Darwinacci: gen=3 best=0.3915 avg=0.0286 cov=5.62% nnov=144
+2025-10-07 00:35:45,031 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:37:45,133 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:35:05.720119', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:37:45,238 - INFO - 🌡️ CPU high (96.9%): cycles 1 → 1
+2025-10-07 00:37:45,431 - INFO - [Darwinacci] c=01 best=0.3900 acc=False cov=0.06 mut=0.093 cx=0.677 elite=4 worm=f3f09dcd0d
+2025-10-07 00:37:45,472 - INFO - 🧬 Darwinacci Gen 4: best=0.3915, avg=0.0363, coverage=5.62%, novelty_archive=168
+2025-10-07 00:37:45,472 - INFO - 🧬 Darwinacci: gen=4 best=0.3915 avg=0.0363 cov=5.62% nnov=168
+2025-10-07 00:37:45,487 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:39:45,588 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:35:05.720119', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:39:45,790 - INFO - [Darwinacci] c=01 best=0.3900 acc=False cov=0.06 mut=0.118 cx=0.538 elite=4 worm=fb8c557c72
+2025-10-07 00:39:45,794 - INFO - 🧬 Darwinacci Gen 5: best=0.3915, avg=0.0363, coverage=5.62%, novelty_archive=192
+2025-10-07 00:39:45,794 - INFO - 🧬 Darwinacci: gen=5 best=0.3915 avg=0.0363 cov=5.62% nnov=192
+2025-10-07 00:39:45,795 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:41:45,895 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:40:06.014030', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:41:45,997 - INFO - 🌡️ CPU high (95.9%): cycles 1 → 1
+2025-10-07 00:41:46,117 - INFO - [Darwinacci] c=01 best=0.3898 acc=False cov=0.06 mut=0.102 cx=0.623 elite=4 worm=26c0762e73
+2025-10-07 00:41:46,126 - INFO - 🧬 Darwinacci Gen 6: best=0.3915, avg=0.0363, coverage=5.62%, novelty_archive=216
+2025-10-07 00:41:46,126 - INFO - 🧬 Darwinacci: gen=6 best=0.3915 avg=0.0363 cov=5.62% nnov=216
+2025-10-07 00:41:46,126 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:43:46,227 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:40:06.014030', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:43:46,331 - INFO - 🌡️ CPU high (97.6%): cycles 1 → 1
+2025-10-07 00:43:46,468 - INFO - [Darwinacci] c=01 best=0.3889 acc=False cov=0.06 mut=0.087 cx=0.709 elite=4 worm=ef9d161c8d
+2025-10-07 00:43:46,472 - INFO - 🧬 Darwinacci Gen 7: best=0.3915, avg=0.0363, coverage=5.62%, novelty_archive=240
+2025-10-07 00:43:46,472 - INFO - 🧬 Darwinacci: gen=7 best=0.3915 avg=0.0363 cov=5.62% nnov=240
+2025-10-07 00:43:46,473 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:45:46,573 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:45:06.271395', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:45:46,675 - INFO - 🌡️ CPU high (99.8%): cycles 1 → 1
+2025-10-07 00:45:46,913 - INFO - [Darwinacci] c=01 best=0.3873 acc=False cov=0.06 mut=0.112 cx=0.570 elite=4 worm=440fb99a49
+2025-10-07 00:45:46,918 - INFO - 🧬 Darwinacci Gen 8: best=0.3915, avg=0.0363, coverage=5.62%, novelty_archive=264
+2025-10-07 00:45:46,923 - INFO - 🧬 Darwinacci: gen=8 best=0.3915 avg=0.0363 cov=5.62% nnov=264
+2025-10-07 00:45:46,924 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:47:09,492 - INFO - 🧠 Darwinacci Daemon INICIADO
+2025-10-07 00:47:09,493 - INFO -    interval=120s pop=24 cycles=3 seed=77
+2025-10-07 00:47:09,493 - INFO - ✅ Diretórios críticos Darwinacci verificados/criados
+2025-10-07 00:47:09,493 - INFO - 🌟 DarwinacciOrchestrator initialized
+2025-10-07 00:47:09,493 - INFO -    Population: 24
+2025-10-07 00:47:09,493 - INFO -    Max cycles/call: 3
+2025-10-07 00:47:09,493 - INFO -    Darwinacci-Ω: AVAILABLE
+2025-10-07 00:47:11,888 - INFO - 🧠 Darwinacci Daemon INICIADO
+2025-10-07 00:47:11,888 - INFO -    interval=120s pop=24 cycles=3 seed=77
+2025-10-07 00:47:11,889 - INFO - ✅ Diretórios críticos Darwinacci verificados/criados
+2025-10-07 00:47:11,889 - INFO - 🌟 DarwinacciOrchestrator initialized
+2025-10-07 00:47:11,889 - INFO -    Population: 24
+2025-10-07 00:47:11,889 - INFO -    Max cycles/call: 3
+2025-10-07 00:47:11,889 - INFO -    Darwinacci-Ω: AVAILABLE
+2025-10-07 00:48:00,996 - INFO - [Darwinacci] 📡 Prometheus on :8011
+2025-10-07 00:48:00,996 - INFO - [Darwinacci] Engine initialized: pop_size=24, max_cycles=3, seed=77, bins=89, novelty=(k=7, max=2000), arena_hist=8
+2025-10-07 00:48:00,996 - INFO - 🔥 Darwinacci-Ω ACTIVATED
+2025-10-07 00:48:00,997 - INFO -    Golden Spiral QD: 89 bins
+2025-10-07 00:48:00,997 - INFO -    Gödel-kick: Auto anti-stagnation
+2025-10-07 00:48:00,997 - INFO -    Fibonacci Time-Crystal: Adaptive scheduling
+2025-10-07 00:48:00,997 - INFO -    Novelty K-NN: Active search (k=7)
+2025-10-07 00:48:00,997 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:45:06.271395', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:48:01,112 - INFO - 🌡️ CPU high (89.9%): cycles 3 → 2
+2025-10-07 00:48:01,131 - INFO - [Darwinacci] c=01 best=0.0000 acc=True cov=0.04 mut=0.105 cx=0.611 elite=4 worm=8e65c2d804
+2025-10-07 00:48:01,319 - INFO - [Darwinacci] c=02 best=0.7743 acc=True cov=0.07 mut=0.089 cx=0.697 elite=4 worm=841ee668ee
+2025-10-07 00:48:01,568 - INFO - 🧬 Darwinacci Gen 1: best=0.7743, avg=0.0479, coverage=6.74%, novelty_archive=48
+2025-10-07 00:48:01,569 - INFO - 🧬 Darwinacci: gen=1 best=0.7743 avg=0.0479 cov=6.74% nnov=48
+2025-10-07 00:48:01,569 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:48:01,698 - INFO - [Darwinacci] Engine initialized: pop_size=24, max_cycles=3, seed=77, bins=89, novelty=(k=7, max=2000), arena_hist=8
+2025-10-07 00:48:01,698 - INFO - 🔥 Darwinacci-Ω ACTIVATED
+2025-10-07 00:48:01,698 - INFO -    Golden Spiral QD: 89 bins
+2025-10-07 00:48:01,698 - INFO -    Gödel-kick: Auto anti-stagnation
+2025-10-07 00:48:01,698 - INFO -    Fibonacci Time-Crystal: Adaptive scheduling
+2025-10-07 00:48:01,699 - INFO -    Novelty K-NN: Active search (k=7)
+2025-10-07 00:48:01,699 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:45:06.271395', 'source': 'intelligence_nexus', 'feedback': {'directive': 'INCREASE_EXPLORATION', 'mutation_rate_delta': 0.1, 'reason': 'Estagnação detectada', 'target': 'coverage', 'target_value': 0.3}}
+2025-10-07 00:48:01,833 - INFO - 🌡️ CPU high (88.0%): cycles 3 → 2
+2025-10-07 00:48:01,922 - INFO - [Darwinacci] c=01 best=0.0000 acc=True cov=0.04 mut=0.105 cx=0.611 elite=4 worm=66554409b2
+2025-10-07 00:48:02,132 - INFO - [Darwinacci] c=02 best=0.3883 acc=True cov=0.04 mut=0.089 cx=0.697 elite=4 worm=1f19f94154
+2025-10-07 00:48:02,188 - INFO - 🧬 Darwinacci Gen 1: best=0.3883, avg=0.0278, coverage=4.49%, novelty_archive=48
+2025-10-07 00:48:02,188 - INFO - 🧬 Darwinacci: gen=1 best=0.3883 avg=0.0278 cov=4.49% nnov=48
+2025-10-07 00:48:02,189 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:50:01,671 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:48:34.282775', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:50:01,772 - INFO - 🌡️ CPU high (98.1%): cycles 2 → 1
+2025-10-07 00:50:01,917 - INFO - [Darwinacci] c=01 best=0.3894 acc=False cov=0.07 mut=0.114 cx=0.558 elite=4 worm=bcd2a569a3
+2025-10-07 00:50:01,921 - INFO - 🧬 Darwinacci Gen 2: best=0.7743, avg=0.0608, coverage=6.74%, novelty_archive=72
+2025-10-07 00:50:01,922 - INFO - 🧬 Darwinacci: gen=2 best=0.7743 avg=0.0608 cov=6.74% nnov=72
+2025-10-07 00:50:01,923 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:50:02,287 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:48:34.282775', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:50:02,389 - INFO - 🌡️ CPU high (99.6%): cycles 2 → 1
+2025-10-07 00:50:02,466 - INFO - [Darwinacci] c=01 best=0.3891 acc=True cov=0.04 mut=0.114 cx=0.558 elite=4 worm=403a6c103c
+2025-10-07 00:50:02,484 - INFO - 🧬 Darwinacci Gen 2: best=0.3891, avg=0.0278, coverage=4.49%, novelty_archive=72
+2025-10-07 00:50:02,484 - INFO - 🧬 Darwinacci: gen=2 best=0.3891 avg=0.0278 cov=4.49% nnov=72
+2025-10-07 00:50:02,486 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:52:02,023 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:48:34.282775', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:52:02,124 - INFO - 🌡️ CPU high (98.7%): cycles 1 → 1
+2025-10-07 00:52:02,251 - INFO - [Darwinacci] c=01 best=0.3904 acc=False cov=0.07 mut=0.099 cx=0.644 elite=4 worm=18ae2e088a
+2025-10-07 00:52:02,266 - INFO - 🧬 Darwinacci Gen 3: best=0.7743, avg=0.0609, coverage=6.74%, novelty_archive=96
+2025-10-07 00:52:02,266 - INFO - 🧬 Darwinacci: gen=3 best=0.7743 avg=0.0609 cov=6.74% nnov=96
+2025-10-07 00:52:02,279 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:52:02,583 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:48:34.282775', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:52:02,684 - INFO - 🌡️ CPU high (100.0%): cycles 1 → 1
+2025-10-07 00:52:02,739 - INFO - [Darwinacci] c=01 best=0.3913 acc=True cov=0.04 mut=0.099 cx=0.644 elite=4 worm=001ed0cd20
+2025-10-07 00:52:02,752 - INFO - 🧬 Darwinacci Gen 3: best=0.3913, avg=0.0279, coverage=4.49%, novelty_archive=96
+2025-10-07 00:52:02,752 - INFO - 🧬 Darwinacci: gen=3 best=0.3913 avg=0.0279 cov=4.49% nnov=96
+2025-10-07 00:52:02,752 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:54:02,381 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:53:34.386327', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:54:02,487 - INFO - 🌡️ CPU high (99.8%): cycles 1 → 1
+2025-10-07 00:54:02,682 - INFO - [Darwinacci] c=01 best=0.3885 acc=False cov=0.07 mut=0.084 cx=0.730 elite=4 worm=14d6542205
+2025-10-07 00:54:02,687 - INFO - 🧬 Darwinacci Gen 4: best=0.7743, avg=0.0642, coverage=6.74%, novelty_archive=120
+2025-10-07 00:54:02,688 - INFO - 🧬 Darwinacci: gen=4 best=0.7743 avg=0.0642 cov=6.74% nnov=120
+2025-10-07 00:54:02,688 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:54:02,851 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:53:34.386327', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:54:02,952 - INFO - 🌡️ CPU high (100.0%): cycles 1 → 1
+2025-10-07 00:54:03,015 - INFO - [Darwinacci] c=01 best=0.3912 acc=False cov=0.04 mut=0.084 cx=0.730 elite=4 worm=6067d73863
+2025-10-07 00:54:03,025 - INFO - 🧬 Darwinacci Gen 4: best=0.3913, avg=0.0351, coverage=4.49%, novelty_archive=120
+2025-10-07 00:54:03,025 - INFO - 🧬 Darwinacci: gen=4 best=0.3913 avg=0.0351 cov=4.49% nnov=120
+2025-10-07 00:54:03,025 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:56:02,787 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:53:34.386327', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:56:02,888 - INFO - 🌡️ CPU high (99.8%): cycles 1 → 1
+2025-10-07 00:56:03,003 - INFO - [Darwinacci] c=01 best=0.3878 acc=False cov=0.07 mut=0.108 cx=0.591 elite=4 worm=3325e0f622
+2025-10-07 00:56:03,007 - INFO - 🧬 Darwinacci Gen 5: best=0.7743, avg=0.0642, coverage=6.74%, novelty_archive=144
+2025-10-07 00:56:03,007 - INFO - 🧬 Darwinacci: gen=5 best=0.7743 avg=0.0642 cov=6.74% nnov=144
+2025-10-07 00:56:03,007 - INFO - 📤 Transfer publicado para V7 bridge
+2025-10-07 00:56:03,123 - WARNING - ⚠️ Feedback inválido ignorado: {'timestamp': '2025-10-07T00:53:34.386327', 'source': 'intelligence_nexus', 'feedback': {'directive': 'MAINTAIN_COURSE', 'mutation_rate_delta': 0.0, 'reason': 'Sistema progredindo normalmente'}}
+2025-10-07 00:56:03,224 - INFO - 🌡️ CPU high (98.5%): cycles 1 → 1
+2025-10-07 00:56:03,485 - INFO - [Darwinacci] c=01 best=0.3915 acc=True cov=0.04 mut=0.108 cx=0.591 elite=4 worm=2d1ebd798c
+2025-10-07 00:56:03,511 - INFO - 🧬 Darwinacci Gen 5: best=0.3915, avg=0.0351, coverage=4.49%, novelty_archive=144
+2025-10-07 00:56:03,511 - INFO - 🧬 Darwinacci: gen=5 best=0.3915 avg=0.0351 cov=4.49% nnov=144
+2025-10-07 00:56:03,511 - INFO - 📤 Transfer publicado para V7 bridge

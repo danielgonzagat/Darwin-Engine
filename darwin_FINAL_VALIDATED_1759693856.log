@@ -1,0 +1,1932 @@
+✓ Incompletude Infinita carregada automaticamente
+2025-10-05 19:50:58,521 - INFO - ✅ Darwinacci-Ω available
+2025-10-05 19:50:58,521 - INFO - 🧬 Darwin Runner V2 (Darwinacci-Ω) initialized
+2025-10-05 19:50:58,521 - INFO -    Max generations: 10000
+2025-10-05 19:50:58,521 - INFO -    Population: 50
+2025-10-05 19:50:58,521 - INFO - ============================================================
+2025-10-05 19:50:58,521 - INFO - 🧬 DARWIN EVOLUTION V2 (Darwinacci-Ω)
+2025-10-05 19:50:58,522 - INFO - ============================================================
+2025-10-05 19:50:58,522 - INFO - 🚀 Initializing Darwinacci engine...
+2025-10-05 19:50:58,522 - INFO - [Darwinacci] Engine initialized: pop_size=50, max_cycles=10, seed=42
+2025-10-05 19:50:58,522 - INFO - 🧠 Universal Connector initialized
+2025-10-05 19:50:58,522 - INFO - 🔌 Connecting Darwin Runner → Darwinacci...
+2025-10-05 19:50:58,522 - INFO -    ✅ Darwin Runner connected (replacement mode)
+2025-10-05 19:50:58,522 - INFO - 🔌 Connecting Database → Darwinacci...
+2025-10-05 19:50:58,522 - INFO -    ✅ Database connected
+2025-10-05 19:50:59,499 - INFO - Note: NumExpr detected 48 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2025-10-05 19:50:59,499 - INFO - NumExpr defaulting to 16 threads.
+2025-10-05 19:51:07,029 - INFO - 🌟 Darwinacci-Ω modules imported successfully!
+2025-10-05 19:51:07,030 - INFO - ✅ Darwinacci-Ω import successful - advanced evolutionary engine ready
+2025-10-05 19:51:07,031 - INFO -    🔗 V7 import available for future connection
+2025-10-05 19:51:07,031 - INFO - 🧠 Universal Connector ACTIVATED
+2025-10-05 19:51:07,031 - INFO -    Connections: 2
+2025-10-05 19:51:07,031 - INFO -    Synapses: 3
+2025-10-05 19:51:07,031 - INFO -    Synapse map:
+2025-10-05 19:51:07,031 - INFO -       darwinacci→darwin_runner: 1.00
+2025-10-05 19:51:07,031 - INFO -       darwinacci→db: 0.50
+2025-10-05 19:51:07,031 - INFO -       db→darwinacci: 0.30
+2025-10-05 19:51:07,031 - INFO - ✅ Darwinacci engine initialized and connected
+2025-10-05 19:51:07,031 - INFO - 
+============================================================
+2025-10-05 19:51:07,031 - INFO - 🧬 Generation 1/10000
+2025-10-05 19:51:07,031 - INFO - ============================================================
+2025-10-05 19:51:07,068 - INFO - [Darwinacci] c=01 best=0.0000 acc=True cov=0.04 mut=0.105 cx=0.611 elite=4 worm=7f299dfce5
+2025-10-05 19:51:07,143 - INFO - [Darwinacci] c=02 best=0.7448 acc=True cov=0.08 mut=0.089 cx=0.697 elite=4 worm=6b97311fc2
+2025-10-05 19:51:07,250 - INFO - [Darwinacci] c=03 best=0.7344 acc=False cov=0.11 mut=0.114 cx=0.558 elite=4 worm=029710ddb6
+2025-10-05 19:51:07,399 - INFO - [Darwinacci] c=04 best=0.5837 acc=False cov=0.11 mut=0.099 cx=0.644 elite=4 worm=714f66a810
+2025-10-05 19:51:07,635 - INFO - [Darwinacci] c=05 best=0.5432 acc=False cov=0.15 mut=0.084 cx=0.730 elite=4 worm=87c28bbd4f
+2025-10-05 19:51:07,638 - INFO - 📊 Results:
+2025-10-05 19:51:07,638 - INFO -    Best score: 0.744756
+2025-10-05 19:51:07,638 - INFO -    Avg fitness: 0.589483
+2025-10-05 19:51:07,638 - INFO -    Coverage: 14.61%
+2025-10-05 19:51:07,638 - INFO -    Archive size: 13
+2025-10-05 19:51:07,639 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen1.json
+2025-10-05 19:51:07,679 - INFO - ⏱️  Generation time: 0.6s
+2025-10-05 19:51:08,680 - INFO - 
+============================================================
+2025-10-05 19:51:08,681 - INFO - 🧬 Generation 2/10000
+2025-10-05 19:51:08,681 - INFO - ============================================================
+2025-10-05 19:51:08,887 - INFO - [Darwinacci] c=01 best=0.4928 acc=False cov=0.16 mut=0.108 cx=0.591 elite=4 worm=780c3ea76f
+2025-10-05 19:51:09,258 - INFO - [Darwinacci] c=02 best=0.4349 acc=False cov=0.16 mut=0.093 cx=0.677 elite=4 worm=77eb9af2a4
+2025-10-05 19:51:09,540 - INFO - [Darwinacci] c=03 best=0.4097 acc=False cov=0.16 mut=0.118 cx=0.538 elite=4 worm=fdfb062efe
+2025-10-05 19:51:09,958 - INFO - [Darwinacci] c=04 best=0.3903 acc=False cov=0.18 mut=0.102 cx=0.623 elite=4 worm=7f1dd9a541
+2025-10-05 19:51:10,475 - INFO - [Darwinacci] c=05 best=0.3723 acc=False cov=0.20 mut=0.087 cx=0.709 elite=4 worm=db6d7d077b
+2025-10-05 19:51:10,484 - INFO - 📊 Results:
+2025-10-05 19:51:10,485 - INFO -    Best score: 0.744756
+2025-10-05 19:51:10,485 - INFO -    Avg fitness: 0.561005
+2025-10-05 19:51:10,485 - INFO -    Coverage: 20.22%
+2025-10-05 19:51:10,485 - INFO -    Archive size: 18
+2025-10-05 19:51:10,485 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen2.json
+2025-10-05 19:51:10,513 - INFO - ⏱️  Generation time: 1.8s
+2025-10-05 19:51:11,515 - INFO - 
+============================================================
+2025-10-05 19:51:11,515 - INFO - 🧬 Generation 3/10000
+2025-10-05 19:51:11,515 - INFO - ============================================================
+2025-10-05 19:51:11,987 - INFO - [Darwinacci] c=01 best=0.3499 acc=False cov=0.21 mut=0.112 cx=0.570 elite=4 worm=7830ed9c49
+2025-10-05 19:51:12,536 - INFO - [Darwinacci] c=02 best=0.3354 acc=False cov=0.21 mut=0.097 cx=0.656 elite=4 worm=ec3d03a45d
+2025-10-05 19:51:13,105 - INFO - [Darwinacci] c=03 best=0.3456 acc=False cov=0.21 mut=0.081 cx=0.742 elite=4 worm=566686e67c
+2025-10-05 19:51:13,987 - INFO - [Darwinacci] c=04 best=0.3240 acc=False cov=0.22 mut=0.106 cx=0.603 elite=4 worm=001530ea97
+2025-10-05 19:51:15,467 - INFO - [Darwinacci] c=05 best=0.2887 acc=False cov=0.22 mut=0.091 cx=0.689 elite=4 worm=6b76bc7a27
+2025-10-05 19:51:15,475 - INFO - 📊 Results:
+2025-10-05 19:51:15,476 - INFO -    Best score: 0.744756
+2025-10-05 19:51:15,476 - INFO -    Avg fitness: 0.537090
+2025-10-05 19:51:15,476 - INFO -    Coverage: 22.47%
+2025-10-05 19:51:15,476 - INFO -    Archive size: 20
+2025-10-05 19:51:15,476 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen3.json
+2025-10-05 19:51:15,489 - INFO - ⏱️  Generation time: 4.0s
+2025-10-05 19:51:16,493 - INFO - 
+============================================================
+2025-10-05 19:51:16,493 - INFO - 🧬 Generation 4/10000
+2025-10-05 19:51:16,493 - INFO - ============================================================
+2025-10-05 19:51:17,267 - INFO - [Darwinacci] c=01 best=0.2936 acc=False cov=0.22 mut=0.116 cx=0.550 elite=4 worm=c4aa6a43ab
+2025-10-05 19:51:18,032 - INFO - [Darwinacci] c=02 best=0.2783 acc=False cov=0.22 mut=0.100 cx=0.636 elite=4 worm=f499b1ac31
+2025-10-05 19:51:18,797 - INFO - [Darwinacci] c=03 best=0.2825 acc=False cov=0.24 mut=0.085 cx=0.722 elite=4 worm=439e21f29e
+2025-10-05 19:51:19,538 - INFO - [Darwinacci] c=04 best=0.3137 acc=False cov=0.25 mut=0.110 cx=0.583 elite=4 worm=18c8a57ce1
+2025-10-05 19:51:20,327 - INFO - [Darwinacci] c=05 best=0.2589 acc=False cov=0.25 mut=0.094 cx=0.669 elite=4 worm=7b31169556
+2025-10-05 19:51:20,331 - INFO - 📊 Results:
+2025-10-05 19:51:20,332 - INFO -    Best score: 0.744756
+2025-10-05 19:51:20,332 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:51:20,332 - INFO -    Coverage: 24.72%
+2025-10-05 19:51:20,332 - INFO -    Archive size: 22
+2025-10-05 19:51:20,332 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen4.json
+2025-10-05 19:51:20,345 - INFO - ⏱️  Generation time: 3.9s
+2025-10-05 19:51:21,347 - INFO - 
+============================================================
+2025-10-05 19:51:21,347 - INFO - 🧬 Generation 5/10000
+2025-10-05 19:51:21,347 - INFO - ============================================================
+2025-10-05 19:51:22,074 - INFO - [Darwinacci] c=01 best=0.3013 acc=False cov=0.25 mut=0.119 cx=0.530 elite=4 worm=5dbd71f93e
+2025-10-05 19:51:23,121 - INFO - [Darwinacci] c=02 best=0.2642 acc=False cov=0.25 mut=0.104 cx=0.616 elite=4 worm=90e0b792df
+2025-10-05 19:51:23,903 - INFO - [Darwinacci] c=03 best=0.2463 acc=False cov=0.25 mut=0.089 cx=0.702 elite=4 worm=2408eef26b
+2025-10-05 19:51:24,723 - INFO - [Darwinacci] c=04 best=0.2655 acc=False cov=0.25 mut=0.113 cx=0.563 elite=4 worm=d34aa5f3b9
+2025-10-05 19:51:25,623 - INFO - [Darwinacci] c=05 best=0.2403 acc=False cov=0.25 mut=0.098 cx=0.649 elite=4 worm=ee80d5b3ad
+2025-10-05 19:51:25,627 - INFO - 📊 Results:
+2025-10-05 19:51:25,627 - INFO -    Best score: 0.744756
+2025-10-05 19:51:25,627 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:51:25,627 - INFO -    Coverage: 24.72%
+2025-10-05 19:51:25,628 - INFO -    Archive size: 22
+2025-10-05 19:51:25,628 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen5.json
+2025-10-05 19:51:25,641 - INFO - ⏱️  Generation time: 4.3s
+2025-10-05 19:51:26,642 - INFO - 
+============================================================
+2025-10-05 19:51:26,642 - INFO - 🧬 Generation 6/10000
+2025-10-05 19:51:26,642 - INFO - ============================================================
+2025-10-05 19:51:27,551 - INFO - [Darwinacci] c=01 best=0.2244 acc=False cov=0.25 mut=0.083 cx=0.735 elite=4 worm=fe1b74956c
+2025-10-05 19:51:28,514 - INFO - [Darwinacci] c=02 best=0.2261 acc=False cov=0.25 mut=0.107 cx=0.595 elite=4 worm=fcaf3c952f
+2025-10-05 19:51:29,629 - INFO - [Darwinacci] c=03 best=0.2596 acc=False cov=0.25 mut=0.092 cx=0.681 elite=4 worm=49d48fb60f
+2025-10-05 19:51:30,812 - INFO - [Darwinacci] c=04 best=0.2326 acc=False cov=0.25 mut=0.117 cx=0.542 elite=4 worm=1ad01e3ece
+2025-10-05 19:51:31,922 - INFO - [Darwinacci] c=05 best=0.1931 acc=False cov=0.25 mut=0.102 cx=0.628 elite=4 worm=c17dbae5b3
+2025-10-05 19:51:31,925 - INFO - 📊 Results:
+2025-10-05 19:51:31,926 - INFO -    Best score: 0.744756
+2025-10-05 19:51:31,926 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:51:31,926 - INFO -    Coverage: 24.72%
+2025-10-05 19:51:31,926 - INFO -    Archive size: 22
+2025-10-05 19:51:31,926 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen6.json
+2025-10-05 19:51:31,952 - INFO - ⏱️  Generation time: 5.3s
+2025-10-05 19:51:32,953 - INFO - 
+============================================================
+2025-10-05 19:51:32,953 - INFO - 🧬 Generation 7/10000
+2025-10-05 19:51:32,953 - INFO - ============================================================
+2025-10-05 19:51:34,237 - INFO - [Darwinacci] c=01 best=0.2116 acc=False cov=0.25 mut=0.086 cx=0.714 elite=4 worm=787195050c
+2025-10-05 19:51:35,521 - INFO - [Darwinacci] c=02 best=0.2227 acc=False cov=0.25 mut=0.111 cx=0.575 elite=4 worm=0ed09bcede
+2025-10-05 19:51:37,029 - INFO - [Darwinacci] c=03 best=0.2230 acc=False cov=0.25 mut=0.096 cx=0.661 elite=4 worm=092cf34846
+2025-10-05 19:51:38,627 - INFO - [Darwinacci] c=04 best=0.1863 acc=False cov=0.25 mut=0.081 cx=0.747 elite=4 worm=5c0aebc52d
+2025-10-05 19:51:40,423 - INFO - [Darwinacci] c=05 best=0.2180 acc=False cov=0.25 mut=0.105 cx=0.608 elite=4 worm=14b7a21ab0
+2025-10-05 19:51:40,427 - INFO - 📊 Results:
+2025-10-05 19:51:40,427 - INFO -    Best score: 0.744756
+2025-10-05 19:51:40,427 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:51:40,427 - INFO -    Coverage: 24.72%
+2025-10-05 19:51:40,427 - INFO -    Archive size: 22
+2025-10-05 19:51:40,442 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen7.json
+2025-10-05 19:51:40,455 - INFO - ⏱️  Generation time: 7.5s
+2025-10-05 19:51:41,456 - INFO - 
+============================================================
+2025-10-05 19:51:41,456 - INFO - 🧬 Generation 8/10000
+2025-10-05 19:51:41,456 - INFO - ============================================================
+2025-10-05 19:51:43,066 - INFO - [Darwinacci] c=01 best=0.1998 acc=False cov=0.25 mut=0.090 cx=0.694 elite=4 worm=56ed530c7f
+2025-10-05 19:51:45,198 - INFO - [Darwinacci] c=02 best=0.2181 acc=False cov=0.25 mut=0.115 cx=0.555 elite=4 worm=f0139c455f
+2025-10-05 19:51:46,876 - INFO - [Darwinacci] c=03 best=0.1895 acc=False cov=0.25 mut=0.099 cx=0.641 elite=4 worm=9327d7a51f
+2025-10-05 19:51:49,211 - INFO - [Darwinacci] c=04 best=0.1820 acc=False cov=0.25 mut=0.084 cx=0.727 elite=4 worm=bd25e3fe51
+2025-10-05 19:51:51,767 - INFO - [Darwinacci] c=05 best=0.1685 acc=False cov=0.25 mut=0.109 cx=0.588 elite=4 worm=92e961f5b5
+2025-10-05 19:51:51,792 - INFO - 📊 Results:
+2025-10-05 19:51:51,792 - INFO -    Best score: 0.744756
+2025-10-05 19:51:51,792 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:51:51,792 - INFO -    Coverage: 24.72%
+2025-10-05 19:51:51,792 - INFO -    Archive size: 22
+2025-10-05 19:51:51,792 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen8.json
+2025-10-05 19:51:51,821 - INFO - ⏱️  Generation time: 10.4s
+2025-10-05 19:51:52,823 - INFO - 
+============================================================
+2025-10-05 19:51:52,823 - INFO - 🧬 Generation 9/10000
+2025-10-05 19:51:52,823 - INFO - ============================================================
+2025-10-05 19:51:54,627 - INFO - [Darwinacci] c=01 best=0.1651 acc=False cov=0.25 mut=0.094 cx=0.674 elite=4 worm=bca698060d
+2025-10-05 19:51:56,107 - INFO - [Darwinacci] c=02 best=0.1848 acc=False cov=0.25 mut=0.118 cx=0.535 elite=4 worm=9f92c20df3
+2025-10-05 19:51:57,885 - INFO - [Darwinacci] c=03 best=0.1906 acc=False cov=0.25 mut=0.103 cx=0.621 elite=4 worm=6b1cd59078
+2025-10-05 19:51:59,725 - INFO - [Darwinacci] c=04 best=0.3440 acc=False cov=0.25 mut=0.088 cx=0.706 elite=4 worm=b3a4d78f54
+2025-10-05 19:52:01,463 - INFO - [Darwinacci] c=05 best=0.2641 acc=False cov=0.25 mut=0.112 cx=0.567 elite=4 worm=c054a793b3
+2025-10-05 19:52:01,471 - INFO - 📊 Results:
+2025-10-05 19:52:01,471 - INFO -    Best score: 0.744756
+2025-10-05 19:52:01,471 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:52:01,471 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:01,471 - INFO -    Archive size: 22
+2025-10-05 19:52:01,472 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen9.json
+2025-10-05 19:52:01,498 - INFO - ⏱️  Generation time: 8.7s
+2025-10-05 19:52:02,506 - INFO - 
+============================================================
+2025-10-05 19:52:02,506 - INFO - 🧬 Generation 10/10000
+2025-10-05 19:52:02,506 - INFO - ============================================================
+2025-10-05 19:52:04,273 - INFO - [Darwinacci] c=01 best=0.1942 acc=False cov=0.25 mut=0.097 cx=0.653 elite=4 worm=cb0d79882e
+2025-10-05 19:52:06,311 - INFO - [Darwinacci] c=02 best=0.2102 acc=False cov=0.25 mut=0.082 cx=0.739 elite=4 worm=488c2f47d0
+2025-10-05 19:52:08,017 - INFO - [Darwinacci] c=03 best=0.2551 acc=False cov=0.25 mut=0.107 cx=0.600 elite=4 worm=a884488a65
+2025-10-05 19:52:09,555 - INFO - [Darwinacci] c=04 best=0.2057 acc=False cov=0.25 mut=0.091 cx=0.686 elite=4 worm=b587a87305
+2025-10-05 19:52:11,143 - INFO - [Darwinacci] c=05 best=0.1914 acc=False cov=0.25 mut=0.116 cx=0.547 elite=4 worm=d063191bcb
+2025-10-05 19:52:11,151 - INFO - 📊 Results:
+2025-10-05 19:52:11,151 - INFO -    Best score: 0.744756
+2025-10-05 19:52:11,151 - INFO -    Avg fitness: 0.512510
+2025-10-05 19:52:11,151 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:11,151 - INFO -    Archive size: 22
+2025-10-05 19:52:11,151 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen10.json
+2025-10-05 19:52:11,174 - INFO - ⏱️  Generation time: 8.7s
+2025-10-05 19:52:12,181 - INFO - 
+============================================================
+2025-10-05 19:52:12,181 - INFO - 🧬 Generation 11/10000
+2025-10-05 19:52:12,181 - INFO - ============================================================
+2025-10-05 19:52:13,730 - INFO - [Darwinacci] c=01 best=0.2375 acc=False cov=0.25 mut=0.101 cx=0.633 elite=4 worm=82350d62a6
+2025-10-05 19:52:15,383 - INFO - [Darwinacci] c=02 best=0.2198 acc=False cov=0.25 mut=0.086 cx=0.719 elite=4 worm=75c229118e
+2025-10-05 19:52:17,007 - INFO - [Darwinacci] c=03 best=0.2082 acc=False cov=0.25 mut=0.110 cx=0.580 elite=4 worm=7309a51627
+2025-10-05 19:52:18,527 - INFO - [Darwinacci] c=04 best=0.2926 acc=False cov=0.25 mut=0.095 cx=0.666 elite=4 worm=e0b2138747
+2025-10-05 19:52:20,211 - INFO - [Darwinacci] c=05 best=0.1918 acc=False cov=0.25 mut=0.120 cx=0.527 elite=4 worm=b99fa1eb8e
+2025-10-05 19:52:20,215 - INFO - 📊 Results:
+2025-10-05 19:52:20,216 - INFO -    Best score: 0.744756
+2025-10-05 19:52:20,216 - INFO -    Avg fitness: 0.514044
+2025-10-05 19:52:20,216 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:20,216 - INFO -    Archive size: 22
+2025-10-05 19:52:20,216 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen11.json
+2025-10-05 19:52:20,229 - INFO - ⏱️  Generation time: 8.0s
+2025-10-05 19:52:21,230 - INFO - 
+============================================================
+2025-10-05 19:52:21,231 - INFO - 🧬 Generation 12/10000
+2025-10-05 19:52:21,231 - INFO - ============================================================
+2025-10-05 19:52:22,762 - INFO - [Darwinacci] c=01 best=0.2258 acc=False cov=0.25 mut=0.104 cx=0.613 elite=4 worm=93d0afcc70
+2025-10-05 19:52:24,503 - INFO - [Darwinacci] c=02 best=0.2279 acc=False cov=0.25 mut=0.089 cx=0.699 elite=4 worm=23041c9e9b
+2025-10-05 19:52:26,012 - INFO - [Darwinacci] c=03 best=0.2218 acc=False cov=0.25 mut=0.114 cx=0.560 elite=4 worm=074e57ddbf
+2025-10-05 19:52:27,637 - INFO - [Darwinacci] c=04 best=0.2837 acc=False cov=0.25 mut=0.099 cx=0.646 elite=4 worm=34c9786d1e
+2025-10-05 19:52:29,309 - INFO - [Darwinacci] c=05 best=0.2125 acc=False cov=0.25 mut=0.083 cx=0.732 elite=4 worm=a88b7b3a00
+2025-10-05 19:52:29,325 - INFO - 📊 Results:
+2025-10-05 19:52:29,325 - INFO -    Best score: 0.744756
+2025-10-05 19:52:29,325 - INFO -    Avg fitness: 0.514412
+2025-10-05 19:52:29,325 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:29,325 - INFO -    Archive size: 22
+2025-10-05 19:52:29,326 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen12.json
+2025-10-05 19:52:29,339 - INFO - ⏱️  Generation time: 8.1s
+2025-10-05 19:52:30,342 - INFO - 
+============================================================
+2025-10-05 19:52:30,343 - INFO - 🧬 Generation 13/10000
+2025-10-05 19:52:30,343 - INFO - ============================================================
+2025-10-05 19:52:31,861 - INFO - [Darwinacci] c=01 best=0.1922 acc=False cov=0.25 mut=0.108 cx=0.592 elite=4 worm=b5b5cf56f0
+2025-10-05 19:52:33,541 - INFO - [Darwinacci] c=02 best=0.2000 acc=False cov=0.25 mut=0.093 cx=0.678 elite=4 worm=9d3f66c90e
+2025-10-05 19:52:35,361 - INFO - [Darwinacci] c=03 best=0.1903 acc=False cov=0.25 mut=0.117 cx=0.539 elite=4 worm=40605f605c
+2025-10-05 19:52:37,311 - INFO - [Darwinacci] c=04 best=0.2170 acc=False cov=0.25 mut=0.102 cx=0.625 elite=4 worm=d0f9ce1f1a
+2025-10-05 19:52:39,116 - INFO - [Darwinacci] c=05 best=0.2063 acc=False cov=0.25 mut=0.087 cx=0.711 elite=4 worm=aa3ecc90a7
+2025-10-05 19:52:39,120 - INFO - 📊 Results:
+2025-10-05 19:52:39,120 - INFO -    Best score: 0.744756
+2025-10-05 19:52:39,121 - INFO -    Avg fitness: 0.514412
+2025-10-05 19:52:39,121 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:39,121 - INFO -    Archive size: 22
+2025-10-05 19:52:39,121 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen13.json
+2025-10-05 19:52:39,134 - INFO - ⏱️  Generation time: 8.8s
+2025-10-05 19:52:40,139 - INFO - 
+============================================================
+2025-10-05 19:52:40,139 - INFO - 🧬 Generation 14/10000
+2025-10-05 19:52:40,139 - INFO - ============================================================
+2025-10-05 19:52:42,137 - INFO - [Darwinacci] c=01 best=0.3121 acc=False cov=0.25 mut=0.112 cx=0.572 elite=4 worm=36b6b25ba9
+2025-10-05 19:52:43,910 - INFO - [Darwinacci] c=02 best=0.1825 acc=False cov=0.25 mut=0.096 cx=0.658 elite=4 worm=2626fe6d9b
+2025-10-05 19:52:45,490 - INFO - [Darwinacci] c=03 best=0.2133 acc=False cov=0.25 mut=0.081 cx=0.744 elite=4 worm=fb867a3293
+2025-10-05 19:52:47,555 - INFO - [Darwinacci] c=04 best=0.2709 acc=False cov=0.25 mut=0.106 cx=0.605 elite=4 worm=262129de08
+2025-10-05 19:52:49,263 - INFO - [Darwinacci] c=05 best=0.3035 acc=False cov=0.25 mut=0.090 cx=0.691 elite=4 worm=9ef0d9d307
+2025-10-05 19:52:49,270 - INFO - 📊 Results:
+2025-10-05 19:52:49,271 - INFO -    Best score: 0.744756
+2025-10-05 19:52:49,271 - INFO -    Avg fitness: 0.514412
+2025-10-05 19:52:49,271 - INFO -    Coverage: 24.72%
+2025-10-05 19:52:49,271 - INFO -    Archive size: 22
+2025-10-05 19:52:49,271 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen14.json
+2025-10-05 19:52:49,317 - INFO - ⏱️  Generation time: 9.2s
+2025-10-05 19:52:50,318 - INFO - 
+============================================================
+2025-10-05 19:52:50,318 - INFO - 🧬 Generation 15/10000
+2025-10-05 19:52:50,318 - INFO - ============================================================
+2025-10-05 19:52:52,380 - INFO - [Darwinacci] c=01 best=0.3231 acc=False cov=0.25 mut=0.115 cx=0.552 elite=4 worm=38d118b7cb
+2025-10-05 19:52:54,795 - INFO - [Darwinacci] c=02 best=0.2274 acc=False cov=0.25 mut=0.100 cx=0.638 elite=4 worm=0e679911bc
+2025-10-05 19:52:57,253 - INFO - [Darwinacci] c=03 best=0.3219 acc=False cov=0.25 mut=0.085 cx=0.724 elite=4 worm=4dae4774ae
+2025-10-05 19:53:00,537 - INFO - [Darwinacci] c=04 best=0.2221 acc=False cov=0.25 mut=0.109 cx=0.585 elite=4 worm=bcdbfa627c
+2025-10-05 19:53:02,996 - INFO - [Darwinacci] c=05 best=0.2429 acc=False cov=0.25 mut=0.094 cx=0.671 elite=4 worm=e3d3e74365
+2025-10-05 19:53:03,014 - INFO - 📊 Results:
+2025-10-05 19:53:03,014 - INFO -    Best score: 0.744756
+2025-10-05 19:53:03,014 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:53:03,014 - INFO -    Coverage: 24.72%
+2025-10-05 19:53:03,014 - INFO -    Archive size: 22
+2025-10-05 19:53:03,014 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen15.json
+2025-10-05 19:53:03,028 - INFO - ⏱️  Generation time: 12.7s
+2025-10-05 19:53:04,031 - INFO - 
+============================================================
+2025-10-05 19:53:04,031 - INFO - 🧬 Generation 16/10000
+2025-10-05 19:53:04,031 - INFO - ============================================================
+2025-10-05 19:53:06,368 - INFO - [Darwinacci] c=01 best=0.1962 acc=False cov=0.25 mut=0.119 cx=0.532 elite=4 worm=72c0203c86
+2025-10-05 19:53:08,887 - INFO - [Darwinacci] c=02 best=0.1851 acc=False cov=0.25 mut=0.104 cx=0.618 elite=4 worm=6c7d84022c
+2025-10-05 19:53:10,765 - INFO - [Darwinacci] c=03 best=0.1771 acc=False cov=0.25 mut=0.088 cx=0.704 elite=4 worm=8cca3323e5
+2025-10-05 19:53:13,012 - INFO - [Darwinacci] c=04 best=0.2141 acc=False cov=0.25 mut=0.113 cx=0.564 elite=4 worm=5b90ab7b6b
+2025-10-05 19:53:15,090 - INFO - [Darwinacci] c=05 best=0.2140 acc=False cov=0.25 mut=0.098 cx=0.650 elite=4 worm=78f7a6e443
+2025-10-05 19:53:15,094 - INFO - 📊 Results:
+2025-10-05 19:53:15,094 - INFO -    Best score: 0.744756
+2025-10-05 19:53:15,094 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:53:15,094 - INFO -    Coverage: 24.72%
+2025-10-05 19:53:15,094 - INFO -    Archive size: 22
+2025-10-05 19:53:15,094 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen16.json
+2025-10-05 19:53:15,107 - INFO - ⏱️  Generation time: 11.1s
+2025-10-05 19:53:16,108 - INFO - 
+============================================================
+2025-10-05 19:53:16,108 - INFO - 🧬 Generation 17/10000
+2025-10-05 19:53:16,108 - INFO - ============================================================
+2025-10-05 19:53:18,041 - INFO - [Darwinacci] c=01 best=0.2167 acc=False cov=0.25 mut=0.082 cx=0.736 elite=4 worm=14fa8c21ea
+2025-10-05 19:53:19,929 - INFO - [Darwinacci] c=02 best=0.2093 acc=False cov=0.25 mut=0.107 cx=0.597 elite=4 worm=8715c868d2
+2025-10-05 19:53:22,046 - INFO - [Darwinacci] c=03 best=0.1831 acc=False cov=0.25 mut=0.092 cx=0.683 elite=4 worm=a6cb919358
+2025-10-05 19:53:24,027 - INFO - [Darwinacci] c=04 best=0.2946 acc=False cov=0.25 mut=0.117 cx=0.544 elite=4 worm=ef17737387
+2025-10-05 19:53:25,864 - INFO - [Darwinacci] c=05 best=0.2393 acc=False cov=0.25 mut=0.101 cx=0.630 elite=4 worm=346f6370ed
+2025-10-05 19:53:25,867 - INFO - 📊 Results:
+2025-10-05 19:53:25,867 - INFO -    Best score: 0.744756
+2025-10-05 19:53:25,867 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:53:25,867 - INFO -    Coverage: 24.72%
+2025-10-05 19:53:25,867 - INFO -    Archive size: 22
+2025-10-05 19:53:25,868 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen17.json
+2025-10-05 19:53:25,880 - INFO - ⏱️  Generation time: 9.8s
+2025-10-05 19:53:26,882 - INFO - 
+============================================================
+2025-10-05 19:53:26,882 - INFO - 🧬 Generation 18/10000
+2025-10-05 19:53:26,882 - INFO - ============================================================
+2025-10-05 19:53:28,555 - INFO - [Darwinacci] c=01 best=0.2338 acc=False cov=0.25 mut=0.086 cx=0.716 elite=4 worm=2a86fcc59e
+2025-10-05 19:53:30,532 - INFO - [Darwinacci] c=02 best=0.2187 acc=False cov=0.25 mut=0.111 cx=0.577 elite=4 worm=b5240884d4
+2025-10-05 19:53:33,899 - INFO - [Darwinacci] c=03 best=0.2012 acc=False cov=0.25 mut=0.095 cx=0.663 elite=4 worm=216d298e3a
+2025-10-05 19:53:36,296 - INFO - [Darwinacci] c=04 best=0.2454 acc=False cov=0.25 mut=0.080 cx=0.749 elite=4 worm=308917425d
+2025-10-05 19:53:38,309 - INFO - [Darwinacci] c=05 best=0.2254 acc=False cov=0.25 mut=0.105 cx=0.610 elite=4 worm=b94018e93a
+2025-10-05 19:53:38,313 - INFO - 📊 Results:
+2025-10-05 19:53:38,313 - INFO -    Best score: 0.744756
+2025-10-05 19:53:38,313 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:53:38,313 - INFO -    Coverage: 24.72%
+2025-10-05 19:53:38,313 - INFO -    Archive size: 22
+2025-10-05 19:53:38,313 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen18.json
+2025-10-05 19:53:38,329 - INFO - ⏱️  Generation time: 11.4s
+2025-10-05 19:53:39,330 - INFO - 
+============================================================
+2025-10-05 19:53:39,330 - INFO - 🧬 Generation 19/10000
+2025-10-05 19:53:39,330 - INFO - ============================================================
+2025-10-05 19:53:41,212 - INFO - [Darwinacci] c=01 best=0.2634 acc=False cov=0.25 mut=0.090 cx=0.696 elite=4 worm=21e856f520
+2025-10-05 19:53:42,941 - INFO - [Darwinacci] c=02 best=0.2377 acc=False cov=0.25 mut=0.114 cx=0.557 elite=4 worm=028c8b6bd6
+2025-10-05 19:53:44,840 - INFO - [Darwinacci] c=03 best=0.2527 acc=False cov=0.25 mut=0.099 cx=0.643 elite=4 worm=6b8519ad4d
+2025-10-05 19:53:47,046 - INFO - [Darwinacci] c=04 best=0.2497 acc=False cov=0.25 mut=0.084 cx=0.729 elite=4 worm=fcc0b3cf39
+2025-10-05 19:53:48,723 - INFO - [Darwinacci] c=05 best=0.1941 acc=False cov=0.25 mut=0.109 cx=0.590 elite=4 worm=2ddd3e3081
+2025-10-05 19:53:48,727 - INFO - 📊 Results:
+2025-10-05 19:53:48,727 - INFO -    Best score: 0.744756
+2025-10-05 19:53:48,727 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:53:48,727 - INFO -    Coverage: 24.72%
+2025-10-05 19:53:48,727 - INFO -    Archive size: 22
+2025-10-05 19:53:48,728 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen19.json
+2025-10-05 19:53:48,745 - INFO - ⏱️  Generation time: 9.4s
+2025-10-05 19:53:49,746 - INFO - 
+============================================================
+2025-10-05 19:53:49,746 - INFO - 🧬 Generation 20/10000
+2025-10-05 19:53:49,746 - INFO - ============================================================
+2025-10-05 19:53:52,010 - INFO - [Darwinacci] c=01 best=0.2478 acc=False cov=0.25 mut=0.093 cx=0.675 elite=4 worm=a755548450
+2025-10-05 19:53:54,091 - INFO - [Darwinacci] c=02 best=0.2130 acc=False cov=0.25 mut=0.118 cx=0.536 elite=4 worm=e6353a8b41
+2025-10-05 19:53:55,970 - INFO - [Darwinacci] c=03 best=0.2233 acc=False cov=0.25 mut=0.103 cx=0.622 elite=4 worm=754bb4789f
+2025-10-05 19:53:58,222 - INFO - [Darwinacci] c=04 best=0.2124 acc=False cov=0.25 mut=0.087 cx=0.708 elite=4 worm=83f1204819
+2025-10-05 19:54:00,478 - INFO - [Darwinacci] c=05 best=0.2223 acc=False cov=0.25 mut=0.112 cx=0.569 elite=4 worm=256af39ea5
+2025-10-05 19:54:00,483 - INFO - 📊 Results:
+2025-10-05 19:54:00,483 - INFO -    Best score: 0.744756
+2025-10-05 19:54:00,483 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:54:00,483 - INFO -    Coverage: 24.72%
+2025-10-05 19:54:00,483 - INFO -    Archive size: 22
+2025-10-05 19:54:00,484 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen20.json
+2025-10-05 19:54:00,514 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 19:54:01,515 - INFO - 
+============================================================
+2025-10-05 19:54:01,515 - INFO - 🧬 Generation 21/10000
+2025-10-05 19:54:01,515 - INFO - ============================================================
+2025-10-05 19:54:03,344 - INFO - [Darwinacci] c=01 best=0.2179 acc=False cov=0.25 mut=0.097 cx=0.655 elite=4 worm=83c7f49a58
+2025-10-05 19:54:05,869 - INFO - [Darwinacci] c=02 best=0.1682 acc=False cov=0.25 mut=0.082 cx=0.741 elite=4 worm=68273d1b0f
+2025-10-05 19:54:07,971 - INFO - [Darwinacci] c=03 best=0.2141 acc=False cov=0.25 mut=0.106 cx=0.602 elite=4 worm=923f14e59b
+2025-10-05 19:54:10,350 - INFO - [Darwinacci] c=04 best=0.2743 acc=False cov=0.25 mut=0.091 cx=0.688 elite=4 worm=69e39fa1db
+2025-10-05 19:54:12,629 - INFO - [Darwinacci] c=05 best=0.2209 acc=False cov=0.25 mut=0.116 cx=0.549 elite=4 worm=f2cd36bd44
+2025-10-05 19:54:12,633 - INFO - 📊 Results:
+2025-10-05 19:54:12,633 - INFO -    Best score: 0.744756
+2025-10-05 19:54:12,633 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:54:12,633 - INFO -    Coverage: 24.72%
+2025-10-05 19:54:12,633 - INFO -    Archive size: 22
+2025-10-05 19:54:12,633 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen21.json
+2025-10-05 19:54:12,646 - INFO - ⏱️  Generation time: 11.1s
+2025-10-05 19:54:13,653 - INFO - 
+============================================================
+2025-10-05 19:54:13,653 - INFO - 🧬 Generation 22/10000
+2025-10-05 19:54:13,653 - INFO - ============================================================
+2025-10-05 19:54:16,307 - INFO - [Darwinacci] c=01 best=0.2230 acc=False cov=0.25 mut=0.100 cx=0.635 elite=4 worm=d3b0dd6503
+2025-10-05 19:54:18,363 - INFO - [Darwinacci] c=02 best=0.2523 acc=False cov=0.25 mut=0.085 cx=0.721 elite=4 worm=7d9963c14b
+2025-10-05 19:54:20,764 - INFO - [Darwinacci] c=03 best=0.1871 acc=False cov=0.25 mut=0.110 cx=0.582 elite=4 worm=bffcaafe8e
+2025-10-05 19:54:23,597 - INFO - [Darwinacci] c=04 best=0.1847 acc=False cov=0.25 mut=0.095 cx=0.668 elite=4 worm=258ee00947
+2025-10-05 19:54:26,277 - INFO - [Darwinacci] c=05 best=0.1853 acc=False cov=0.25 mut=0.119 cx=0.529 elite=4 worm=e23ee82d2b
+2025-10-05 19:54:26,281 - INFO - 📊 Results:
+2025-10-05 19:54:26,281 - INFO -    Best score: 0.744756
+2025-10-05 19:54:26,281 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:54:26,281 - INFO -    Coverage: 24.72%
+2025-10-05 19:54:26,281 - INFO -    Archive size: 22
+2025-10-05 19:54:26,282 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen22.json
+2025-10-05 19:54:26,295 - INFO - ⏱️  Generation time: 12.6s
+2025-10-05 19:54:27,295 - INFO - 
+============================================================
+2025-10-05 19:54:27,295 - INFO - 🧬 Generation 23/10000
+2025-10-05 19:54:27,295 - INFO - ============================================================
+2025-10-05 19:54:29,438 - INFO - [Darwinacci] c=01 best=0.1685 acc=False cov=0.25 mut=0.104 cx=0.615 elite=4 worm=f8cb34ae48
+2025-10-05 19:54:31,593 - INFO - [Darwinacci] c=02 best=0.1671 acc=False cov=0.25 mut=0.089 cx=0.701 elite=4 worm=8d39ee80c9
+2025-10-05 19:54:33,677 - INFO - [Darwinacci] c=03 best=0.2346 acc=False cov=0.25 mut=0.114 cx=0.561 elite=4 worm=45d6016560
+2025-10-05 19:54:36,050 - INFO - [Darwinacci] c=04 best=0.3793 acc=False cov=0.25 mut=0.098 cx=0.647 elite=4 worm=7e57261d79
+2025-10-05 19:54:38,098 - INFO - [Darwinacci] c=05 best=0.2579 acc=False cov=0.25 mut=0.083 cx=0.733 elite=4 worm=280f9db7a2
+2025-10-05 19:54:38,114 - INFO - 📊 Results:
+2025-10-05 19:54:38,114 - INFO -    Best score: 0.744756
+2025-10-05 19:54:38,114 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:54:38,114 - INFO -    Coverage: 24.72%
+2025-10-05 19:54:38,114 - INFO -    Archive size: 22
+2025-10-05 19:54:38,114 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen23.json
+2025-10-05 19:54:38,145 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 19:54:39,146 - INFO - 
+============================================================
+2025-10-05 19:54:39,146 - INFO - 🧬 Generation 24/10000
+2025-10-05 19:54:39,146 - INFO - ============================================================
+2025-10-05 19:54:41,181 - INFO - [Darwinacci] c=01 best=0.2381 acc=False cov=0.25 mut=0.108 cx=0.594 elite=4 worm=f468c95c19
+2025-10-05 19:54:43,590 - INFO - [Darwinacci] c=02 best=0.1996 acc=False cov=0.25 mut=0.092 cx=0.680 elite=4 worm=cd056c3c89
+2025-10-05 19:54:45,318 - INFO - [Darwinacci] c=03 best=0.1993 acc=False cov=0.25 mut=0.117 cx=0.541 elite=4 worm=c09b27bd56
+2025-10-05 19:54:47,285 - INFO - [Darwinacci] c=04 best=0.2346 acc=False cov=0.25 mut=0.102 cx=0.627 elite=4 worm=7d1e8504a6
+2025-10-05 19:54:49,584 - INFO - [Darwinacci] c=05 best=0.3072 acc=False cov=0.25 mut=0.087 cx=0.713 elite=4 worm=4c6216d7b8
+2025-10-05 19:54:49,589 - INFO - 📊 Results:
+2025-10-05 19:54:49,589 - INFO -    Best score: 0.744756
+2025-10-05 19:54:49,589 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:54:49,589 - INFO -    Coverage: 24.72%
+2025-10-05 19:54:49,589 - INFO -    Archive size: 22
+2025-10-05 19:54:49,590 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen24.json
+2025-10-05 19:54:49,606 - INFO - ⏱️  Generation time: 10.5s
+2025-10-05 19:54:50,607 - INFO - 
+============================================================
+2025-10-05 19:54:50,607 - INFO - 🧬 Generation 25/10000
+2025-10-05 19:54:50,607 - INFO - ============================================================
+2025-10-05 19:54:52,723 - INFO - [Darwinacci] c=01 best=0.2345 acc=False cov=0.25 mut=0.111 cx=0.574 elite=4 worm=25abee000d
+2025-10-05 19:54:54,733 - INFO - [Darwinacci] c=02 best=0.2224 acc=False cov=0.25 mut=0.096 cx=0.660 elite=4 worm=e7317b7f7a
+2025-10-05 19:54:57,125 - INFO - [Darwinacci] c=03 best=0.2067 acc=False cov=0.25 mut=0.081 cx=0.746 elite=4 worm=f1ebc1625c
+2025-10-05 19:54:59,256 - INFO - [Darwinacci] c=04 best=0.2289 acc=False cov=0.25 mut=0.105 cx=0.607 elite=4 worm=124f4d3e3a
+2025-10-05 19:55:01,660 - INFO - [Darwinacci] c=05 best=0.2478 acc=False cov=0.25 mut=0.090 cx=0.693 elite=4 worm=5199174860
+2025-10-05 19:55:01,666 - INFO - 📊 Results:
+2025-10-05 19:55:01,666 - INFO -    Best score: 0.744756
+2025-10-05 19:55:01,666 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:01,666 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:01,666 - INFO -    Archive size: 22
+2025-10-05 19:55:01,755 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen25.json
+2025-10-05 19:55:01,771 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 19:55:02,771 - INFO - 
+============================================================
+2025-10-05 19:55:02,771 - INFO - 🧬 Generation 26/10000
+2025-10-05 19:55:02,771 - INFO - ============================================================
+2025-10-05 19:55:04,879 - INFO - [Darwinacci] c=01 best=0.2788 acc=False cov=0.25 mut=0.115 cx=0.554 elite=4 worm=db4bcedb8e
+2025-10-05 19:55:07,244 - INFO - [Darwinacci] c=02 best=0.2144 acc=False cov=0.25 mut=0.100 cx=0.640 elite=4 worm=0b972d1716
+2025-10-05 19:55:09,831 - INFO - [Darwinacci] c=03 best=0.2271 acc=False cov=0.25 mut=0.084 cx=0.726 elite=4 worm=102d1c565a
+2025-10-05 19:55:12,008 - INFO - [Darwinacci] c=04 best=0.2227 acc=False cov=0.25 mut=0.109 cx=0.587 elite=4 worm=5ec204ae95
+2025-10-05 19:55:14,471 - INFO - [Darwinacci] c=05 best=0.2057 acc=False cov=0.25 mut=0.094 cx=0.673 elite=4 worm=1912424fb1
+2025-10-05 19:55:14,489 - INFO - 📊 Results:
+2025-10-05 19:55:14,489 - INFO -    Best score: 0.744756
+2025-10-05 19:55:14,490 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:14,490 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:14,490 - INFO -    Archive size: 22
+2025-10-05 19:55:14,490 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen26.json
+2025-10-05 19:55:14,503 - INFO - ⏱️  Generation time: 11.7s
+2025-10-05 19:55:15,504 - INFO - 
+============================================================
+2025-10-05 19:55:15,504 - INFO - 🧬 Generation 27/10000
+2025-10-05 19:55:15,504 - INFO - ============================================================
+2025-10-05 19:55:17,824 - INFO - [Darwinacci] c=01 best=0.2144 acc=False cov=0.25 mut=0.118 cx=0.533 elite=4 worm=95851d0054
+2025-10-05 19:55:20,095 - INFO - [Darwinacci] c=02 best=0.1880 acc=False cov=0.25 mut=0.103 cx=0.619 elite=4 worm=5b7e78b48c
+2025-10-05 19:55:22,162 - INFO - [Darwinacci] c=03 best=0.2085 acc=False cov=0.25 mut=0.088 cx=0.705 elite=4 worm=606ecd0a8c
+2025-10-05 19:55:24,507 - INFO - [Darwinacci] c=04 best=0.2159 acc=False cov=0.25 mut=0.113 cx=0.566 elite=4 worm=295e5156c8
+2025-10-05 19:55:26,466 - INFO - [Darwinacci] c=05 best=0.1589 acc=False cov=0.25 mut=0.097 cx=0.652 elite=4 worm=74060c7310
+2025-10-05 19:55:26,470 - INFO - 📊 Results:
+2025-10-05 19:55:26,470 - INFO -    Best score: 0.744756
+2025-10-05 19:55:26,470 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:26,470 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:26,470 - INFO -    Archive size: 22
+2025-10-05 19:55:26,471 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen27.json
+2025-10-05 19:55:26,501 - INFO - ⏱️  Generation time: 11.0s
+2025-10-05 19:55:27,502 - INFO - 
+============================================================
+2025-10-05 19:55:27,502 - INFO - 🧬 Generation 28/10000
+2025-10-05 19:55:27,502 - INFO - ============================================================
+2025-10-05 19:55:29,820 - INFO - [Darwinacci] c=01 best=0.2124 acc=False cov=0.25 mut=0.082 cx=0.738 elite=4 worm=dc2fed00ea
+2025-10-05 19:55:32,023 - INFO - [Darwinacci] c=02 best=0.1846 acc=False cov=0.25 mut=0.107 cx=0.599 elite=4 worm=48a62ef510
+2025-10-05 19:55:34,103 - INFO - [Darwinacci] c=03 best=0.2339 acc=False cov=0.25 mut=0.092 cx=0.685 elite=4 worm=a9d0245ef2
+2025-10-05 19:55:36,472 - INFO - [Darwinacci] c=04 best=0.1893 acc=False cov=0.25 mut=0.116 cx=0.546 elite=4 worm=0e61b58fa5
+2025-10-05 19:55:38,485 - INFO - [Darwinacci] c=05 best=0.2736 acc=False cov=0.25 mut=0.101 cx=0.632 elite=4 worm=62f0f406c6
+2025-10-05 19:55:38,494 - INFO - 📊 Results:
+2025-10-05 19:55:38,494 - INFO -    Best score: 0.744756
+2025-10-05 19:55:38,494 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:38,494 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:38,494 - INFO -    Archive size: 22
+2025-10-05 19:55:38,495 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen28.json
+2025-10-05 19:55:38,510 - INFO - ⏱️  Generation time: 11.0s
+2025-10-05 19:55:39,511 - INFO - 
+============================================================
+2025-10-05 19:55:39,511 - INFO - 🧬 Generation 29/10000
+2025-10-05 19:55:39,511 - INFO - ============================================================
+2025-10-05 19:55:41,976 - INFO - [Darwinacci] c=01 best=0.2310 acc=False cov=0.25 mut=0.086 cx=0.718 elite=4 worm=4663523a86
+2025-10-05 19:55:44,134 - INFO - [Darwinacci] c=02 best=0.2318 acc=False cov=0.25 mut=0.110 cx=0.579 elite=4 worm=c0e71337e1
+2025-10-05 19:55:46,202 - INFO - [Darwinacci] c=03 best=0.1986 acc=False cov=0.25 mut=0.095 cx=0.665 elite=4 worm=a35a0afea0
+2025-10-05 19:55:48,050 - INFO - [Darwinacci] c=04 best=0.2061 acc=False cov=0.25 mut=0.120 cx=0.526 elite=4 worm=c7ce5f1c1d
+2025-10-05 19:55:50,289 - INFO - [Darwinacci] c=05 best=0.2411 acc=False cov=0.25 mut=0.105 cx=0.612 elite=4 worm=12f825b224
+2025-10-05 19:55:50,302 - INFO - 📊 Results:
+2025-10-05 19:55:50,302 - INFO -    Best score: 0.744756
+2025-10-05 19:55:50,302 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:50,302 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:50,302 - INFO -    Archive size: 22
+2025-10-05 19:55:50,302 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen29.json
+2025-10-05 19:55:50,320 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 19:55:51,321 - INFO - 
+============================================================
+2025-10-05 19:55:51,321 - INFO - 🧬 Generation 30/10000
+2025-10-05 19:55:51,321 - INFO - ============================================================
+2025-10-05 19:55:52,732 - INFO - [Darwinacci] c=01 best=0.2059 acc=False cov=0.25 mut=0.089 cx=0.698 elite=4 worm=bd2856f1ad
+2025-10-05 19:55:54,467 - INFO - [Darwinacci] c=02 best=0.2305 acc=False cov=0.25 mut=0.114 cx=0.559 elite=4 worm=d8b1752142
+2025-10-05 19:55:56,233 - INFO - [Darwinacci] c=03 best=0.2067 acc=False cov=0.25 mut=0.099 cx=0.644 elite=4 worm=305dee533f
+2025-10-05 19:55:57,631 - INFO - [Darwinacci] c=04 best=0.2775 acc=False cov=0.25 mut=0.083 cx=0.730 elite=4 worm=355154b0f1
+2025-10-05 19:55:59,065 - INFO - [Darwinacci] c=05 best=0.1802 acc=False cov=0.25 mut=0.108 cx=0.591 elite=4 worm=6436937d5c
+2025-10-05 19:55:59,069 - INFO - 📊 Results:
+2025-10-05 19:55:59,070 - INFO -    Best score: 0.744756
+2025-10-05 19:55:59,070 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:55:59,070 - INFO -    Coverage: 24.72%
+2025-10-05 19:55:59,070 - INFO -    Archive size: 22
+2025-10-05 19:55:59,070 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen30.json
+2025-10-05 19:55:59,082 - INFO - ⏱️  Generation time: 7.8s
+2025-10-05 19:56:00,083 - INFO - 
+============================================================
+2025-10-05 19:56:00,083 - INFO - 🧬 Generation 31/10000
+2025-10-05 19:56:00,083 - INFO - ============================================================
+2025-10-05 19:56:01,822 - INFO - [Darwinacci] c=01 best=0.1888 acc=False cov=0.25 mut=0.093 cx=0.677 elite=4 worm=5bee67fa0b
+2025-10-05 19:56:03,732 - INFO - [Darwinacci] c=02 best=0.1711 acc=False cov=0.25 mut=0.118 cx=0.538 elite=4 worm=53ca0fbe61
+2025-10-05 19:56:05,432 - INFO - [Darwinacci] c=03 best=0.2248 acc=False cov=0.25 mut=0.102 cx=0.624 elite=4 worm=b583d701f3
+2025-10-05 19:56:07,071 - INFO - [Darwinacci] c=04 best=0.1883 acc=False cov=0.25 mut=0.087 cx=0.710 elite=4 worm=c822111fdf
+2025-10-05 19:56:08,660 - INFO - [Darwinacci] c=05 best=0.3935 acc=False cov=0.25 mut=0.112 cx=0.571 elite=4 worm=1978075c14
+2025-10-05 19:56:08,665 - INFO - 📊 Results:
+2025-10-05 19:56:08,665 - INFO -    Best score: 0.744756
+2025-10-05 19:56:08,665 - INFO -    Avg fitness: 0.515799
+2025-10-05 19:56:08,665 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:08,665 - INFO -    Archive size: 22
+2025-10-05 19:56:08,665 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen31.json
+2025-10-05 19:56:08,678 - INFO - ⏱️  Generation time: 8.6s
+2025-10-05 19:56:09,679 - INFO - 
+============================================================
+2025-10-05 19:56:09,679 - INFO - 🧬 Generation 32/10000
+2025-10-05 19:56:09,679 - INFO - ============================================================
+2025-10-05 19:56:11,157 - INFO - [Darwinacci] c=01 best=0.1732 acc=False cov=0.25 mut=0.097 cx=0.657 elite=4 worm=024eeb3215
+2025-10-05 19:56:12,597 - INFO - [Darwinacci] c=02 best=0.2527 acc=False cov=0.25 mut=0.081 cx=0.743 elite=4 worm=8fdd680140
+2025-10-05 19:56:14,034 - INFO - [Darwinacci] c=03 best=0.1963 acc=False cov=0.25 mut=0.106 cx=0.604 elite=4 worm=2950efac3b
+2025-10-05 19:56:15,577 - INFO - [Darwinacci] c=04 best=0.1745 acc=False cov=0.25 mut=0.091 cx=0.690 elite=4 worm=61e25d5b0f
+2025-10-05 19:56:17,310 - INFO - [Darwinacci] c=05 best=0.3259 acc=False cov=0.25 mut=0.115 cx=0.551 elite=4 worm=3840c9ceeb
+2025-10-05 19:56:17,316 - INFO - 📊 Results:
+2025-10-05 19:56:17,316 - INFO -    Best score: 0.744756
+2025-10-05 19:56:17,316 - INFO -    Avg fitness: 0.515927
+2025-10-05 19:56:17,317 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:17,317 - INFO -    Archive size: 22
+2025-10-05 19:56:17,317 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen32.json
+2025-10-05 19:56:17,335 - INFO - ⏱️  Generation time: 7.7s
+2025-10-05 19:56:18,336 - INFO - 
+============================================================
+2025-10-05 19:56:18,336 - INFO - 🧬 Generation 33/10000
+2025-10-05 19:56:18,336 - INFO - ============================================================
+2025-10-05 19:56:19,775 - INFO - [Darwinacci] c=01 best=0.2450 acc=False cov=0.25 mut=0.100 cx=0.637 elite=4 worm=1858413375
+2025-10-05 19:56:21,238 - INFO - [Darwinacci] c=02 best=0.2349 acc=False cov=0.25 mut=0.085 cx=0.723 elite=4 worm=5291de135e
+2025-10-05 19:56:22,833 - INFO - [Darwinacci] c=03 best=0.1926 acc=False cov=0.25 mut=0.110 cx=0.584 elite=4 worm=973399e89c
+2025-10-05 19:56:24,343 - INFO - [Darwinacci] c=04 best=0.2697 acc=False cov=0.25 mut=0.094 cx=0.670 elite=4 worm=70025762a6
+2025-10-05 19:56:26,163 - INFO - [Darwinacci] c=05 best=0.2914 acc=False cov=0.25 mut=0.119 cx=0.530 elite=4 worm=0ebc9b90fd
+2025-10-05 19:56:26,167 - INFO - 📊 Results:
+2025-10-05 19:56:26,168 - INFO -    Best score: 0.744756
+2025-10-05 19:56:26,168 - INFO -    Avg fitness: 0.515927
+2025-10-05 19:56:26,168 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:26,168 - INFO -    Archive size: 22
+2025-10-05 19:56:26,168 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen33.json
+2025-10-05 19:56:26,181 - INFO - ⏱️  Generation time: 7.8s
+2025-10-05 19:56:27,182 - INFO - 
+============================================================
+2025-10-05 19:56:27,182 - INFO - 🧬 Generation 34/10000
+2025-10-05 19:56:27,182 - INFO - ============================================================
+2025-10-05 19:56:28,714 - INFO - [Darwinacci] c=01 best=0.2493 acc=False cov=0.25 mut=0.104 cx=0.616 elite=4 worm=d46297a831
+2025-10-05 19:56:30,419 - INFO - [Darwinacci] c=02 best=0.2388 acc=False cov=0.25 mut=0.088 cx=0.702 elite=4 worm=70e048524d
+2025-10-05 19:56:32,051 - INFO - [Darwinacci] c=03 best=0.1741 acc=False cov=0.25 mut=0.113 cx=0.563 elite=4 worm=70347835a9
+2025-10-05 19:56:33,519 - INFO - [Darwinacci] c=04 best=0.2434 acc=False cov=0.25 mut=0.098 cx=0.649 elite=4 worm=fa2492a2ae
+2025-10-05 19:56:35,057 - INFO - [Darwinacci] c=05 best=0.2207 acc=False cov=0.25 mut=0.083 cx=0.735 elite=4 worm=d72b09011d
+2025-10-05 19:56:35,065 - INFO - 📊 Results:
+2025-10-05 19:56:35,065 - INFO -    Best score: 0.744756
+2025-10-05 19:56:35,065 - INFO -    Avg fitness: 0.515927
+2025-10-05 19:56:35,065 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:35,065 - INFO -    Archive size: 22
+2025-10-05 19:56:35,065 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen34.json
+2025-10-05 19:56:35,079 - INFO - ⏱️  Generation time: 7.9s
+2025-10-05 19:56:36,080 - INFO - 
+============================================================
+2025-10-05 19:56:36,081 - INFO - 🧬 Generation 35/10000
+2025-10-05 19:56:36,081 - INFO - ============================================================
+2025-10-05 19:56:37,944 - INFO - [Darwinacci] c=01 best=0.1922 acc=False cov=0.25 mut=0.107 cx=0.596 elite=4 worm=efc96c2b60
+2025-10-05 19:56:39,445 - INFO - [Darwinacci] c=02 best=0.2292 acc=False cov=0.25 mut=0.092 cx=0.682 elite=4 worm=16f7b79f31
+2025-10-05 19:56:41,018 - INFO - [Darwinacci] c=03 best=0.1859 acc=False cov=0.25 mut=0.117 cx=0.543 elite=4 worm=1661071350
+2025-10-05 19:56:42,886 - INFO - [Darwinacci] c=04 best=0.2109 acc=False cov=0.25 mut=0.102 cx=0.629 elite=4 worm=38cb0cf414
+2025-10-05 19:56:44,554 - INFO - [Darwinacci] c=05 best=0.2335 acc=False cov=0.25 mut=0.086 cx=0.715 elite=4 worm=0c043ab643
+2025-10-05 19:56:44,559 - INFO - 📊 Results:
+2025-10-05 19:56:44,560 - INFO -    Best score: 0.744756
+2025-10-05 19:56:44,560 - INFO -    Avg fitness: 0.515927
+2025-10-05 19:56:44,560 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:44,560 - INFO -    Archive size: 22
+2025-10-05 19:56:44,560 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen35.json
+2025-10-05 19:56:44,578 - INFO - ⏱️  Generation time: 8.5s
+2025-10-05 19:56:45,579 - INFO - 
+============================================================
+2025-10-05 19:56:45,579 - INFO - 🧬 Generation 36/10000
+2025-10-05 19:56:45,579 - INFO - ============================================================
+2025-10-05 19:56:47,022 - INFO - [Darwinacci] c=01 best=0.2292 acc=False cov=0.25 mut=0.111 cx=0.576 elite=4 worm=00d9a97431
+2025-10-05 19:56:48,947 - INFO - [Darwinacci] c=02 best=0.1998 acc=False cov=0.25 mut=0.096 cx=0.662 elite=4 worm=a98f102828
+2025-10-05 19:56:51,171 - INFO - [Darwinacci] c=03 best=0.1698 acc=False cov=0.25 mut=0.080 cx=0.748 elite=4 worm=ed6c67f739
+2025-10-05 19:56:53,429 - INFO - [Darwinacci] c=04 best=0.1930 acc=False cov=0.25 mut=0.105 cx=0.609 elite=4 worm=95fe3ef98e
+2025-10-05 19:56:55,591 - INFO - [Darwinacci] c=05 best=0.3675 acc=False cov=0.25 mut=0.090 cx=0.695 elite=4 worm=6e9c224319
+2025-10-05 19:56:55,605 - INFO - 📊 Results:
+2025-10-05 19:56:55,606 - INFO -    Best score: 0.744756
+2025-10-05 19:56:55,606 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:56:55,606 - INFO -    Coverage: 24.72%
+2025-10-05 19:56:55,606 - INFO -    Archive size: 22
+2025-10-05 19:56:55,606 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen36.json
+2025-10-05 19:56:55,639 - INFO - ⏱️  Generation time: 10.1s
+2025-10-05 19:56:56,639 - INFO - 
+============================================================
+2025-10-05 19:56:56,639 - INFO - 🧬 Generation 37/10000
+2025-10-05 19:56:56,639 - INFO - ============================================================
+2025-10-05 19:56:58,838 - INFO - [Darwinacci] c=01 best=0.2206 acc=False cov=0.25 mut=0.115 cx=0.556 elite=4 worm=f184c9fa23
+2025-10-05 19:57:01,063 - INFO - [Darwinacci] c=02 best=0.1881 acc=False cov=0.25 mut=0.099 cx=0.642 elite=4 worm=1e78e8fcbe
+2025-10-05 19:57:03,368 - INFO - [Darwinacci] c=03 best=0.1991 acc=False cov=0.25 mut=0.084 cx=0.727 elite=4 worm=a2025cf787
+2025-10-05 19:57:05,728 - INFO - [Darwinacci] c=04 best=0.3152 acc=False cov=0.25 mut=0.109 cx=0.588 elite=4 worm=fa197636af
+2025-10-05 19:57:07,788 - INFO - [Darwinacci] c=05 best=0.2507 acc=False cov=0.25 mut=0.093 cx=0.674 elite=4 worm=81a61f0815
+2025-10-05 19:57:07,795 - INFO - 📊 Results:
+2025-10-05 19:57:07,795 - INFO -    Best score: 0.744756
+2025-10-05 19:57:07,795 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:57:07,795 - INFO -    Coverage: 24.72%
+2025-10-05 19:57:07,795 - INFO -    Archive size: 22
+2025-10-05 19:57:07,795 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen37.json
+2025-10-05 19:57:07,814 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 19:57:08,818 - INFO - 
+============================================================
+2025-10-05 19:57:08,818 - INFO - 🧬 Generation 38/10000
+2025-10-05 19:57:08,818 - INFO - ============================================================
+2025-10-05 19:57:11,179 - INFO - [Darwinacci] c=01 best=0.2368 acc=False cov=0.25 mut=0.118 cx=0.535 elite=4 worm=c10d68be88
+2025-10-05 19:57:13,169 - INFO - [Darwinacci] c=02 best=0.2247 acc=False cov=0.25 mut=0.103 cx=0.621 elite=4 worm=bc27062126
+2025-10-05 19:57:15,426 - INFO - [Darwinacci] c=03 best=0.2989 acc=False cov=0.25 mut=0.088 cx=0.707 elite=4 worm=5fb00ccaf7
+2025-10-05 19:57:18,129 - INFO - [Darwinacci] c=04 best=0.2043 acc=False cov=0.25 mut=0.112 cx=0.568 elite=4 worm=b0de76d2ed
+2025-10-05 19:57:19,980 - INFO - [Darwinacci] c=05 best=0.2878 acc=False cov=0.25 mut=0.097 cx=0.654 elite=4 worm=cb1d19c070
+2025-10-05 19:57:19,985 - INFO - 📊 Results:
+2025-10-05 19:57:19,985 - INFO -    Best score: 0.744756
+2025-10-05 19:57:19,985 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:57:19,986 - INFO -    Coverage: 24.72%
+2025-10-05 19:57:19,986 - INFO -    Archive size: 22
+2025-10-05 19:57:19,986 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen38.json
+2025-10-05 19:57:20,001 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 19:57:21,005 - INFO - 
+============================================================
+2025-10-05 19:57:21,005 - INFO - 🧬 Generation 39/10000
+2025-10-05 19:57:21,005 - INFO - ============================================================
+2025-10-05 19:57:23,353 - INFO - [Darwinacci] c=01 best=0.2310 acc=False cov=0.25 mut=0.082 cx=0.740 elite=4 worm=8fa7bff84f
+2025-10-05 19:57:25,520 - INFO - [Darwinacci] c=02 best=0.2198 acc=False cov=0.25 mut=0.107 cx=0.601 elite=4 worm=fca6d4c15e
+2025-10-05 19:57:27,568 - INFO - [Darwinacci] c=03 best=0.2397 acc=False cov=0.25 mut=0.091 cx=0.687 elite=4 worm=e2bfecf95c
+2025-10-05 19:57:29,764 - INFO - [Darwinacci] c=04 best=0.1944 acc=False cov=0.25 mut=0.116 cx=0.548 elite=4 worm=9c992323cf
+2025-10-05 19:57:32,179 - INFO - [Darwinacci] c=05 best=0.2671 acc=False cov=0.25 mut=0.101 cx=0.634 elite=4 worm=7384ce4997
+2025-10-05 19:57:32,185 - INFO - 📊 Results:
+2025-10-05 19:57:32,185 - INFO -    Best score: 0.744756
+2025-10-05 19:57:32,185 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:57:32,185 - INFO -    Coverage: 24.72%
+2025-10-05 19:57:32,185 - INFO -    Archive size: 22
+2025-10-05 19:57:32,185 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen39.json
+2025-10-05 19:57:32,206 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 19:57:33,207 - INFO - 
+============================================================
+2025-10-05 19:57:33,207 - INFO - 🧬 Generation 40/10000
+2025-10-05 19:57:33,207 - INFO - ============================================================
+2025-10-05 19:57:35,698 - INFO - [Darwinacci] c=01 best=0.3751 acc=False cov=0.25 mut=0.085 cx=0.720 elite=4 worm=af731f1abd
+2025-10-05 19:57:37,462 - INFO - [Darwinacci] c=02 best=0.2074 acc=False cov=0.25 mut=0.110 cx=0.581 elite=4 worm=ceaa88482b
+2025-10-05 19:57:39,860 - INFO - [Darwinacci] c=03 best=0.2381 acc=False cov=0.25 mut=0.095 cx=0.667 elite=4 worm=293d6ace0e
+2025-10-05 19:57:42,324 - INFO - [Darwinacci] c=04 best=0.2045 acc=False cov=0.25 mut=0.120 cx=0.528 elite=4 worm=c420358862
+2025-10-05 19:57:44,664 - INFO - [Darwinacci] c=05 best=0.1947 acc=False cov=0.25 mut=0.104 cx=0.613 elite=4 worm=c7aeb69c7f
+2025-10-05 19:57:44,671 - INFO - 📊 Results:
+2025-10-05 19:57:44,671 - INFO -    Best score: 0.744756
+2025-10-05 19:57:44,671 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:57:44,671 - INFO -    Coverage: 24.72%
+2025-10-05 19:57:44,671 - INFO -    Archive size: 22
+2025-10-05 19:57:44,671 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen40.json
+2025-10-05 19:57:44,690 - INFO - ⏱️  Generation time: 11.5s
+2025-10-05 19:57:45,691 - INFO - 
+============================================================
+2025-10-05 19:57:45,691 - INFO - 🧬 Generation 41/10000
+2025-10-05 19:57:45,691 - INFO - ============================================================
+2025-10-05 19:57:48,088 - INFO - [Darwinacci] c=01 best=0.1968 acc=False cov=0.25 mut=0.089 cx=0.699 elite=4 worm=e38bf77cd7
+2025-10-05 19:57:50,803 - INFO - [Darwinacci] c=02 best=0.1649 acc=False cov=0.25 mut=0.114 cx=0.560 elite=4 worm=a8f0b59873
+2025-10-05 19:57:53,217 - INFO - [Darwinacci] c=03 best=0.2044 acc=False cov=0.25 mut=0.098 cx=0.646 elite=4 worm=021f452d89
+2025-10-05 19:57:55,160 - INFO - [Darwinacci] c=04 best=0.2089 acc=False cov=0.25 mut=0.083 cx=0.732 elite=4 worm=57a36f50d9
+2025-10-05 19:57:57,291 - INFO - [Darwinacci] c=05 best=0.2085 acc=False cov=0.25 mut=0.108 cx=0.593 elite=4 worm=11c7c189e8
+2025-10-05 19:57:57,296 - INFO - 📊 Results:
+2025-10-05 19:57:57,296 - INFO -    Best score: 0.744756
+2025-10-05 19:57:57,296 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:57:57,296 - INFO -    Coverage: 24.72%
+2025-10-05 19:57:57,296 - INFO -    Archive size: 22
+2025-10-05 19:57:57,296 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen41.json
+2025-10-05 19:57:57,310 - INFO - ⏱️  Generation time: 11.6s
+2025-10-05 19:57:58,311 - INFO - 
+============================================================
+2025-10-05 19:57:58,311 - INFO - 🧬 Generation 42/10000
+2025-10-05 19:57:58,311 - INFO - ============================================================
+2025-10-05 19:58:00,859 - INFO - [Darwinacci] c=01 best=0.2093 acc=False cov=0.25 mut=0.093 cx=0.679 elite=4 worm=c875296915
+2025-10-05 19:58:03,059 - INFO - [Darwinacci] c=02 best=0.2206 acc=False cov=0.25 mut=0.117 cx=0.540 elite=4 worm=d04eecf830
+2025-10-05 19:58:04,973 - INFO - [Darwinacci] c=03 best=0.2879 acc=False cov=0.25 mut=0.102 cx=0.626 elite=4 worm=684870a8dd
+2025-10-05 19:58:07,537 - INFO - [Darwinacci] c=04 best=0.2360 acc=False cov=0.25 mut=0.087 cx=0.712 elite=4 worm=fc0cc8727a
+2025-10-05 19:58:10,206 - INFO - [Darwinacci] c=05 best=0.2167 acc=False cov=0.25 mut=0.111 cx=0.573 elite=4 worm=ce382bf458
+2025-10-05 19:58:10,211 - INFO - 📊 Results:
+2025-10-05 19:58:10,211 - INFO -    Best score: 0.744756
+2025-10-05 19:58:10,211 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:58:10,211 - INFO -    Coverage: 24.72%
+2025-10-05 19:58:10,211 - INFO -    Archive size: 22
+2025-10-05 19:58:10,217 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen42.json
+2025-10-05 19:58:10,339 - INFO - ⏱️  Generation time: 12.0s
+2025-10-05 19:58:11,341 - INFO - 
+============================================================
+2025-10-05 19:58:11,341 - INFO - 🧬 Generation 43/10000
+2025-10-05 19:58:11,341 - INFO - ============================================================
+2025-10-05 19:58:14,878 - INFO - [Darwinacci] c=01 best=0.1985 acc=False cov=0.25 mut=0.096 cx=0.659 elite=4 worm=c314184d10
+2025-10-05 19:58:18,058 - INFO - [Darwinacci] c=02 best=0.2359 acc=False cov=0.25 mut=0.081 cx=0.745 elite=4 worm=a74734a793
+2025-10-05 19:58:20,193 - INFO - [Darwinacci] c=03 best=0.2144 acc=False cov=0.25 mut=0.106 cx=0.606 elite=4 worm=e0d5408711
+2025-10-05 19:58:23,296 - INFO - [Darwinacci] c=04 best=0.2146 acc=False cov=0.25 mut=0.090 cx=0.692 elite=4 worm=479ea462c4
+2025-10-05 19:58:27,013 - INFO - [Darwinacci] c=05 best=0.2087 acc=False cov=0.25 mut=0.115 cx=0.553 elite=4 worm=d9f140936d
+2025-10-05 19:58:27,034 - INFO - 📊 Results:
+2025-10-05 19:58:27,034 - INFO -    Best score: 0.744756
+2025-10-05 19:58:27,034 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:58:27,034 - INFO -    Coverage: 24.72%
+2025-10-05 19:58:27,034 - INFO -    Archive size: 22
+2025-10-05 19:58:27,034 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen43.json
+2025-10-05 19:58:27,054 - INFO - ⏱️  Generation time: 15.7s
+2025-10-05 19:58:28,055 - INFO - 
+============================================================
+2025-10-05 19:58:28,055 - INFO - 🧬 Generation 44/10000
+2025-10-05 19:58:28,055 - INFO - ============================================================
+2025-10-05 19:58:31,031 - INFO - [Darwinacci] c=01 best=0.2743 acc=False cov=0.25 mut=0.100 cx=0.639 elite=4 worm=a44f9bbcba
+2025-10-05 19:58:33,596 - INFO - [Darwinacci] c=02 best=0.2221 acc=False cov=0.25 mut=0.085 cx=0.724 elite=4 worm=65f96a1f61
+2025-10-05 19:58:35,674 - INFO - [Darwinacci] c=03 best=0.2628 acc=False cov=0.25 mut=0.109 cx=0.585 elite=4 worm=aabb0a758f
+2025-10-05 19:58:38,178 - INFO - [Darwinacci] c=04 best=0.1935 acc=False cov=0.25 mut=0.094 cx=0.671 elite=4 worm=e6d7e06a55
+2025-10-05 19:58:40,485 - INFO - [Darwinacci] c=05 best=0.1900 acc=False cov=0.25 mut=0.119 cx=0.532 elite=4 worm=1cdcf55a44
+2025-10-05 19:58:40,489 - INFO - 📊 Results:
+2025-10-05 19:58:40,489 - INFO -    Best score: 0.744756
+2025-10-05 19:58:40,489 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:58:40,489 - INFO -    Coverage: 24.72%
+2025-10-05 19:58:40,489 - INFO -    Archive size: 22
+2025-10-05 19:58:40,489 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen44.json
+2025-10-05 19:58:40,502 - INFO - ⏱️  Generation time: 12.4s
+2025-10-05 19:58:41,503 - INFO - 
+============================================================
+2025-10-05 19:58:41,503 - INFO - 🧬 Generation 45/10000
+2025-10-05 19:58:41,503 - INFO - ============================================================
+2025-10-05 19:58:43,948 - INFO - [Darwinacci] c=01 best=0.1966 acc=False cov=0.25 mut=0.103 cx=0.618 elite=4 worm=3608669dc7
+2025-10-05 19:58:46,451 - INFO - [Darwinacci] c=02 best=0.2196 acc=False cov=0.25 mut=0.088 cx=0.704 elite=4 worm=e2ff5f7bd5
+2025-10-05 19:58:48,958 - INFO - [Darwinacci] c=03 best=0.2138 acc=False cov=0.25 mut=0.113 cx=0.565 elite=4 worm=05c2e4ae65
+2025-10-05 19:58:50,706 - INFO - [Darwinacci] c=04 best=0.2210 acc=False cov=0.25 mut=0.098 cx=0.651 elite=4 worm=7c2f410528
+2025-10-05 19:58:52,976 - INFO - [Darwinacci] c=05 best=0.2083 acc=False cov=0.25 mut=0.082 cx=0.737 elite=4 worm=45ee2afafe
+2025-10-05 19:58:52,982 - INFO - 📊 Results:
+2025-10-05 19:58:52,983 - INFO -    Best score: 0.744756
+2025-10-05 19:58:52,983 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:58:52,983 - INFO -    Coverage: 24.72%
+2025-10-05 19:58:52,983 - INFO -    Archive size: 22
+2025-10-05 19:58:52,984 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen45.json
+2025-10-05 19:58:53,056 - INFO - ⏱️  Generation time: 11.6s
+2025-10-05 19:58:54,072 - INFO - 
+============================================================
+2025-10-05 19:58:54,072 - INFO - 🧬 Generation 46/10000
+2025-10-05 19:58:54,073 - INFO - ============================================================
+2025-10-05 19:58:56,359 - INFO - [Darwinacci] c=01 best=0.1970 acc=False cov=0.25 mut=0.107 cx=0.598 elite=4 worm=0cd346636b
+2025-10-05 19:58:58,321 - INFO - [Darwinacci] c=02 best=0.1750 acc=False cov=0.25 mut=0.092 cx=0.684 elite=4 worm=e3c11dfa8f
+2025-10-05 19:59:00,504 - INFO - [Darwinacci] c=03 best=0.1800 acc=False cov=0.25 mut=0.116 cx=0.545 elite=4 worm=b977197b02
+2025-10-05 19:59:02,693 - INFO - [Darwinacci] c=04 best=0.1951 acc=False cov=0.25 mut=0.101 cx=0.631 elite=4 worm=5335619381
+2025-10-05 19:59:04,879 - INFO - [Darwinacci] c=05 best=0.1907 acc=False cov=0.25 mut=0.086 cx=0.717 elite=4 worm=f8f6944a92
+2025-10-05 19:59:04,883 - INFO - 📊 Results:
+2025-10-05 19:59:04,883 - INFO -    Best score: 0.744756
+2025-10-05 19:59:04,883 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:59:04,883 - INFO -    Coverage: 24.72%
+2025-10-05 19:59:04,883 - INFO -    Archive size: 22
+2025-10-05 19:59:04,884 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen46.json
+2025-10-05 19:59:04,898 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 19:59:05,899 - INFO - 
+============================================================
+2025-10-05 19:59:05,899 - INFO - 🧬 Generation 47/10000
+2025-10-05 19:59:05,899 - INFO - ============================================================
+2025-10-05 19:59:08,100 - INFO - [Darwinacci] c=01 best=0.2216 acc=False cov=0.25 mut=0.111 cx=0.578 elite=4 worm=8853366838
+2025-10-05 19:59:09,803 - INFO - [Darwinacci] c=02 best=0.2249 acc=False cov=0.25 mut=0.095 cx=0.664 elite=4 worm=2e5989c4eb
+2025-10-05 19:59:11,957 - INFO - [Darwinacci] c=03 best=0.2130 acc=False cov=0.25 mut=0.080 cx=0.750 elite=4 worm=162b836af7
+2025-10-05 19:59:14,174 - INFO - [Darwinacci] c=04 best=0.2019 acc=False cov=0.25 mut=0.105 cx=0.611 elite=4 worm=776e77afbd
+2025-10-05 19:59:16,794 - INFO - [Darwinacci] c=05 best=0.2006 acc=False cov=0.25 mut=0.090 cx=0.696 elite=4 worm=4ea71909f1
+2025-10-05 19:59:16,798 - INFO - 📊 Results:
+2025-10-05 19:59:16,798 - INFO -    Best score: 0.744756
+2025-10-05 19:59:16,798 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:59:16,798 - INFO -    Coverage: 24.72%
+2025-10-05 19:59:16,798 - INFO -    Archive size: 22
+2025-10-05 19:59:16,799 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen47.json
+2025-10-05 19:59:16,829 - INFO - ⏱️  Generation time: 10.9s
+2025-10-05 19:59:17,830 - INFO - 
+============================================================
+2025-10-05 19:59:17,830 - INFO - 🧬 Generation 48/10000
+2025-10-05 19:59:17,830 - INFO - ============================================================
+2025-10-05 19:59:20,719 - INFO - [Darwinacci] c=01 best=0.2199 acc=False cov=0.25 mut=0.114 cx=0.557 elite=4 worm=bc217a4f49
+2025-10-05 19:59:23,346 - INFO - [Darwinacci] c=02 best=0.3557 acc=False cov=0.25 mut=0.099 cx=0.643 elite=4 worm=cef383d3d4
+2025-10-05 19:59:24,986 - INFO - [Darwinacci] c=03 best=0.2141 acc=False cov=0.25 mut=0.084 cx=0.729 elite=4 worm=776b7de8b6
+2025-10-05 19:59:27,315 - INFO - [Darwinacci] c=04 best=0.1928 acc=False cov=0.25 mut=0.108 cx=0.590 elite=4 worm=853936ff3e
+2025-10-05 19:59:29,422 - INFO - [Darwinacci] c=05 best=0.1974 acc=False cov=0.25 mut=0.093 cx=0.676 elite=4 worm=191234ba65
+2025-10-05 19:59:29,430 - INFO - 📊 Results:
+2025-10-05 19:59:29,430 - INFO -    Best score: 0.744756
+2025-10-05 19:59:29,430 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:59:29,430 - INFO -    Coverage: 24.72%
+2025-10-05 19:59:29,430 - INFO -    Archive size: 22
+2025-10-05 19:59:29,430 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen48.json
+2025-10-05 19:59:29,454 - INFO - ⏱️  Generation time: 11.6s
+2025-10-05 19:59:30,455 - INFO - 
+============================================================
+2025-10-05 19:59:30,455 - INFO - 🧬 Generation 49/10000
+2025-10-05 19:59:30,455 - INFO - ============================================================
+2025-10-05 19:59:32,601 - INFO - [Darwinacci] c=01 best=0.2399 acc=False cov=0.25 mut=0.118 cx=0.537 elite=4 worm=54fecf0d7b
+2025-10-05 19:59:34,680 - INFO - [Darwinacci] c=02 best=0.1819 acc=False cov=0.25 mut=0.103 cx=0.623 elite=4 worm=016f88409f
+2025-10-05 19:59:37,367 - INFO - [Darwinacci] c=03 best=0.2335 acc=False cov=0.25 mut=0.087 cx=0.709 elite=4 worm=afc3e58b4f
+2025-10-05 19:59:39,504 - INFO - [Darwinacci] c=04 best=0.2229 acc=False cov=0.25 mut=0.112 cx=0.570 elite=4 worm=348c4b7686
+2025-10-05 19:59:41,867 - INFO - [Darwinacci] c=05 best=0.2156 acc=False cov=0.25 mut=0.097 cx=0.656 elite=4 worm=595ca95c07
+2025-10-05 19:59:41,884 - INFO - 📊 Results:
+2025-10-05 19:59:41,884 - INFO -    Best score: 0.744756
+2025-10-05 19:59:41,884 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:59:41,884 - INFO -    Coverage: 24.72%
+2025-10-05 19:59:41,884 - INFO -    Archive size: 22
+2025-10-05 19:59:41,886 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen49.json
+2025-10-05 19:59:41,902 - INFO - ⏱️  Generation time: 11.4s
+2025-10-05 19:59:42,903 - INFO - 
+============================================================
+2025-10-05 19:59:42,903 - INFO - 🧬 Generation 50/10000
+2025-10-05 19:59:42,903 - INFO - ============================================================
+2025-10-05 19:59:45,294 - INFO - [Darwinacci] c=01 best=0.1898 acc=False cov=0.25 mut=0.081 cx=0.742 elite=4 worm=0e208f9b33
+2025-10-05 19:59:47,319 - INFO - [Darwinacci] c=02 best=0.2276 acc=False cov=0.25 mut=0.106 cx=0.603 elite=4 worm=a653351e99
+2025-10-05 19:59:49,448 - INFO - [Darwinacci] c=03 best=0.2453 acc=False cov=0.25 mut=0.091 cx=0.689 elite=4 worm=7979d9bbff
+2025-10-05 19:59:51,902 - INFO - [Darwinacci] c=04 best=0.1825 acc=False cov=0.25 mut=0.116 cx=0.550 elite=4 worm=5116bc6a4a
+2025-10-05 19:59:54,244 - INFO - [Darwinacci] c=05 best=0.1880 acc=False cov=0.25 mut=0.100 cx=0.636 elite=4 worm=e7be657db9
+2025-10-05 19:59:54,248 - INFO - 📊 Results:
+2025-10-05 19:59:54,248 - INFO -    Best score: 0.744756
+2025-10-05 19:59:54,248 - INFO -    Avg fitness: 0.517817
+2025-10-05 19:59:54,248 - INFO -    Coverage: 24.72%
+2025-10-05 19:59:54,248 - INFO -    Archive size: 22
+2025-10-05 19:59:54,267 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen50.json
+2025-10-05 19:59:54,286 - INFO - ⏱️  Generation time: 11.4s
+2025-10-05 19:59:55,293 - INFO - 
+============================================================
+2025-10-05 19:59:55,293 - INFO - 🧬 Generation 51/10000
+2025-10-05 19:59:55,293 - INFO - ============================================================
+2025-10-05 19:59:57,596 - INFO - [Darwinacci] c=01 best=0.1583 acc=False cov=0.25 mut=0.085 cx=0.722 elite=4 worm=7ba67e233c
+2025-10-05 20:00:00,103 - INFO - [Darwinacci] c=02 best=0.1844 acc=False cov=0.25 mut=0.110 cx=0.582 elite=4 worm=4d291798bc
+2025-10-05 20:00:02,035 - INFO - [Darwinacci] c=03 best=0.1907 acc=False cov=0.25 mut=0.095 cx=0.668 elite=4 worm=d77e9bdde4
+2025-10-05 20:00:03,842 - INFO - [Darwinacci] c=04 best=0.1678 acc=False cov=0.25 mut=0.119 cx=0.529 elite=4 worm=4f51b84f26
+2025-10-05 20:00:06,103 - INFO - [Darwinacci] c=05 best=0.1631 acc=False cov=0.25 mut=0.104 cx=0.615 elite=4 worm=ec72476a04
+2025-10-05 20:00:06,107 - INFO - 📊 Results:
+2025-10-05 20:00:06,108 - INFO -    Best score: 0.744756
+2025-10-05 20:00:06,108 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:00:06,108 - INFO -    Coverage: 24.72%
+2025-10-05 20:00:06,108 - INFO -    Archive size: 22
+2025-10-05 20:00:06,108 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen51.json
+2025-10-05 20:00:06,139 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 20:00:07,140 - INFO - 
+============================================================
+2025-10-05 20:00:07,141 - INFO - 🧬 Generation 52/10000
+2025-10-05 20:00:07,141 - INFO - ============================================================
+2025-10-05 20:00:10,740 - INFO - [Darwinacci] c=01 best=0.2454 acc=False cov=0.25 mut=0.089 cx=0.701 elite=4 worm=4e56e3680d
+2025-10-05 20:00:13,100 - INFO - [Darwinacci] c=02 best=0.2069 acc=False cov=0.25 mut=0.113 cx=0.562 elite=4 worm=597ccf4bae
+2025-10-05 20:00:15,458 - INFO - [Darwinacci] c=03 best=0.2053 acc=False cov=0.25 mut=0.098 cx=0.648 elite=4 worm=920c342976
+2025-10-05 20:00:17,637 - INFO - [Darwinacci] c=04 best=0.2142 acc=False cov=0.25 mut=0.083 cx=0.734 elite=4 worm=1f7f41c3a9
+2025-10-05 20:00:19,927 - INFO - [Darwinacci] c=05 best=0.2884 acc=False cov=0.25 mut=0.108 cx=0.595 elite=4 worm=3cc4f50851
+2025-10-05 20:00:19,932 - INFO - 📊 Results:
+2025-10-05 20:00:19,932 - INFO -    Best score: 0.744756
+2025-10-05 20:00:19,932 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:00:19,932 - INFO -    Coverage: 24.72%
+2025-10-05 20:00:19,932 - INFO -    Archive size: 22
+2025-10-05 20:00:19,938 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen52.json
+2025-10-05 20:00:19,957 - INFO - ⏱️  Generation time: 12.8s
+2025-10-05 20:00:20,958 - INFO - 
+============================================================
+2025-10-05 20:00:20,958 - INFO - 🧬 Generation 53/10000
+2025-10-05 20:00:20,958 - INFO - ============================================================
+2025-10-05 20:00:23,331 - INFO - [Darwinacci] c=01 best=0.1726 acc=False cov=0.25 mut=0.092 cx=0.681 elite=4 worm=c323aa1004
+2025-10-05 20:00:25,527 - INFO - [Darwinacci] c=02 best=0.2321 acc=False cov=0.25 mut=0.117 cx=0.542 elite=4 worm=7f0114549e
+2025-10-05 20:00:27,255 - INFO - [Darwinacci] c=03 best=0.1958 acc=False cov=0.25 mut=0.102 cx=0.628 elite=4 worm=6acc648f30
+2025-10-05 20:00:29,356 - INFO - [Darwinacci] c=04 best=0.1790 acc=False cov=0.25 mut=0.086 cx=0.714 elite=4 worm=36cdcac1bb
+2025-10-05 20:00:31,557 - INFO - [Darwinacci] c=05 best=0.2058 acc=False cov=0.25 mut=0.111 cx=0.575 elite=4 worm=dabca18399
+2025-10-05 20:00:31,561 - INFO - 📊 Results:
+2025-10-05 20:00:31,562 - INFO -    Best score: 0.744756
+2025-10-05 20:00:31,562 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:00:31,562 - INFO -    Coverage: 24.72%
+2025-10-05 20:00:31,562 - INFO -    Archive size: 22
+2025-10-05 20:00:31,562 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen53.json
+2025-10-05 20:00:31,575 - INFO - ⏱️  Generation time: 10.6s
+2025-10-05 20:00:32,576 - INFO - 
+============================================================
+2025-10-05 20:00:32,576 - INFO - 🧬 Generation 54/10000
+2025-10-05 20:00:32,576 - INFO - ============================================================
+2025-10-05 20:00:34,833 - INFO - [Darwinacci] c=01 best=0.1874 acc=False cov=0.25 mut=0.096 cx=0.661 elite=4 worm=d590d15bd2
+2025-10-05 20:00:37,555 - INFO - [Darwinacci] c=02 best=0.1508 acc=False cov=0.25 mut=0.081 cx=0.747 elite=4 worm=cc0efb1fe6
+2025-10-05 20:00:40,177 - INFO - [Darwinacci] c=03 best=0.1821 acc=False cov=0.25 mut=0.105 cx=0.608 elite=4 worm=29ea143f8b
+2025-10-05 20:00:43,458 - INFO - [Darwinacci] c=04 best=0.1514 acc=False cov=0.25 mut=0.090 cx=0.693 elite=4 worm=da04c81d31
+2025-10-05 20:00:45,349 - INFO - [Darwinacci] c=05 best=0.1594 acc=False cov=0.25 mut=0.115 cx=0.554 elite=4 worm=9b0cdf151f
+2025-10-05 20:00:45,354 - INFO - 📊 Results:
+2025-10-05 20:00:45,354 - INFO -    Best score: 0.744756
+2025-10-05 20:00:45,354 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:00:45,354 - INFO -    Coverage: 24.72%
+2025-10-05 20:00:45,354 - INFO -    Archive size: 22
+2025-10-05 20:00:45,354 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen54.json
+2025-10-05 20:00:45,368 - INFO - ⏱️  Generation time: 12.8s
+2025-10-05 20:00:46,369 - INFO - 
+============================================================
+2025-10-05 20:00:46,369 - INFO - 🧬 Generation 55/10000
+2025-10-05 20:00:46,369 - INFO - ============================================================
+2025-10-05 20:00:49,628 - INFO - [Darwinacci] c=01 best=0.1977 acc=False cov=0.25 mut=0.099 cx=0.640 elite=4 worm=56e70bcb2b
+2025-10-05 20:00:52,612 - INFO - [Darwinacci] c=02 best=0.1712 acc=False cov=0.25 mut=0.084 cx=0.726 elite=4 worm=3dd399815f
+2025-10-05 20:00:54,847 - INFO - [Darwinacci] c=03 best=0.1652 acc=False cov=0.25 mut=0.109 cx=0.587 elite=4 worm=552ed51aa6
+2025-10-05 20:00:57,198 - INFO - [Darwinacci] c=04 best=0.1763 acc=False cov=0.25 mut=0.094 cx=0.673 elite=4 worm=027d81c316
+2025-10-05 20:00:59,549 - INFO - [Darwinacci] c=05 best=0.2049 acc=False cov=0.25 mut=0.118 cx=0.534 elite=4 worm=4f1669d942
+2025-10-05 20:00:59,554 - INFO - 📊 Results:
+2025-10-05 20:00:59,554 - INFO -    Best score: 0.744756
+2025-10-05 20:00:59,554 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:00:59,554 - INFO -    Coverage: 24.72%
+2025-10-05 20:00:59,554 - INFO -    Archive size: 22
+2025-10-05 20:00:59,554 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen55.json
+2025-10-05 20:00:59,577 - INFO - ⏱️  Generation time: 13.2s
+2025-10-05 20:01:00,579 - INFO - 
+============================================================
+2025-10-05 20:01:00,579 - INFO - 🧬 Generation 56/10000
+2025-10-05 20:01:00,579 - INFO - ============================================================
+2025-10-05 20:01:02,343 - INFO - [Darwinacci] c=01 best=0.1555 acc=False cov=0.25 mut=0.103 cx=0.620 elite=4 worm=4d44781f79
+2025-10-05 20:01:04,507 - INFO - [Darwinacci] c=02 best=0.1638 acc=False cov=0.25 mut=0.088 cx=0.706 elite=4 worm=02bdaefa9e
+2025-10-05 20:01:06,844 - INFO - [Darwinacci] c=03 best=0.4010 acc=False cov=0.25 mut=0.113 cx=0.567 elite=4 worm=0b46a5d590
+2025-10-05 20:01:09,069 - INFO - [Darwinacci] c=04 best=0.1751 acc=False cov=0.25 mut=0.097 cx=0.653 elite=4 worm=638e1de249
+2025-10-05 20:01:11,825 - INFO - [Darwinacci] c=05 best=0.2223 acc=False cov=0.25 mut=0.082 cx=0.739 elite=4 worm=3479502b5d
+2025-10-05 20:01:11,830 - INFO - 📊 Results:
+2025-10-05 20:01:11,830 - INFO -    Best score: 0.744756
+2025-10-05 20:01:11,830 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:01:11,830 - INFO -    Coverage: 24.72%
+2025-10-05 20:01:11,830 - INFO -    Archive size: 22
+2025-10-05 20:01:11,830 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen56.json
+2025-10-05 20:01:11,851 - INFO - ⏱️  Generation time: 11.3s
+2025-10-05 20:01:12,851 - INFO - 
+============================================================
+2025-10-05 20:01:12,851 - INFO - 🧬 Generation 57/10000
+2025-10-05 20:01:12,851 - INFO - ============================================================
+2025-10-05 20:01:15,101 - INFO - [Darwinacci] c=01 best=0.2466 acc=False cov=0.25 mut=0.107 cx=0.600 elite=4 worm=aafcfe3df1
+2025-10-05 20:01:17,367 - INFO - [Darwinacci] c=02 best=0.1676 acc=False cov=0.25 mut=0.091 cx=0.686 elite=4 worm=1fef1d2e9f
+2025-10-05 20:01:19,165 - INFO - [Darwinacci] c=03 best=0.1754 acc=False cov=0.25 mut=0.116 cx=0.547 elite=4 worm=54d05b2358
+2025-10-05 20:01:21,120 - INFO - [Darwinacci] c=04 best=0.2218 acc=False cov=0.25 mut=0.101 cx=0.633 elite=4 worm=be119f69a9
+2025-10-05 20:01:24,119 - INFO - [Darwinacci] c=05 best=0.2171 acc=False cov=0.25 mut=0.086 cx=0.719 elite=4 worm=fa067d2d21
+2025-10-05 20:01:24,123 - INFO - 📊 Results:
+2025-10-05 20:01:24,123 - INFO -    Best score: 0.744756
+2025-10-05 20:01:24,125 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:01:24,125 - INFO -    Coverage: 24.72%
+2025-10-05 20:01:24,125 - INFO -    Archive size: 22
+2025-10-05 20:01:24,125 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen57.json
+2025-10-05 20:01:24,156 - INFO - ⏱️  Generation time: 11.3s
+2025-10-05 20:01:25,157 - INFO - 
+============================================================
+2025-10-05 20:01:25,157 - INFO - 🧬 Generation 58/10000
+2025-10-05 20:01:25,157 - INFO - ============================================================
+2025-10-05 20:01:27,181 - INFO - [Darwinacci] c=01 best=0.2153 acc=False cov=0.25 mut=0.110 cx=0.580 elite=4 worm=07cb2d959a
+2025-10-05 20:01:29,555 - INFO - [Darwinacci] c=02 best=0.1929 acc=False cov=0.25 mut=0.095 cx=0.665 elite=4 worm=4a105fa636
+2025-10-05 20:01:31,727 - INFO - [Darwinacci] c=03 best=0.2008 acc=False cov=0.25 mut=0.120 cx=0.526 elite=4 worm=91df170ce9
+2025-10-05 20:01:33,457 - INFO - [Darwinacci] c=04 best=0.2319 acc=False cov=0.25 mut=0.104 cx=0.612 elite=4 worm=6569a15ade
+2025-10-05 20:01:35,759 - INFO - [Darwinacci] c=05 best=0.2182 acc=False cov=0.25 mut=0.089 cx=0.698 elite=4 worm=f4e6acdddb
+2025-10-05 20:01:35,763 - INFO - 📊 Results:
+2025-10-05 20:01:35,763 - INFO -    Best score: 0.744756
+2025-10-05 20:01:35,763 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:01:35,763 - INFO -    Coverage: 24.72%
+2025-10-05 20:01:35,763 - INFO -    Archive size: 22
+2025-10-05 20:01:35,770 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen58.json
+2025-10-05 20:01:35,789 - INFO - ⏱️  Generation time: 10.6s
+2025-10-05 20:01:36,790 - INFO - 
+============================================================
+2025-10-05 20:01:36,791 - INFO - 🧬 Generation 59/10000
+2025-10-05 20:01:36,791 - INFO - ============================================================
+2025-10-05 20:01:38,389 - INFO - [Darwinacci] c=01 best=0.2031 acc=False cov=0.25 mut=0.114 cx=0.559 elite=4 worm=35a37fc7af
+2025-10-05 20:01:40,130 - INFO - [Darwinacci] c=02 best=0.1912 acc=False cov=0.25 mut=0.099 cx=0.645 elite=4 worm=75b637605a
+2025-10-05 20:01:41,536 - INFO - [Darwinacci] c=03 best=0.1737 acc=False cov=0.25 mut=0.083 cx=0.731 elite=4 worm=b1741bbd16
+2025-10-05 20:01:43,201 - INFO - [Darwinacci] c=04 best=0.2561 acc=False cov=0.25 mut=0.108 cx=0.592 elite=4 worm=9e5c3ffb7f
+2025-10-05 20:01:44,873 - INFO - [Darwinacci] c=05 best=0.2578 acc=False cov=0.25 mut=0.093 cx=0.678 elite=4 worm=a4c2b69ed6
+2025-10-05 20:01:44,877 - INFO - 📊 Results:
+2025-10-05 20:01:44,878 - INFO -    Best score: 0.744756
+2025-10-05 20:01:44,878 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:01:44,878 - INFO -    Coverage: 24.72%
+2025-10-05 20:01:44,878 - INFO -    Archive size: 22
+2025-10-05 20:01:44,878 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen59.json
+2025-10-05 20:01:44,893 - INFO - ⏱️  Generation time: 8.1s
+2025-10-05 20:01:45,894 - INFO - 
+============================================================
+2025-10-05 20:01:45,895 - INFO - 🧬 Generation 60/10000
+2025-10-05 20:01:45,895 - INFO - ============================================================
+2025-10-05 20:01:47,517 - INFO - [Darwinacci] c=01 best=0.2342 acc=False cov=0.25 mut=0.118 cx=0.539 elite=4 worm=d5eecd2496
+2025-10-05 20:01:49,248 - INFO - [Darwinacci] c=02 best=0.1980 acc=False cov=0.25 mut=0.102 cx=0.625 elite=4 worm=2a3100a1d3
+2025-10-05 20:01:50,909 - INFO - [Darwinacci] c=03 best=0.1905 acc=False cov=0.25 mut=0.087 cx=0.711 elite=4 worm=8dccc9d24b
+2025-10-05 20:01:52,671 - INFO - [Darwinacci] c=04 best=0.2123 acc=False cov=0.25 mut=0.112 cx=0.572 elite=4 worm=6747900338
+2025-10-05 20:01:54,158 - INFO - [Darwinacci] c=05 best=0.2304 acc=False cov=0.25 mut=0.096 cx=0.658 elite=4 worm=d050d0fcc8
+2025-10-05 20:01:54,170 - INFO - 📊 Results:
+2025-10-05 20:01:54,171 - INFO -    Best score: 0.744756
+2025-10-05 20:01:54,171 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:01:54,171 - INFO -    Coverage: 24.72%
+2025-10-05 20:01:54,171 - INFO -    Archive size: 22
+2025-10-05 20:01:54,173 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen60.json
+2025-10-05 20:01:54,202 - INFO - ⏱️  Generation time: 8.3s
+2025-10-05 20:01:55,203 - INFO - 
+============================================================
+2025-10-05 20:01:55,203 - INFO - 🧬 Generation 61/10000
+2025-10-05 20:01:55,203 - INFO - ============================================================
+2025-10-05 20:01:57,305 - INFO - [Darwinacci] c=01 best=0.2723 acc=False cov=0.25 mut=0.081 cx=0.744 elite=4 worm=e2a0bc2f70
+2025-10-05 20:01:58,949 - INFO - [Darwinacci] c=02 best=0.2804 acc=False cov=0.25 mut=0.106 cx=0.605 elite=4 worm=2fbdc618fc
+2025-10-05 20:02:00,493 - INFO - [Darwinacci] c=03 best=0.2158 acc=False cov=0.25 mut=0.091 cx=0.691 elite=4 worm=0f4c0fb33c
+2025-10-05 20:02:02,201 - INFO - [Darwinacci] c=04 best=0.2416 acc=False cov=0.25 mut=0.115 cx=0.551 elite=4 worm=f34e6b4382
+2025-10-05 20:02:04,120 - INFO - [Darwinacci] c=05 best=0.2736 acc=False cov=0.25 mut=0.100 cx=0.637 elite=4 worm=eeea6db536
+2025-10-05 20:02:04,124 - INFO - 📊 Results:
+2025-10-05 20:02:04,124 - INFO -    Best score: 0.744756
+2025-10-05 20:02:04,124 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:04,124 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:04,124 - INFO -    Archive size: 22
+2025-10-05 20:02:04,124 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen61.json
+2025-10-05 20:02:04,139 - INFO - ⏱️  Generation time: 8.9s
+2025-10-05 20:02:05,140 - INFO - 
+============================================================
+2025-10-05 20:02:05,140 - INFO - 🧬 Generation 62/10000
+2025-10-05 20:02:05,140 - INFO - ============================================================
+2025-10-05 20:02:06,840 - INFO - [Darwinacci] c=01 best=0.2413 acc=False cov=0.25 mut=0.085 cx=0.723 elite=4 worm=474479c67d
+2025-10-05 20:02:08,328 - INFO - [Darwinacci] c=02 best=0.3050 acc=False cov=0.25 mut=0.109 cx=0.584 elite=4 worm=4c769f652b
+2025-10-05 20:02:10,146 - INFO - [Darwinacci] c=03 best=0.2260 acc=False cov=0.25 mut=0.094 cx=0.670 elite=4 worm=08ea5b11e5
+2025-10-05 20:02:11,861 - INFO - [Darwinacci] c=04 best=0.2267 acc=False cov=0.25 mut=0.119 cx=0.531 elite=4 worm=6042612013
+2025-10-05 20:02:13,317 - INFO - [Darwinacci] c=05 best=0.1941 acc=False cov=0.25 mut=0.104 cx=0.617 elite=4 worm=55388ecb8e
+2025-10-05 20:02:13,323 - INFO - 📊 Results:
+2025-10-05 20:02:13,323 - INFO -    Best score: 0.744756
+2025-10-05 20:02:13,323 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:13,323 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:13,323 - INFO -    Archive size: 22
+2025-10-05 20:02:13,324 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen62.json
+2025-10-05 20:02:13,337 - INFO - ⏱️  Generation time: 8.2s
+2025-10-05 20:02:14,338 - INFO - 
+============================================================
+2025-10-05 20:02:14,339 - INFO - 🧬 Generation 63/10000
+2025-10-05 20:02:14,339 - INFO - ============================================================
+2025-10-05 20:02:15,859 - INFO - [Darwinacci] c=01 best=0.2153 acc=False cov=0.25 mut=0.088 cx=0.703 elite=4 worm=ec39b2ac29
+2025-10-05 20:02:17,691 - INFO - [Darwinacci] c=02 best=0.2083 acc=False cov=0.25 mut=0.113 cx=0.564 elite=4 worm=644bdbf37e
+2025-10-05 20:02:19,192 - INFO - [Darwinacci] c=03 best=0.2601 acc=False cov=0.25 mut=0.098 cx=0.650 elite=4 worm=613ba5e87c
+2025-10-05 20:02:20,787 - INFO - [Darwinacci] c=04 best=0.2180 acc=False cov=0.25 mut=0.083 cx=0.736 elite=4 worm=451ffeec17
+2025-10-05 20:02:22,207 - INFO - [Darwinacci] c=05 best=0.2686 acc=False cov=0.25 mut=0.107 cx=0.597 elite=4 worm=416130d152
+2025-10-05 20:02:22,220 - INFO - 📊 Results:
+2025-10-05 20:02:22,220 - INFO -    Best score: 0.744756
+2025-10-05 20:02:22,220 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:22,220 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:22,220 - INFO -    Archive size: 22
+2025-10-05 20:02:22,220 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen63.json
+2025-10-05 20:02:22,245 - INFO - ⏱️  Generation time: 7.9s
+2025-10-05 20:02:23,246 - INFO - 
+============================================================
+2025-10-05 20:02:23,246 - INFO - 🧬 Generation 64/10000
+2025-10-05 20:02:23,246 - INFO - ============================================================
+2025-10-05 20:02:24,775 - INFO - [Darwinacci] c=01 best=0.2500 acc=False cov=0.25 mut=0.092 cx=0.683 elite=4 worm=5c94bb4946
+2025-10-05 20:02:26,343 - INFO - [Darwinacci] c=02 best=0.2199 acc=False cov=0.25 mut=0.117 cx=0.544 elite=4 worm=45c5bf13f3
+2025-10-05 20:02:28,157 - INFO - [Darwinacci] c=03 best=0.2165 acc=False cov=0.25 mut=0.101 cx=0.630 elite=4 worm=cc254c012c
+2025-10-05 20:02:30,296 - INFO - [Darwinacci] c=04 best=0.3786 acc=False cov=0.25 mut=0.086 cx=0.716 elite=4 worm=aa52656f8a
+2025-10-05 20:02:32,908 - INFO - [Darwinacci] c=05 best=0.3193 acc=False cov=0.25 mut=0.111 cx=0.577 elite=4 worm=0b5a94a228
+2025-10-05 20:02:32,917 - INFO - 📊 Results:
+2025-10-05 20:02:32,917 - INFO -    Best score: 0.744756
+2025-10-05 20:02:32,917 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:32,917 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:32,917 - INFO -    Archive size: 22
+2025-10-05 20:02:32,918 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen64.json
+2025-10-05 20:02:32,969 - INFO - ⏱️  Generation time: 9.7s
+2025-10-05 20:02:33,970 - INFO - 
+============================================================
+2025-10-05 20:02:33,970 - INFO - 🧬 Generation 65/10000
+2025-10-05 20:02:33,970 - INFO - ============================================================
+2025-10-05 20:02:36,439 - INFO - [Darwinacci] c=01 best=0.2110 acc=False cov=0.25 mut=0.096 cx=0.662 elite=4 worm=1498a40327
+2025-10-05 20:02:38,779 - INFO - [Darwinacci] c=02 best=0.2521 acc=False cov=0.25 mut=0.080 cx=0.748 elite=4 worm=452829f286
+2025-10-05 20:02:40,880 - INFO - [Darwinacci] c=03 best=0.2313 acc=False cov=0.25 mut=0.105 cx=0.609 elite=4 worm=5928dfc509
+2025-10-05 20:02:43,156 - INFO - [Darwinacci] c=04 best=0.2418 acc=False cov=0.25 mut=0.090 cx=0.695 elite=4 worm=803d8a6b8d
+2025-10-05 20:02:45,054 - INFO - [Darwinacci] c=05 best=0.3371 acc=False cov=0.25 mut=0.114 cx=0.556 elite=4 worm=6ddb787c5d
+2025-10-05 20:02:45,058 - INFO - 📊 Results:
+2025-10-05 20:02:45,058 - INFO -    Best score: 0.744756
+2025-10-05 20:02:45,058 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:45,058 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:45,058 - INFO -    Archive size: 22
+2025-10-05 20:02:45,060 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen65.json
+2025-10-05 20:02:45,096 - INFO - ⏱️  Generation time: 11.1s
+2025-10-05 20:02:46,097 - INFO - 
+============================================================
+2025-10-05 20:02:46,097 - INFO - 🧬 Generation 66/10000
+2025-10-05 20:02:46,097 - INFO - ============================================================
+2025-10-05 20:02:48,214 - INFO - [Darwinacci] c=01 best=0.2963 acc=False cov=0.25 mut=0.099 cx=0.642 elite=4 worm=d6c121cee5
+2025-10-05 20:02:50,288 - INFO - [Darwinacci] c=02 best=0.2430 acc=False cov=0.25 mut=0.084 cx=0.728 elite=4 worm=847dbe7041
+2025-10-05 20:02:52,178 - INFO - [Darwinacci] c=03 best=0.2420 acc=False cov=0.25 mut=0.109 cx=0.589 elite=4 worm=e3ee3adbcf
+2025-10-05 20:02:54,707 - INFO - [Darwinacci] c=04 best=0.2082 acc=False cov=0.25 mut=0.093 cx=0.675 elite=4 worm=79961de7be
+2025-10-05 20:02:57,105 - INFO - [Darwinacci] c=05 best=0.2503 acc=False cov=0.25 mut=0.118 cx=0.536 elite=4 worm=574168cabc
+2025-10-05 20:02:57,110 - INFO - 📊 Results:
+2025-10-05 20:02:57,110 - INFO -    Best score: 0.744756
+2025-10-05 20:02:57,110 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:02:57,110 - INFO -    Coverage: 24.72%
+2025-10-05 20:02:57,110 - INFO -    Archive size: 22
+2025-10-05 20:02:57,111 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen66.json
+2025-10-05 20:02:57,131 - INFO - ⏱️  Generation time: 11.0s
+2025-10-05 20:02:58,133 - INFO - 
+============================================================
+2025-10-05 20:02:58,133 - INFO - 🧬 Generation 67/10000
+2025-10-05 20:02:58,133 - INFO - ============================================================
+2025-10-05 20:03:00,685 - INFO - [Darwinacci] c=01 best=0.1924 acc=False cov=0.25 mut=0.103 cx=0.622 elite=4 worm=51b4f981d9
+2025-10-05 20:03:03,175 - INFO - [Darwinacci] c=02 best=0.2416 acc=False cov=0.25 mut=0.087 cx=0.708 elite=4 worm=974f5d62bc
+2025-10-05 20:03:04,925 - INFO - [Darwinacci] c=03 best=0.2310 acc=False cov=0.25 mut=0.112 cx=0.569 elite=4 worm=cf6c12cfee
+2025-10-05 20:03:07,231 - INFO - [Darwinacci] c=04 best=0.2071 acc=False cov=0.25 mut=0.097 cx=0.655 elite=4 worm=4ecb940320
+2025-10-05 20:03:09,854 - INFO - [Darwinacci] c=05 best=0.2327 acc=False cov=0.25 mut=0.082 cx=0.741 elite=4 worm=ea9da7151d
+2025-10-05 20:03:09,859 - INFO - 📊 Results:
+2025-10-05 20:03:09,859 - INFO -    Best score: 0.744756
+2025-10-05 20:03:09,859 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:03:09,859 - INFO -    Coverage: 24.72%
+2025-10-05 20:03:09,859 - INFO -    Archive size: 22
+2025-10-05 20:03:09,866 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen67.json
+2025-10-05 20:03:09,879 - INFO - ⏱️  Generation time: 11.7s
+2025-10-05 20:03:10,881 - INFO - 
+============================================================
+2025-10-05 20:03:10,881 - INFO - 🧬 Generation 68/10000
+2025-10-05 20:03:10,881 - INFO - ============================================================
+2025-10-05 20:03:12,978 - INFO - [Darwinacci] c=01 best=0.1830 acc=False cov=0.25 mut=0.106 cx=0.602 elite=4 worm=85e305fd7f
+2025-10-05 20:03:14,580 - INFO - [Darwinacci] c=02 best=0.2616 acc=False cov=0.25 mut=0.091 cx=0.688 elite=4 worm=91d666e675
+2025-10-05 20:03:16,550 - INFO - [Darwinacci] c=03 best=0.2897 acc=False cov=0.25 mut=0.116 cx=0.549 elite=4 worm=2c4dbcd16a
+2025-10-05 20:03:18,217 - INFO - [Darwinacci] c=04 best=0.2609 acc=False cov=0.25 mut=0.101 cx=0.634 elite=4 worm=ec5cd82ab0
+2025-10-05 20:03:20,098 - INFO - [Darwinacci] c=05 best=0.2625 acc=False cov=0.25 mut=0.085 cx=0.720 elite=4 worm=c09603bfdf
+2025-10-05 20:03:20,102 - INFO - 📊 Results:
+2025-10-05 20:03:20,102 - INFO -    Best score: 0.744756
+2025-10-05 20:03:20,102 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:03:20,102 - INFO -    Coverage: 24.72%
+2025-10-05 20:03:20,102 - INFO -    Archive size: 22
+2025-10-05 20:03:20,102 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen68.json
+2025-10-05 20:03:20,115 - INFO - ⏱️  Generation time: 9.2s
+2025-10-05 20:03:21,117 - INFO - 
+============================================================
+2025-10-05 20:03:21,117 - INFO - 🧬 Generation 69/10000
+2025-10-05 20:03:21,117 - INFO - ============================================================
+2025-10-05 20:03:23,102 - INFO - [Darwinacci] c=01 best=0.2651 acc=False cov=0.25 mut=0.110 cx=0.581 elite=4 worm=4745cd06fa
+2025-10-05 20:03:24,589 - INFO - [Darwinacci] c=02 best=0.2781 acc=False cov=0.25 mut=0.095 cx=0.667 elite=4 worm=bf1af68b2f
+2025-10-05 20:03:26,518 - INFO - [Darwinacci] c=03 best=0.2535 acc=False cov=0.25 mut=0.119 cx=0.528 elite=4 worm=d355e7523c
+2025-10-05 20:03:28,332 - INFO - [Darwinacci] c=04 best=0.2458 acc=False cov=0.25 mut=0.104 cx=0.614 elite=4 worm=33da8fd2ca
+2025-10-05 20:03:30,227 - INFO - [Darwinacci] c=05 best=0.2266 acc=False cov=0.25 mut=0.089 cx=0.700 elite=4 worm=451b029790
+2025-10-05 20:03:30,232 - INFO - 📊 Results:
+2025-10-05 20:03:30,232 - INFO -    Best score: 0.744756
+2025-10-05 20:03:30,232 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:03:30,232 - INFO -    Coverage: 24.72%
+2025-10-05 20:03:30,232 - INFO -    Archive size: 22
+2025-10-05 20:03:30,233 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen69.json
+2025-10-05 20:03:30,248 - INFO - ⏱️  Generation time: 9.1s
+2025-10-05 20:03:31,249 - INFO - 
+============================================================
+2025-10-05 20:03:31,250 - INFO - 🧬 Generation 70/10000
+2025-10-05 20:03:31,250 - INFO - ============================================================
+2025-10-05 20:03:32,853 - INFO - [Darwinacci] c=01 best=0.2661 acc=False cov=0.25 mut=0.114 cx=0.561 elite=4 worm=1d138a1a37
+2025-10-05 20:03:34,515 - INFO - [Darwinacci] c=02 best=0.2535 acc=False cov=0.25 mut=0.098 cx=0.647 elite=4 worm=3ca07920fc
+2025-10-05 20:03:36,629 - INFO - [Darwinacci] c=03 best=0.3144 acc=False cov=0.25 mut=0.083 cx=0.733 elite=4 worm=0e54ad8a54
+2025-10-05 20:03:38,614 - INFO - [Darwinacci] c=04 best=0.2486 acc=False cov=0.25 mut=0.108 cx=0.594 elite=4 worm=c312cb5777
+2025-10-05 20:03:41,059 - INFO - [Darwinacci] c=05 best=0.2376 acc=False cov=0.25 mut=0.092 cx=0.680 elite=4 worm=5b1e71dce2
+2025-10-05 20:03:41,069 - INFO - 📊 Results:
+2025-10-05 20:03:41,069 - INFO -    Best score: 0.744756
+2025-10-05 20:03:41,069 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:03:41,069 - INFO -    Coverage: 24.72%
+2025-10-05 20:03:41,069 - INFO -    Archive size: 22
+2025-10-05 20:03:41,069 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen70.json
+2025-10-05 20:03:41,083 - INFO - ⏱️  Generation time: 9.8s
+2025-10-05 20:03:42,083 - INFO - 
+============================================================
+2025-10-05 20:03:42,083 - INFO - 🧬 Generation 71/10000
+2025-10-05 20:03:42,083 - INFO - ============================================================
+2025-10-05 20:03:44,473 - INFO - [Darwinacci] c=01 best=0.3179 acc=False cov=0.25 mut=0.117 cx=0.541 elite=4 worm=cc19000a60
+2025-10-05 20:03:46,697 - INFO - [Darwinacci] c=02 best=0.2803 acc=False cov=0.25 mut=0.102 cx=0.627 elite=4 worm=9323bcff34
+2025-10-05 20:03:48,838 - INFO - [Darwinacci] c=03 best=0.2845 acc=False cov=0.25 mut=0.087 cx=0.713 elite=4 worm=fc820148df
+2025-10-05 20:03:51,237 - INFO - [Darwinacci] c=04 best=0.2564 acc=False cov=0.25 mut=0.111 cx=0.574 elite=4 worm=7a451b873b
+2025-10-05 20:03:53,672 - INFO - [Darwinacci] c=05 best=0.2589 acc=False cov=0.25 mut=0.096 cx=0.660 elite=4 worm=f3d3790e41
+2025-10-05 20:03:53,683 - INFO - 📊 Results:
+2025-10-05 20:03:53,683 - INFO -    Best score: 0.744756
+2025-10-05 20:03:53,683 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:03:53,683 - INFO -    Coverage: 24.72%
+2025-10-05 20:03:53,683 - INFO -    Archive size: 22
+2025-10-05 20:03:53,684 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen71.json
+2025-10-05 20:03:53,705 - INFO - ⏱️  Generation time: 11.6s
+2025-10-05 20:03:54,706 - INFO - 
+============================================================
+2025-10-05 20:03:54,706 - INFO - 🧬 Generation 72/10000
+2025-10-05 20:03:54,706 - INFO - ============================================================
+2025-10-05 20:03:56,883 - INFO - [Darwinacci] c=01 best=0.2447 acc=False cov=0.25 mut=0.081 cx=0.745 elite=4 worm=a72dbff6c4
+2025-10-05 20:03:59,308 - INFO - [Darwinacci] c=02 best=0.2929 acc=False cov=0.25 mut=0.106 cx=0.606 elite=4 worm=e1e430800d
+2025-10-05 20:04:01,780 - INFO - [Darwinacci] c=03 best=0.2917 acc=False cov=0.25 mut=0.090 cx=0.692 elite=4 worm=15b972d9f0
+2025-10-05 20:04:04,043 - INFO - [Darwinacci] c=04 best=0.2101 acc=False cov=0.25 mut=0.115 cx=0.553 elite=4 worm=1cd03dc32f
+2025-10-05 20:04:06,276 - INFO - [Darwinacci] c=05 best=0.3550 acc=False cov=0.25 mut=0.100 cx=0.639 elite=4 worm=5620ea59c4
+2025-10-05 20:04:06,282 - INFO - 📊 Results:
+2025-10-05 20:04:06,282 - INFO -    Best score: 0.744756
+2025-10-05 20:04:06,282 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:04:06,282 - INFO -    Coverage: 24.72%
+2025-10-05 20:04:06,282 - INFO -    Archive size: 22
+2025-10-05 20:04:06,282 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen72.json
+2025-10-05 20:04:06,307 - INFO - ⏱️  Generation time: 11.6s
+2025-10-05 20:04:07,309 - INFO - 
+============================================================
+2025-10-05 20:04:07,309 - INFO - 🧬 Generation 73/10000
+2025-10-05 20:04:07,309 - INFO - ============================================================
+2025-10-05 20:04:09,176 - INFO - [Darwinacci] c=01 best=0.2417 acc=False cov=0.25 mut=0.084 cx=0.725 elite=4 worm=6377fc4d38
+2025-10-05 20:04:11,188 - INFO - [Darwinacci] c=02 best=0.2534 acc=False cov=0.25 mut=0.109 cx=0.586 elite=4 worm=12e903ba36
+2025-10-05 20:04:12,901 - INFO - [Darwinacci] c=03 best=0.1969 acc=False cov=0.25 mut=0.094 cx=0.672 elite=4 worm=a80c61a13a
+2025-10-05 20:04:15,100 - INFO - [Darwinacci] c=04 best=0.3269 acc=False cov=0.25 mut=0.119 cx=0.533 elite=4 worm=4da9528b41
+2025-10-05 20:04:17,774 - INFO - [Darwinacci] c=05 best=0.2148 acc=False cov=0.25 mut=0.103 cx=0.619 elite=4 worm=b9f7a607e5
+2025-10-05 20:04:17,780 - INFO - 📊 Results:
+2025-10-05 20:04:17,780 - INFO -    Best score: 0.744756
+2025-10-05 20:04:17,780 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:04:17,780 - INFO -    Coverage: 24.72%
+2025-10-05 20:04:17,780 - INFO -    Archive size: 22
+2025-10-05 20:04:17,781 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen73.json
+2025-10-05 20:04:17,802 - INFO - ⏱️  Generation time: 10.5s
+2025-10-05 20:04:18,803 - INFO - 
+============================================================
+2025-10-05 20:04:18,803 - INFO - 🧬 Generation 74/10000
+2025-10-05 20:04:18,803 - INFO - ============================================================
+2025-10-05 20:04:20,889 - INFO - [Darwinacci] c=01 best=0.1874 acc=False cov=0.25 mut=0.088 cx=0.705 elite=4 worm=130677dc95
+2025-10-05 20:04:23,126 - INFO - [Darwinacci] c=02 best=0.1743 acc=False cov=0.25 mut=0.113 cx=0.566 elite=4 worm=578bf2c148
+2025-10-05 20:04:25,488 - INFO - [Darwinacci] c=03 best=0.2844 acc=False cov=0.25 mut=0.097 cx=0.652 elite=4 worm=c4f2fe3f92
+2025-10-05 20:04:27,788 - INFO - [Darwinacci] c=04 best=0.2355 acc=False cov=0.25 mut=0.082 cx=0.738 elite=4 worm=4efc6f5eb2
+2025-10-05 20:04:29,981 - INFO - [Darwinacci] c=05 best=0.1962 acc=False cov=0.25 mut=0.107 cx=0.599 elite=4 worm=fe3de60eeb
+2025-10-05 20:04:29,984 - INFO - 📊 Results:
+2025-10-05 20:04:29,984 - INFO -    Best score: 0.744756
+2025-10-05 20:04:29,984 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:04:29,984 - INFO -    Coverage: 24.72%
+2025-10-05 20:04:29,984 - INFO -    Archive size: 22
+2025-10-05 20:04:29,985 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen74.json
+2025-10-05 20:04:29,999 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 20:04:31,000 - INFO - 
+============================================================
+2025-10-05 20:04:31,001 - INFO - 🧬 Generation 75/10000
+2025-10-05 20:04:31,001 - INFO - ============================================================
+2025-10-05 20:04:33,076 - INFO - [Darwinacci] c=01 best=0.2595 acc=False cov=0.25 mut=0.092 cx=0.685 elite=4 worm=5e66d2fd6a
+2025-10-05 20:04:35,122 - INFO - [Darwinacci] c=02 best=0.2089 acc=False cov=0.25 mut=0.116 cx=0.546 elite=4 worm=08c9a4232b
+2025-10-05 20:04:37,127 - INFO - [Darwinacci] c=03 best=0.2692 acc=False cov=0.25 mut=0.101 cx=0.631 elite=4 worm=a1bc2fa74b
+2025-10-05 20:04:38,836 - INFO - [Darwinacci] c=04 best=0.2080 acc=False cov=0.25 mut=0.086 cx=0.717 elite=4 worm=158e532155
+2025-10-05 20:04:40,828 - INFO - [Darwinacci] c=05 best=0.1771 acc=False cov=0.25 mut=0.111 cx=0.578 elite=4 worm=1dce674482
+2025-10-05 20:04:40,832 - INFO - 📊 Results:
+2025-10-05 20:04:40,832 - INFO -    Best score: 0.744756
+2025-10-05 20:04:40,832 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:04:40,832 - INFO -    Coverage: 24.72%
+2025-10-05 20:04:40,832 - INFO -    Archive size: 22
+2025-10-05 20:04:40,833 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen75.json
+2025-10-05 20:04:40,846 - INFO - ⏱️  Generation time: 9.8s
+2025-10-05 20:04:41,847 - INFO - 
+============================================================
+2025-10-05 20:04:41,847 - INFO - 🧬 Generation 76/10000
+2025-10-05 20:04:41,847 - INFO - ============================================================
+2025-10-05 20:04:44,125 - INFO - [Darwinacci] c=01 best=0.1887 acc=False cov=0.25 mut=0.095 cx=0.664 elite=4 worm=1753ba468c
+2025-10-05 20:04:45,935 - INFO - [Darwinacci] c=02 best=0.2165 acc=False cov=0.25 mut=0.120 cx=0.525 elite=4 worm=6e6999887b
+2025-10-05 20:04:48,432 - INFO - [Darwinacci] c=03 best=0.1931 acc=False cov=0.25 mut=0.105 cx=0.611 elite=4 worm=0fc3dad0df
+2025-10-05 20:04:50,739 - INFO - [Darwinacci] c=04 best=0.2115 acc=False cov=0.25 mut=0.089 cx=0.697 elite=4 worm=bfcbe73bee
+2025-10-05 20:04:52,750 - INFO - [Darwinacci] c=05 best=0.2238 acc=False cov=0.25 mut=0.114 cx=0.558 elite=4 worm=638e92275b
+2025-10-05 20:04:52,754 - INFO - 📊 Results:
+2025-10-05 20:04:52,754 - INFO -    Best score: 0.744756
+2025-10-05 20:04:52,754 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:04:52,754 - INFO -    Coverage: 24.72%
+2025-10-05 20:04:52,754 - INFO -    Archive size: 22
+2025-10-05 20:04:52,755 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen76.json
+2025-10-05 20:04:52,768 - INFO - ⏱️  Generation time: 10.9s
+2025-10-05 20:04:53,769 - INFO - 
+============================================================
+2025-10-05 20:04:53,769 - INFO - 🧬 Generation 77/10000
+2025-10-05 20:04:53,769 - INFO - ============================================================
+2025-10-05 20:04:56,078 - INFO - [Darwinacci] c=01 best=0.2086 acc=False cov=0.25 mut=0.099 cx=0.644 elite=4 worm=be1f23789b
+2025-10-05 20:04:58,028 - INFO - [Darwinacci] c=02 best=0.2229 acc=False cov=0.25 mut=0.084 cx=0.730 elite=4 worm=7359f6b90f
+2025-10-05 20:04:59,878 - INFO - [Darwinacci] c=03 best=0.2114 acc=False cov=0.25 mut=0.108 cx=0.591 elite=4 worm=45337f30a6
+2025-10-05 20:05:01,887 - INFO - [Darwinacci] c=04 best=0.2344 acc=False cov=0.25 mut=0.093 cx=0.677 elite=4 worm=cf88fcedef
+2025-10-05 20:05:03,642 - INFO - [Darwinacci] c=05 best=0.1781 acc=False cov=0.25 mut=0.118 cx=0.538 elite=4 worm=2ab7201c6b
+2025-10-05 20:05:03,647 - INFO - 📊 Results:
+2025-10-05 20:05:03,647 - INFO -    Best score: 0.744756
+2025-10-05 20:05:03,647 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:05:03,647 - INFO -    Coverage: 24.72%
+2025-10-05 20:05:03,647 - INFO -    Archive size: 22
+2025-10-05 20:05:03,648 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen77.json
+2025-10-05 20:05:03,663 - INFO - ⏱️  Generation time: 9.9s
+2025-10-05 20:05:04,664 - INFO - 
+============================================================
+2025-10-05 20:05:04,664 - INFO - 🧬 Generation 78/10000
+2025-10-05 20:05:04,664 - INFO - ============================================================
+2025-10-05 20:05:07,260 - INFO - [Darwinacci] c=01 best=0.1767 acc=False cov=0.25 mut=0.102 cx=0.624 elite=4 worm=a74b82b4b9
+2025-10-05 20:05:09,571 - INFO - [Darwinacci] c=02 best=0.2590 acc=False cov=0.25 mut=0.087 cx=0.710 elite=4 worm=e49e422ad2
+2025-10-05 20:05:11,891 - INFO - [Darwinacci] c=03 best=0.2594 acc=False cov=0.25 mut=0.112 cx=0.571 elite=4 worm=819f30e252
+2025-10-05 20:05:13,784 - INFO - [Darwinacci] c=04 best=0.2185 acc=False cov=0.25 mut=0.097 cx=0.657 elite=4 worm=a87b493ee3
+2025-10-05 20:05:16,098 - INFO - [Darwinacci] c=05 best=0.2416 acc=False cov=0.25 mut=0.081 cx=0.743 elite=4 worm=a009c4b09c
+2025-10-05 20:05:16,102 - INFO - 📊 Results:
+2025-10-05 20:05:16,102 - INFO -    Best score: 0.744756
+2025-10-05 20:05:16,102 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:05:16,102 - INFO -    Coverage: 24.72%
+2025-10-05 20:05:16,102 - INFO -    Archive size: 22
+2025-10-05 20:05:16,103 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen78.json
+2025-10-05 20:05:16,123 - INFO - ⏱️  Generation time: 11.5s
+2025-10-05 20:05:17,124 - INFO - 
+============================================================
+2025-10-05 20:05:17,125 - INFO - 🧬 Generation 79/10000
+2025-10-05 20:05:17,125 - INFO - ============================================================
+2025-10-05 20:05:19,142 - INFO - [Darwinacci] c=01 best=0.2087 acc=False cov=0.25 mut=0.106 cx=0.603 elite=4 worm=f89e992f45
+2025-10-05 20:05:21,709 - INFO - [Darwinacci] c=02 best=0.2167 acc=False cov=0.25 mut=0.091 cx=0.689 elite=4 worm=de9b2e9b65
+2025-10-05 20:05:23,760 - INFO - [Darwinacci] c=03 best=0.2082 acc=False cov=0.25 mut=0.115 cx=0.550 elite=4 worm=3fb6264601
+2025-10-05 20:05:25,453 - INFO - [Darwinacci] c=04 best=0.2371 acc=False cov=0.25 mut=0.100 cx=0.636 elite=4 worm=61c3ecf708
+2025-10-05 20:05:27,825 - INFO - [Darwinacci] c=05 best=0.1953 acc=False cov=0.25 mut=0.085 cx=0.722 elite=4 worm=ec0fff1a50
+2025-10-05 20:05:27,828 - INFO - 📊 Results:
+2025-10-05 20:05:27,829 - INFO -    Best score: 0.744756
+2025-10-05 20:05:27,829 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:05:27,829 - INFO -    Coverage: 24.72%
+2025-10-05 20:05:27,829 - INFO -    Archive size: 22
+2025-10-05 20:05:27,831 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen79.json
+2025-10-05 20:05:27,846 - INFO - ⏱️  Generation time: 10.7s
+2025-10-05 20:05:28,847 - INFO - 
+============================================================
+2025-10-05 20:05:28,847 - INFO - 🧬 Generation 80/10000
+2025-10-05 20:05:28,847 - INFO - ============================================================
+2025-10-05 20:05:31,096 - INFO - [Darwinacci] c=01 best=0.2171 acc=False cov=0.25 mut=0.110 cx=0.583 elite=4 worm=f2980af54a
+2025-10-05 20:05:33,334 - INFO - [Darwinacci] c=02 best=0.1890 acc=False cov=0.25 mut=0.094 cx=0.669 elite=4 worm=f9ea14c658
+2025-10-05 20:05:36,060 - INFO - [Darwinacci] c=03 best=0.2009 acc=False cov=0.25 mut=0.119 cx=0.530 elite=4 worm=993fe20342
+2025-10-05 20:05:38,916 - INFO - [Darwinacci] c=04 best=0.1706 acc=False cov=0.25 mut=0.104 cx=0.616 elite=4 worm=b836aeeecd
+2025-10-05 20:05:41,424 - INFO - [Darwinacci] c=05 best=0.2237 acc=False cov=0.25 mut=0.089 cx=0.702 elite=4 worm=3024150a12
+2025-10-05 20:05:41,430 - INFO - 📊 Results:
+2025-10-05 20:05:41,430 - INFO -    Best score: 0.744756
+2025-10-05 20:05:41,430 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:05:41,431 - INFO -    Coverage: 24.72%
+2025-10-05 20:05:41,431 - INFO -    Archive size: 22
+2025-10-05 20:05:41,431 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen80.json
+2025-10-05 20:05:41,447 - INFO - ⏱️  Generation time: 12.6s
+2025-10-05 20:05:42,447 - INFO - 
+============================================================
+2025-10-05 20:05:42,447 - INFO - 🧬 Generation 81/10000
+2025-10-05 20:05:42,447 - INFO - ============================================================
+2025-10-05 20:05:46,021 - INFO - [Darwinacci] c=01 best=0.3401 acc=False cov=0.25 mut=0.113 cx=0.563 elite=4 worm=d9e6143abf
+2025-10-05 20:05:48,849 - INFO - [Darwinacci] c=02 best=0.1996 acc=False cov=0.25 mut=0.098 cx=0.649 elite=4 worm=2ccca24faf
+2025-10-05 20:05:51,037 - INFO - [Darwinacci] c=03 best=0.2456 acc=False cov=0.25 mut=0.083 cx=0.735 elite=4 worm=38a7a4204c
+2025-10-05 20:05:53,491 - INFO - [Darwinacci] c=04 best=0.2008 acc=False cov=0.25 mut=0.107 cx=0.596 elite=4 worm=a55f4bd270
+2025-10-05 20:05:55,288 - INFO - [Darwinacci] c=05 best=0.2254 acc=False cov=0.25 mut=0.092 cx=0.682 elite=4 worm=9330d15076
+2025-10-05 20:05:55,293 - INFO - 📊 Results:
+2025-10-05 20:05:55,293 - INFO -    Best score: 0.744756
+2025-10-05 20:05:55,293 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:05:55,293 - INFO -    Coverage: 24.72%
+2025-10-05 20:05:55,293 - INFO -    Archive size: 22
+2025-10-05 20:05:55,293 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen81.json
+2025-10-05 20:05:55,343 - INFO - ⏱️  Generation time: 12.9s
+2025-10-05 20:05:56,343 - INFO - 
+============================================================
+2025-10-05 20:05:56,673 - INFO - 🧬 Generation 82/10000
+2025-10-05 20:05:56,673 - INFO - ============================================================
+2025-10-05 20:05:59,500 - INFO - [Darwinacci] c=01 best=0.1736 acc=False cov=0.25 mut=0.117 cx=0.543 elite=4 worm=e0ee3faf24
+2025-10-05 20:06:02,397 - INFO - [Darwinacci] c=02 best=0.1872 acc=False cov=0.25 mut=0.102 cx=0.629 elite=4 worm=a13fe04bf9
+2025-10-05 20:06:05,010 - INFO - [Darwinacci] c=03 best=0.2018 acc=False cov=0.25 mut=0.086 cx=0.714 elite=4 worm=31e653bfe0
+2025-10-05 20:06:07,497 - INFO - [Darwinacci] c=04 best=0.1679 acc=False cov=0.25 mut=0.111 cx=0.575 elite=4 worm=79118f3396
+2025-10-05 20:06:09,941 - INFO - [Darwinacci] c=05 best=0.2030 acc=False cov=0.25 mut=0.096 cx=0.661 elite=4 worm=c4dc74f88c
+2025-10-05 20:06:09,968 - INFO - 📊 Results:
+2025-10-05 20:06:09,968 - INFO -    Best score: 0.744756
+2025-10-05 20:06:09,968 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:06:09,968 - INFO -    Coverage: 24.72%
+2025-10-05 20:06:09,968 - INFO -    Archive size: 22
+2025-10-05 20:06:09,983 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen82.json
+2025-10-05 20:06:10,005 - INFO - ⏱️  Generation time: 13.7s
+2025-10-05 20:06:11,011 - INFO - 
+============================================================
+2025-10-05 20:06:11,011 - INFO - 🧬 Generation 83/10000
+2025-10-05 20:06:11,011 - INFO - ============================================================
+2025-10-05 20:06:13,895 - INFO - [Darwinacci] c=01 best=0.2488 acc=False cov=0.25 mut=0.080 cx=0.747 elite=4 worm=ff6e113764
+2025-10-05 20:06:16,397 - INFO - [Darwinacci] c=02 best=0.2542 acc=False cov=0.25 mut=0.105 cx=0.608 elite=4 worm=20ff69a362
+2025-10-05 20:06:19,466 - INFO - [Darwinacci] c=03 best=0.2069 acc=False cov=0.25 mut=0.090 cx=0.694 elite=4 worm=3ac9f2746b
+2025-10-05 20:06:21,813 - INFO - [Darwinacci] c=04 best=0.2059 acc=False cov=0.25 mut=0.115 cx=0.555 elite=4 worm=f571acde79
+2025-10-05 20:06:23,619 - INFO - [Darwinacci] c=05 best=0.2543 acc=False cov=0.25 mut=0.099 cx=0.641 elite=4 worm=3b5948038b
+2025-10-05 20:06:23,624 - INFO - 📊 Results:
+2025-10-05 20:06:23,624 - INFO -    Best score: 0.744756
+2025-10-05 20:06:23,624 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:06:23,624 - INFO -    Coverage: 24.72%
+2025-10-05 20:06:23,624 - INFO -    Archive size: 22
+2025-10-05 20:06:23,625 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen83.json
+2025-10-05 20:06:23,667 - INFO - ⏱️  Generation time: 12.7s
+2025-10-05 20:06:24,668 - INFO - 
+============================================================
+2025-10-05 20:06:24,669 - INFO - 🧬 Generation 84/10000
+2025-10-05 20:06:24,669 - INFO - ============================================================
+2025-10-05 20:06:26,883 - INFO - [Darwinacci] c=01 best=0.2251 acc=False cov=0.25 mut=0.084 cx=0.727 elite=4 worm=cbb676acfc
+2025-10-05 20:06:29,301 - INFO - [Darwinacci] c=02 best=0.2040 acc=False cov=0.25 mut=0.109 cx=0.588 elite=4 worm=906a9786be
+2025-10-05 20:06:32,105 - INFO - [Darwinacci] c=03 best=0.1927 acc=False cov=0.25 mut=0.094 cx=0.674 elite=4 worm=f7ca1c84ce
+2025-10-05 20:06:34,532 - INFO - [Darwinacci] c=04 best=0.2019 acc=False cov=0.25 mut=0.118 cx=0.535 elite=4 worm=f2adab9341
+2025-10-05 20:06:36,791 - INFO - [Darwinacci] c=05 best=0.2278 acc=False cov=0.25 mut=0.103 cx=0.621 elite=4 worm=ba6dbc8b10
+2025-10-05 20:06:36,805 - INFO - 📊 Results:
+2025-10-05 20:06:36,805 - INFO -    Best score: 0.744756
+2025-10-05 20:06:36,805 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:06:36,805 - INFO -    Coverage: 24.72%
+2025-10-05 20:06:36,805 - INFO -    Archive size: 22
+2025-10-05 20:06:36,805 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen84.json
+2025-10-05 20:06:36,820 - INFO - ⏱️  Generation time: 12.2s
+2025-10-05 20:06:37,822 - INFO - 
+============================================================
+2025-10-05 20:06:37,822 - INFO - 🧬 Generation 85/10000
+2025-10-05 20:06:37,822 - INFO - ============================================================
+2025-10-05 20:06:40,851 - INFO - [Darwinacci] c=01 best=0.1834 acc=False cov=0.25 mut=0.088 cx=0.707 elite=4 worm=fa9f713d98
+2025-10-05 20:06:43,750 - INFO - [Darwinacci] c=02 best=0.2001 acc=False cov=0.25 mut=0.112 cx=0.568 elite=4 worm=9ce32b7f21
+2025-10-05 20:06:45,755 - INFO - [Darwinacci] c=03 best=0.2871 acc=False cov=0.25 mut=0.097 cx=0.654 elite=4 worm=d35ac96559
+2025-10-05 20:06:48,093 - INFO - [Darwinacci] c=04 best=0.2486 acc=False cov=0.25 mut=0.082 cx=0.740 elite=4 worm=75cc4eb12e
+2025-10-05 20:06:50,114 - INFO - [Darwinacci] c=05 best=0.2725 acc=False cov=0.25 mut=0.107 cx=0.600 elite=4 worm=f35dd2ac40
+2025-10-05 20:06:50,118 - INFO - 📊 Results:
+2025-10-05 20:06:50,118 - INFO -    Best score: 0.744756
+2025-10-05 20:06:50,118 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:06:50,118 - INFO -    Coverage: 24.72%
+2025-10-05 20:06:50,118 - INFO -    Archive size: 22
+2025-10-05 20:06:50,132 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen85.json
+2025-10-05 20:06:50,154 - INFO - ⏱️  Generation time: 12.3s
+2025-10-05 20:06:51,168 - INFO - 
+============================================================
+2025-10-05 20:06:51,168 - INFO - 🧬 Generation 86/10000
+2025-10-05 20:06:51,168 - INFO - ============================================================
+2025-10-05 20:06:53,482 - INFO - [Darwinacci] c=01 best=0.2229 acc=False cov=0.25 mut=0.091 cx=0.686 elite=4 worm=12b1411bf0
+2025-10-05 20:06:55,798 - INFO - [Darwinacci] c=02 best=0.2708 acc=False cov=0.25 mut=0.116 cx=0.547 elite=4 worm=b8312f00b4
+2025-10-05 20:06:58,326 - INFO - [Darwinacci] c=03 best=0.2815 acc=False cov=0.25 mut=0.101 cx=0.633 elite=4 worm=ad16d31b68
+2025-10-05 20:07:00,676 - INFO - [Darwinacci] c=04 best=0.2285 acc=False cov=0.25 mut=0.085 cx=0.719 elite=4 worm=fc9bf1d2cc
+2025-10-05 20:07:02,857 - INFO - [Darwinacci] c=05 best=0.2276 acc=False cov=0.25 mut=0.110 cx=0.580 elite=4 worm=ed0bff95cd
+2025-10-05 20:07:02,861 - INFO - 📊 Results:
+2025-10-05 20:07:02,861 - INFO -    Best score: 0.744756
+2025-10-05 20:07:02,861 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:02,861 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:02,861 - INFO -    Archive size: 22
+2025-10-05 20:07:02,861 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen86.json
+2025-10-05 20:07:02,874 - INFO - ⏱️  Generation time: 11.7s
+2025-10-05 20:07:03,875 - INFO - 
+============================================================
+2025-10-05 20:07:03,875 - INFO - 🧬 Generation 87/10000
+2025-10-05 20:07:03,875 - INFO - ============================================================
+2025-10-05 20:07:06,061 - INFO - [Darwinacci] c=01 best=0.2419 acc=False cov=0.25 mut=0.095 cx=0.666 elite=4 worm=24a90aeb23
+2025-10-05 20:07:08,355 - INFO - [Darwinacci] c=02 best=0.2154 acc=False cov=0.25 mut=0.120 cx=0.527 elite=4 worm=05d1403e71
+2025-10-05 20:07:10,863 - INFO - [Darwinacci] c=03 best=0.2078 acc=False cov=0.25 mut=0.104 cx=0.613 elite=4 worm=3e4b9d3a58
+2025-10-05 20:07:13,435 - INFO - [Darwinacci] c=04 best=0.2102 acc=False cov=0.25 mut=0.089 cx=0.699 elite=4 worm=c4dc26139c
+2025-10-05 20:07:15,701 - INFO - [Darwinacci] c=05 best=0.2261 acc=False cov=0.25 mut=0.114 cx=0.560 elite=4 worm=9616dbf400
+2025-10-05 20:07:15,706 - INFO - 📊 Results:
+2025-10-05 20:07:15,706 - INFO -    Best score: 0.744756
+2025-10-05 20:07:15,706 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:15,706 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:15,706 - INFO -    Archive size: 22
+2025-10-05 20:07:15,706 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen87.json
+2025-10-05 20:07:15,720 - INFO - ⏱️  Generation time: 11.8s
+2025-10-05 20:07:16,721 - INFO - 
+============================================================
+2025-10-05 20:07:16,722 - INFO - 🧬 Generation 88/10000
+2025-10-05 20:07:16,722 - INFO - ============================================================
+2025-10-05 20:07:18,767 - INFO - [Darwinacci] c=01 best=0.2112 acc=False cov=0.25 mut=0.099 cx=0.646 elite=4 worm=484862d32d
+2025-10-05 20:07:20,465 - INFO - [Darwinacci] c=02 best=0.2098 acc=False cov=0.25 mut=0.083 cx=0.732 elite=4 worm=0a31ad36fd
+2025-10-05 20:07:22,319 - INFO - [Darwinacci] c=03 best=0.2433 acc=False cov=0.25 mut=0.108 cx=0.593 elite=4 worm=211cba52bc
+2025-10-05 20:07:24,024 - INFO - [Darwinacci] c=04 best=0.2081 acc=False cov=0.25 mut=0.093 cx=0.679 elite=4 worm=9d3a43f6b5
+2025-10-05 20:07:26,130 - INFO - [Darwinacci] c=05 best=0.2020 acc=False cov=0.25 mut=0.117 cx=0.540 elite=4 worm=3b0f36997b
+2025-10-05 20:07:26,147 - INFO - 📊 Results:
+2025-10-05 20:07:26,147 - INFO -    Best score: 0.744756
+2025-10-05 20:07:26,147 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:26,147 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:26,147 - INFO -    Archive size: 22
+2025-10-05 20:07:26,150 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen88.json
+2025-10-05 20:07:26,210 - INFO - ⏱️  Generation time: 9.5s
+2025-10-05 20:07:27,215 - INFO - 
+============================================================
+2025-10-05 20:07:27,215 - INFO - 🧬 Generation 89/10000
+2025-10-05 20:07:27,215 - INFO - ============================================================
+2025-10-05 20:07:28,780 - INFO - [Darwinacci] c=01 best=0.1991 acc=False cov=0.25 mut=0.102 cx=0.626 elite=4 worm=09905833e4
+2025-10-05 20:07:30,585 - INFO - [Darwinacci] c=02 best=0.4128 acc=False cov=0.25 mut=0.087 cx=0.712 elite=4 worm=7c432df648
+2025-10-05 20:07:32,422 - INFO - [Darwinacci] c=03 best=0.1863 acc=False cov=0.25 mut=0.112 cx=0.572 elite=4 worm=8489836807
+2025-10-05 20:07:34,354 - INFO - [Darwinacci] c=04 best=0.2382 acc=False cov=0.25 mut=0.096 cx=0.658 elite=4 worm=a7dd0804f3
+2025-10-05 20:07:36,177 - INFO - [Darwinacci] c=05 best=0.2107 acc=False cov=0.25 mut=0.081 cx=0.744 elite=4 worm=51d41febc6
+2025-10-05 20:07:36,181 - INFO - 📊 Results:
+2025-10-05 20:07:36,181 - INFO -    Best score: 0.744756
+2025-10-05 20:07:36,181 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:36,181 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:36,181 - INFO -    Archive size: 22
+2025-10-05 20:07:36,181 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen89.json
+2025-10-05 20:07:36,206 - INFO - ⏱️  Generation time: 9.0s
+2025-10-05 20:07:37,207 - INFO - 
+============================================================
+2025-10-05 20:07:37,207 - INFO - 🧬 Generation 90/10000
+2025-10-05 20:07:37,207 - INFO - ============================================================
+2025-10-05 20:07:39,449 - INFO - [Darwinacci] c=01 best=0.1879 acc=False cov=0.25 mut=0.106 cx=0.605 elite=4 worm=0d156324e7
+2025-10-05 20:07:41,254 - INFO - [Darwinacci] c=02 best=0.2268 acc=False cov=0.25 mut=0.090 cx=0.691 elite=4 worm=2a31950244
+2025-10-05 20:07:42,886 - INFO - [Darwinacci] c=03 best=0.2047 acc=False cov=0.25 mut=0.115 cx=0.552 elite=4 worm=c85409d52b
+2025-10-05 20:07:44,573 - INFO - [Darwinacci] c=04 best=0.2131 acc=False cov=0.25 mut=0.100 cx=0.638 elite=4 worm=8bc6550e1c
+2025-10-05 20:07:46,256 - INFO - [Darwinacci] c=05 best=0.1681 acc=False cov=0.25 mut=0.085 cx=0.724 elite=4 worm=38e58cb127
+2025-10-05 20:07:46,260 - INFO - 📊 Results:
+2025-10-05 20:07:46,260 - INFO -    Best score: 0.744756
+2025-10-05 20:07:46,260 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:46,260 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:46,260 - INFO -    Archive size: 22
+2025-10-05 20:07:46,262 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen90.json
+2025-10-05 20:07:46,305 - INFO - ⏱️  Generation time: 9.1s
+2025-10-05 20:07:47,306 - INFO - 
+============================================================
+2025-10-05 20:07:47,307 - INFO - 🧬 Generation 91/10000
+2025-10-05 20:07:47,307 - INFO - ============================================================
+2025-10-05 20:07:49,493 - INFO - [Darwinacci] c=01 best=0.2102 acc=False cov=0.25 mut=0.109 cx=0.585 elite=4 worm=9891d0757e
+2025-10-05 20:07:52,063 - INFO - [Darwinacci] c=02 best=0.1671 acc=False cov=0.25 mut=0.094 cx=0.671 elite=4 worm=515e36415f
+2025-10-05 20:07:54,026 - INFO - [Darwinacci] c=03 best=0.2566 acc=False cov=0.25 mut=0.119 cx=0.532 elite=4 worm=fbdcd29637
+2025-10-05 20:07:55,947 - INFO - [Darwinacci] c=04 best=0.2220 acc=False cov=0.25 mut=0.103 cx=0.618 elite=4 worm=bc49e60aee
+2025-10-05 20:07:57,611 - INFO - [Darwinacci] c=05 best=0.1936 acc=False cov=0.25 mut=0.088 cx=0.704 elite=4 worm=92007f2c5f
+2025-10-05 20:07:57,617 - INFO - 📊 Results:
+2025-10-05 20:07:57,617 - INFO -    Best score: 0.744756
+2025-10-05 20:07:57,617 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:07:57,617 - INFO -    Coverage: 24.72%
+2025-10-05 20:07:57,617 - INFO -    Archive size: 22
+2025-10-05 20:07:57,619 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen91.json
+2025-10-05 20:07:57,644 - INFO - ⏱️  Generation time: 10.3s
+2025-10-05 20:07:58,645 - INFO - 
+============================================================
+2025-10-05 20:07:58,645 - INFO - 🧬 Generation 92/10000
+2025-10-05 20:07:58,645 - INFO - ============================================================
+2025-10-05 20:08:00,670 - INFO - [Darwinacci] c=01 best=0.1810 acc=False cov=0.25 mut=0.113 cx=0.565 elite=4 worm=8abbfc543f
+2025-10-05 20:08:02,237 - INFO - [Darwinacci] c=02 best=0.1647 acc=False cov=0.25 mut=0.098 cx=0.651 elite=4 worm=daa4ec0cdc
+2025-10-05 20:08:04,207 - INFO - [Darwinacci] c=03 best=0.2472 acc=False cov=0.25 mut=0.082 cx=0.737 elite=4 worm=8ff3486078
+2025-10-05 20:08:06,442 - INFO - [Darwinacci] c=04 best=0.2013 acc=False cov=0.25 mut=0.107 cx=0.598 elite=4 worm=a6d66d8bbf
+2025-10-05 20:08:08,660 - INFO - [Darwinacci] c=05 best=0.1769 acc=False cov=0.25 mut=0.092 cx=0.683 elite=4 worm=18fa5dc727
+2025-10-05 20:08:08,666 - INFO - 📊 Results:
+2025-10-05 20:08:08,666 - INFO -    Best score: 0.744756
+2025-10-05 20:08:08,666 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:08:08,666 - INFO -    Coverage: 24.72%
+2025-10-05 20:08:08,666 - INFO -    Archive size: 22
+2025-10-05 20:08:08,666 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen92.json
+2025-10-05 20:08:08,682 - INFO - ⏱️  Generation time: 10.0s
+2025-10-05 20:08:09,683 - INFO - 
+============================================================
+2025-10-05 20:08:09,683 - INFO - 🧬 Generation 93/10000
+2025-10-05 20:08:09,683 - INFO - ============================================================
+2025-10-05 20:08:11,567 - INFO - [Darwinacci] c=01 best=0.2103 acc=False cov=0.25 mut=0.117 cx=0.544 elite=4 worm=07e41e0459
+2025-10-05 20:08:13,261 - INFO - [Darwinacci] c=02 best=0.2135 acc=False cov=0.25 mut=0.101 cx=0.630 elite=4 worm=f7e7e82440
+2025-10-05 20:08:16,062 - INFO - [Darwinacci] c=03 best=0.2016 acc=False cov=0.25 mut=0.086 cx=0.716 elite=4 worm=6fd6aabfbf
+2025-10-05 20:08:18,914 - INFO - [Darwinacci] c=04 best=0.1789 acc=False cov=0.25 mut=0.111 cx=0.577 elite=4 worm=99f4fbec86
+2025-10-05 20:08:21,140 - INFO - [Darwinacci] c=05 best=0.1895 acc=False cov=0.25 mut=0.095 cx=0.663 elite=4 worm=c6ad40c156
+2025-10-05 20:08:21,154 - INFO - 📊 Results:
+2025-10-05 20:08:21,154 - INFO -    Best score: 0.744756
+2025-10-05 20:08:21,154 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:08:21,154 - INFO -    Coverage: 24.72%
+2025-10-05 20:08:21,154 - INFO -    Archive size: 22
+2025-10-05 20:08:21,154 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen93.json
+2025-10-05 20:08:21,167 - INFO - ⏱️  Generation time: 11.5s
+2025-10-05 20:08:22,169 - INFO - 
+============================================================
+2025-10-05 20:08:22,169 - INFO - 🧬 Generation 94/10000
+2025-10-05 20:08:22,169 - INFO - ============================================================
+2025-10-05 20:08:24,597 - INFO - [Darwinacci] c=01 best=0.2360 acc=False cov=0.25 mut=0.080 cx=0.749 elite=4 worm=ef767b35a0
+2025-10-05 20:08:26,877 - INFO - [Darwinacci] c=02 best=0.2562 acc=False cov=0.25 mut=0.105 cx=0.610 elite=4 worm=0b314f0833
+2025-10-05 20:08:29,149 - INFO - [Darwinacci] c=03 best=0.1965 acc=False cov=0.25 mut=0.090 cx=0.696 elite=4 worm=49147347e8
+2025-10-05 20:08:31,572 - INFO - [Darwinacci] c=04 best=0.2436 acc=False cov=0.25 mut=0.114 cx=0.557 elite=4 worm=c124142d26
+2025-10-05 20:08:33,556 - INFO - [Darwinacci] c=05 best=0.2098 acc=False cov=0.25 mut=0.099 cx=0.643 elite=4 worm=34142328ca
+2025-10-05 20:08:33,560 - INFO - 📊 Results:
+2025-10-05 20:08:33,560 - INFO -    Best score: 0.744756
+2025-10-05 20:08:33,560 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:08:33,560 - INFO -    Coverage: 24.72%
+2025-10-05 20:08:33,560 - INFO -    Archive size: 22
+2025-10-05 20:08:33,566 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen94.json
+2025-10-05 20:08:33,586 - INFO - ⏱️  Generation time: 11.4s
+2025-10-05 20:08:34,587 - INFO - 
+============================================================
+2025-10-05 20:08:34,587 - INFO - 🧬 Generation 95/10000
+2025-10-05 20:08:34,587 - INFO - ============================================================
+2025-10-05 20:08:37,170 - INFO - [Darwinacci] c=01 best=0.2343 acc=False cov=0.25 mut=0.084 cx=0.729 elite=4 worm=589d15bd80
+2025-10-05 20:08:40,061 - INFO - [Darwinacci] c=02 best=0.2432 acc=False cov=0.25 mut=0.108 cx=0.590 elite=4 worm=e0ffe94254
+2025-10-05 20:08:42,279 - INFO - [Darwinacci] c=03 best=0.2825 acc=False cov=0.25 mut=0.093 cx=0.676 elite=4 worm=31d861cf3f
+2025-10-05 20:08:45,101 - INFO - [Darwinacci] c=04 best=0.1843 acc=False cov=0.25 mut=0.118 cx=0.537 elite=4 worm=f405f2d118
+2025-10-05 20:08:47,214 - INFO - [Darwinacci] c=05 best=0.1876 acc=False cov=0.25 mut=0.103 cx=0.623 elite=4 worm=a7073a4155
+2025-10-05 20:08:47,219 - INFO - 📊 Results:
+2025-10-05 20:08:47,219 - INFO -    Best score: 0.744756
+2025-10-05 20:08:47,219 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:08:47,219 - INFO -    Coverage: 24.72%
+2025-10-05 20:08:47,219 - INFO -    Archive size: 22
+2025-10-05 20:08:47,224 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen95.json
+2025-10-05 20:08:47,250 - INFO - ⏱️  Generation time: 12.7s
+2025-10-05 20:08:48,251 - INFO - 
+============================================================
+2025-10-05 20:08:48,251 - INFO - 🧬 Generation 96/10000
+2025-10-05 20:08:48,251 - INFO - ============================================================
+2025-10-05 20:08:50,615 - INFO - [Darwinacci] c=01 best=0.2328 acc=False cov=0.25 mut=0.087 cx=0.709 elite=4 worm=c1892a2c91
+2025-10-05 20:08:53,139 - INFO - [Darwinacci] c=02 best=0.1930 acc=False cov=0.25 mut=0.112 cx=0.570 elite=4 worm=e44ec2e8e8
+2025-10-05 20:08:55,181 - INFO - [Darwinacci] c=03 best=0.1691 acc=False cov=0.25 mut=0.097 cx=0.655 elite=4 worm=320f4160a9
+2025-10-05 20:08:57,702 - INFO - [Darwinacci] c=04 best=0.1787 acc=False cov=0.25 mut=0.082 cx=0.741 elite=4 worm=1874cb97c1
+2025-10-05 20:08:59,245 - INFO - [Darwinacci] c=05 best=0.1933 acc=False cov=0.25 mut=0.106 cx=0.602 elite=4 worm=684e7c3626
+2025-10-05 20:08:59,249 - INFO - 📊 Results:
+2025-10-05 20:08:59,250 - INFO -    Best score: 0.744756
+2025-10-05 20:08:59,250 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:08:59,250 - INFO -    Coverage: 24.72%
+2025-10-05 20:08:59,250 - INFO -    Archive size: 22
+2025-10-05 20:08:59,250 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen96.json
+2025-10-05 20:08:59,263 - INFO - ⏱️  Generation time: 11.0s
+2025-10-05 20:09:00,269 - INFO - 
+============================================================
+2025-10-05 20:09:00,269 - INFO - 🧬 Generation 97/10000
+2025-10-05 20:09:00,269 - INFO - ============================================================
+2025-10-05 20:09:02,725 - INFO - [Darwinacci] c=01 best=0.1665 acc=False cov=0.25 mut=0.091 cx=0.688 elite=4 worm=fdcee2cfb0
+2025-10-05 20:09:05,063 - INFO - [Darwinacci] c=02 best=0.2209 acc=False cov=0.25 mut=0.116 cx=0.549 elite=4 worm=5a64ceb959
+2025-10-05 20:09:07,128 - INFO - [Darwinacci] c=03 best=0.3985 acc=False cov=0.25 mut=0.100 cx=0.635 elite=4 worm=76c6f12b8a
+2025-10-05 20:09:08,960 - INFO - [Darwinacci] c=04 best=0.1858 acc=False cov=0.25 mut=0.085 cx=0.721 elite=4 worm=14058ec298
+2025-10-05 20:09:11,120 - INFO - [Darwinacci] c=05 best=0.2269 acc=False cov=0.25 mut=0.110 cx=0.582 elite=4 worm=13d93df8b3
+2025-10-05 20:09:11,124 - INFO - 📊 Results:
+2025-10-05 20:09:11,124 - INFO -    Best score: 0.744756
+2025-10-05 20:09:11,124 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:09:11,125 - INFO -    Coverage: 24.72%
+2025-10-05 20:09:11,125 - INFO -    Archive size: 22
+2025-10-05 20:09:11,136 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen97.json
+2025-10-05 20:09:11,152 - INFO - ⏱️  Generation time: 10.9s
+2025-10-05 20:09:12,154 - INFO - 
+============================================================
+2025-10-05 20:09:12,154 - INFO - 🧬 Generation 98/10000
+2025-10-05 20:09:12,154 - INFO - ============================================================
+2025-10-05 20:09:14,552 - INFO - [Darwinacci] c=01 best=0.1792 acc=False cov=0.25 mut=0.095 cx=0.668 elite=4 worm=3d2cc0024b
+2025-10-05 20:09:17,054 - INFO - [Darwinacci] c=02 best=0.2161 acc=False cov=0.25 mut=0.119 cx=0.529 elite=4 worm=a066a181b9
+2025-10-05 20:09:19,722 - INFO - [Darwinacci] c=03 best=0.2011 acc=False cov=0.25 mut=0.104 cx=0.615 elite=4 worm=01df1f32c2
+2025-10-05 20:09:22,363 - INFO - [Darwinacci] c=04 best=0.1853 acc=False cov=0.25 mut=0.089 cx=0.701 elite=4 worm=57cce75a94
+2025-10-05 20:09:25,214 - INFO - [Darwinacci] c=05 best=0.3185 acc=False cov=0.25 mut=0.113 cx=0.562 elite=4 worm=fc0f532c30
+2025-10-05 20:09:25,218 - INFO - 📊 Results:
+2025-10-05 20:09:25,218 - INFO -    Best score: 0.744756
+2025-10-05 20:09:25,219 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:09:25,219 - INFO -    Coverage: 24.72%
+2025-10-05 20:09:25,219 - INFO -    Archive size: 22
+2025-10-05 20:09:25,222 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen98.json
+2025-10-05 20:09:25,236 - INFO - ⏱️  Generation time: 13.1s
+2025-10-05 20:09:26,237 - INFO - 
+============================================================
+2025-10-05 20:09:26,237 - INFO - 🧬 Generation 99/10000
+2025-10-05 20:09:26,237 - INFO - ============================================================
+2025-10-05 20:09:28,175 - INFO - [Darwinacci] c=01 best=0.2370 acc=False cov=0.25 mut=0.098 cx=0.648 elite=4 worm=98b3c32898
+2025-10-05 20:09:31,114 - INFO - [Darwinacci] c=02 best=0.2048 acc=False cov=0.25 mut=0.083 cx=0.734 elite=4 worm=25f8112db3
+2025-10-05 20:09:33,746 - INFO - [Darwinacci] c=03 best=0.2309 acc=False cov=0.25 mut=0.108 cx=0.595 elite=4 worm=72af3635ab
+2025-10-05 20:09:36,179 - INFO - [Darwinacci] c=04 best=0.2549 acc=False cov=0.25 mut=0.092 cx=0.681 elite=4 worm=3c3db860fc
+2025-10-05 20:09:38,315 - INFO - [Darwinacci] c=05 best=0.2708 acc=False cov=0.25 mut=0.117 cx=0.541 elite=4 worm=27868f6106
+2025-10-05 20:09:38,319 - INFO - 📊 Results:
+2025-10-05 20:09:38,319 - INFO -    Best score: 0.744756
+2025-10-05 20:09:38,319 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:09:38,319 - INFO -    Coverage: 24.72%
+2025-10-05 20:09:38,319 - INFO -    Archive size: 22
+2025-10-05 20:09:38,319 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen99.json
+2025-10-05 20:09:38,341 - INFO - ⏱️  Generation time: 12.1s
+2025-10-05 20:09:39,342 - INFO - 
+============================================================
+2025-10-05 20:09:39,342 - INFO - 🧬 Generation 100/10000
+2025-10-05 20:09:39,342 - INFO - ============================================================
+2025-10-05 20:09:41,663 - INFO - [Darwinacci] c=01 best=0.2163 acc=False cov=0.25 mut=0.102 cx=0.627 elite=4 worm=17ee33a0eb
+2025-10-05 20:09:43,967 - INFO - [Darwinacci] c=02 best=0.1961 acc=False cov=0.25 mut=0.087 cx=0.713 elite=4 worm=c8b9576fc6
+2025-10-05 20:09:46,100 - INFO - [Darwinacci] c=03 best=0.2236 acc=False cov=0.25 mut=0.111 cx=0.574 elite=4 worm=f4205ed82a
+2025-10-05 20:09:48,584 - INFO - [Darwinacci] c=04 best=0.2553 acc=False cov=0.25 mut=0.096 cx=0.660 elite=4 worm=c564b70c28
+2025-10-05 20:09:51,399 - INFO - [Darwinacci] c=05 best=0.2198 acc=False cov=0.25 mut=0.081 cx=0.746 elite=4 worm=802be191b1
+2025-10-05 20:09:51,403 - INFO - 📊 Results:
+2025-10-05 20:09:51,404 - INFO -    Best score: 0.744756
+2025-10-05 20:09:51,404 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:09:51,404 - INFO -    Coverage: 24.72%
+2025-10-05 20:09:51,404 - INFO -    Archive size: 22
+2025-10-05 20:09:51,404 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen100.json
+2025-10-05 20:09:51,424 - INFO - ⏱️  Generation time: 12.1s
+2025-10-05 20:09:52,426 - INFO - 
+============================================================
+2025-10-05 20:09:52,426 - INFO - 🧬 Generation 101/10000
+2025-10-05 20:09:52,426 - INFO - ============================================================
+2025-10-05 20:09:55,341 - INFO - [Darwinacci] c=01 best=0.2357 acc=False cov=0.25 mut=0.105 cx=0.607 elite=4 worm=a60a506ad6
+2025-10-05 20:09:57,621 - INFO - [Darwinacci] c=02 best=0.2847 acc=False cov=0.25 mut=0.090 cx=0.693 elite=4 worm=8d51c9e9fc
+2025-10-05 20:09:59,659 - INFO - [Darwinacci] c=03 best=0.2217 acc=False cov=0.25 mut=0.115 cx=0.554 elite=4 worm=4fa10b3675
+2025-10-05 20:10:01,960 - INFO - [Darwinacci] c=04 best=0.2819 acc=False cov=0.25 mut=0.100 cx=0.640 elite=4 worm=892208e0c6
+2025-10-05 20:10:03,910 - INFO - [Darwinacci] c=05 best=0.2459 acc=False cov=0.25 mut=0.084 cx=0.726 elite=4 worm=b9ec534a22
+2025-10-05 20:10:03,914 - INFO - 📊 Results:
+2025-10-05 20:10:03,914 - INFO -    Best score: 0.744756
+2025-10-05 20:10:03,914 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:10:03,914 - INFO -    Coverage: 24.72%
+2025-10-05 20:10:03,914 - INFO -    Archive size: 22
+2025-10-05 20:10:03,922 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen101.json
+2025-10-05 20:10:03,935 - INFO - ⏱️  Generation time: 11.5s
+2025-10-05 20:10:04,935 - INFO - 
+============================================================
+2025-10-05 20:10:04,935 - INFO - 🧬 Generation 102/10000
+2025-10-05 20:10:04,935 - INFO - ============================================================
+2025-10-05 20:10:07,253 - INFO - [Darwinacci] c=01 best=0.2112 acc=False cov=0.25 mut=0.109 cx=0.587 elite=4 worm=e80d52f79c
+2025-10-05 20:10:09,068 - INFO - [Darwinacci] c=02 best=0.2289 acc=False cov=0.25 mut=0.094 cx=0.673 elite=4 worm=45a017ddd1
+2025-10-05 20:10:10,952 - INFO - [Darwinacci] c=03 best=0.2455 acc=False cov=0.25 mut=0.118 cx=0.534 elite=4 worm=42bbcff439
+2025-10-05 20:10:13,291 - INFO - [Darwinacci] c=04 best=0.2963 acc=False cov=0.25 mut=0.103 cx=0.620 elite=4 worm=6f119d2a0a
+2025-10-05 20:10:16,032 - INFO - [Darwinacci] c=05 best=0.2027 acc=False cov=0.25 mut=0.088 cx=0.706 elite=4 worm=dc43815c11
+2025-10-05 20:10:16,037 - INFO - 📊 Results:
+2025-10-05 20:10:16,037 - INFO -    Best score: 0.744756
+2025-10-05 20:10:16,037 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:10:16,037 - INFO -    Coverage: 24.72%
+2025-10-05 20:10:16,037 - INFO -    Archive size: 22
+2025-10-05 20:10:16,037 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen102.json
+2025-10-05 20:10:16,089 - INFO - ⏱️  Generation time: 11.2s
+2025-10-05 20:10:17,090 - INFO - 
+============================================================
+2025-10-05 20:10:17,090 - INFO - 🧬 Generation 103/10000
+2025-10-05 20:10:17,090 - INFO - ============================================================
+2025-10-05 20:10:19,848 - INFO - [Darwinacci] c=01 best=0.3012 acc=False cov=0.25 mut=0.113 cx=0.567 elite=4 worm=f2e2fb60cc
+2025-10-05 20:10:21,558 - INFO - [Darwinacci] c=02 best=0.2529 acc=False cov=0.25 mut=0.097 cx=0.652 elite=4 worm=6733fd3289
+2025-10-05 20:10:24,011 - INFO - [Darwinacci] c=03 best=0.2421 acc=False cov=0.25 mut=0.082 cx=0.738 elite=4 worm=92ed5c641f
+2025-10-05 20:10:26,613 - INFO - [Darwinacci] c=04 best=0.2840 acc=False cov=0.25 mut=0.107 cx=0.599 elite=4 worm=399c93f8b9
+2025-10-05 20:10:28,892 - INFO - [Darwinacci] c=05 best=0.2183 acc=False cov=0.25 mut=0.092 cx=0.685 elite=4 worm=5cf05fff40
+2025-10-05 20:10:28,908 - INFO - 📊 Results:
+2025-10-05 20:10:28,908 - INFO -    Best score: 0.744756
+2025-10-05 20:10:28,908 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:10:28,908 - INFO -    Coverage: 24.72%
+2025-10-05 20:10:28,908 - INFO -    Archive size: 22
+2025-10-05 20:10:28,910 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen103.json
+2025-10-05 20:10:28,946 - INFO - ⏱️  Generation time: 11.9s
+2025-10-05 20:10:29,950 - INFO - 
+============================================================
+2025-10-05 20:10:29,950 - INFO - 🧬 Generation 104/10000
+2025-10-05 20:10:29,950 - INFO - ============================================================
+2025-10-05 20:10:32,307 - INFO - [Darwinacci] c=01 best=0.2637 acc=False cov=0.25 mut=0.116 cx=0.546 elite=4 worm=44bda03eec
+2025-10-05 20:10:34,389 - INFO - [Darwinacci] c=02 best=0.2619 acc=False cov=0.25 mut=0.101 cx=0.632 elite=4 worm=292771ee21
+2025-10-05 20:10:37,051 - INFO - [Darwinacci] c=03 best=0.2685 acc=False cov=0.25 mut=0.086 cx=0.718 elite=4 worm=27432900e9
+2025-10-05 20:10:39,476 - INFO - [Darwinacci] c=04 best=0.2156 acc=False cov=0.25 mut=0.110 cx=0.579 elite=4 worm=f1d9d096a4
+2025-10-05 20:10:42,538 - INFO - [Darwinacci] c=05 best=0.2258 acc=False cov=0.25 mut=0.095 cx=0.665 elite=4 worm=6e4e41f40b
+2025-10-05 20:10:42,554 - INFO - 📊 Results:
+2025-10-05 20:10:42,554 - INFO -    Best score: 0.744756
+2025-10-05 20:10:42,554 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:10:42,554 - INFO -    Coverage: 24.72%
+2025-10-05 20:10:42,554 - INFO -    Archive size: 22
+2025-10-05 20:10:42,561 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen104.json
+2025-10-05 20:10:42,573 - INFO - ⏱️  Generation time: 12.6s
+2025-10-05 20:10:43,574 - INFO - 
+============================================================
+2025-10-05 20:10:43,574 - INFO - 🧬 Generation 105/10000
+2025-10-05 20:10:43,575 - INFO - ============================================================
+2025-10-05 20:10:45,829 - INFO - [Darwinacci] c=01 best=0.2976 acc=False cov=0.25 mut=0.120 cx=0.526 elite=4 worm=22d458b7e2
+2025-10-05 20:10:48,143 - INFO - [Darwinacci] c=02 best=0.1866 acc=False cov=0.25 mut=0.105 cx=0.612 elite=4 worm=895a0b44e3
+2025-10-05 20:10:50,554 - INFO - [Darwinacci] c=03 best=0.2492 acc=False cov=0.25 mut=0.089 cx=0.698 elite=4 worm=aa56eef44a
+2025-10-05 20:10:52,506 - INFO - [Darwinacci] c=04 best=0.3798 acc=False cov=0.25 mut=0.114 cx=0.559 elite=4 worm=b6bccac98c
+2025-10-05 20:10:54,225 - INFO - [Darwinacci] c=05 best=0.2451 acc=False cov=0.25 mut=0.099 cx=0.645 elite=4 worm=6a20a3f5b5
+2025-10-05 20:10:54,228 - INFO - 📊 Results:
+2025-10-05 20:10:54,229 - INFO -    Best score: 0.744756
+2025-10-05 20:10:54,229 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:10:54,229 - INFO -    Coverage: 24.72%
+2025-10-05 20:10:54,229 - INFO -    Archive size: 22
+2025-10-05 20:10:54,229 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen105.json
+2025-10-05 20:10:54,242 - INFO - ⏱️  Generation time: 10.7s
+2025-10-05 20:10:55,243 - INFO - 
+============================================================
+2025-10-05 20:10:55,243 - INFO - 🧬 Generation 106/10000
+2025-10-05 20:10:55,243 - INFO - ============================================================
+2025-10-05 20:10:57,673 - INFO - [Darwinacci] c=01 best=0.2508 acc=False cov=0.25 mut=0.083 cx=0.731 elite=4 worm=560153514d
+2025-10-05 20:10:59,930 - INFO - [Darwinacci] c=02 best=0.2158 acc=False cov=0.25 mut=0.108 cx=0.592 elite=4 worm=9785d0bf39
+2025-10-05 20:11:02,300 - INFO - [Darwinacci] c=03 best=0.2384 acc=False cov=0.25 mut=0.093 cx=0.678 elite=4 worm=b5346ee7b6
+2025-10-05 20:11:04,663 - INFO - [Darwinacci] c=04 best=0.2648 acc=False cov=0.25 mut=0.118 cx=0.539 elite=4 worm=1e41c11a95
+2025-10-05 20:11:06,554 - INFO - [Darwinacci] c=05 best=0.2217 acc=False cov=0.25 mut=0.102 cx=0.624 elite=4 worm=b90a79f264
+2025-10-05 20:11:06,558 - INFO - 📊 Results:
+2025-10-05 20:11:06,558 - INFO -    Best score: 0.744756
+2025-10-05 20:11:06,558 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:11:06,558 - INFO -    Coverage: 24.72%
+2025-10-05 20:11:06,558 - INFO -    Archive size: 22
+2025-10-05 20:11:06,558 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen106.json
+2025-10-05 20:11:06,577 - INFO - ⏱️  Generation time: 11.3s
+2025-10-05 20:11:07,578 - INFO - 
+============================================================
+2025-10-05 20:11:07,578 - INFO - 🧬 Generation 107/10000
+2025-10-05 20:11:07,578 - INFO - ============================================================
+2025-10-05 20:11:09,502 - INFO - [Darwinacci] c=01 best=0.2028 acc=False cov=0.25 mut=0.087 cx=0.710 elite=4 worm=7a6d87228f
+2025-10-05 20:11:11,440 - INFO - [Darwinacci] c=02 best=0.2591 acc=False cov=0.25 mut=0.112 cx=0.571 elite=4 worm=2623503b92
+2025-10-05 20:11:13,390 - INFO - [Darwinacci] c=03 best=0.2792 acc=False cov=0.25 mut=0.096 cx=0.657 elite=4 worm=86eb00dbf7
+2025-10-05 20:11:15,772 - INFO - [Darwinacci] c=04 best=0.2087 acc=False cov=0.25 mut=0.081 cx=0.743 elite=4 worm=4139291fbf
+2025-10-05 20:11:17,921 - INFO - [Darwinacci] c=05 best=0.2625 acc=False cov=0.25 mut=0.106 cx=0.604 elite=4 worm=a7f2a54112
+2025-10-05 20:11:17,925 - INFO - 📊 Results:
+2025-10-05 20:11:17,925 - INFO -    Best score: 0.744756
+2025-10-05 20:11:17,925 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:11:17,925 - INFO -    Coverage: 24.72%
+2025-10-05 20:11:17,925 - INFO -    Archive size: 22
+2025-10-05 20:11:17,925 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen107.json
+2025-10-05 20:11:17,938 - INFO - ⏱️  Generation time: 10.4s
+2025-10-05 20:11:18,939 - INFO - 
+============================================================
+2025-10-05 20:11:18,939 - INFO - 🧬 Generation 108/10000
+2025-10-05 20:11:18,939 - INFO - ============================================================
+2025-10-05 20:11:20,713 - INFO - [Darwinacci] c=01 best=0.2046 acc=False cov=0.25 mut=0.091 cx=0.690 elite=4 worm=a3489d08f5
+2025-10-05 20:11:23,025 - INFO - [Darwinacci] c=02 best=0.1926 acc=False cov=0.25 mut=0.115 cx=0.551 elite=4 worm=1f5e1fc44a
+2025-10-05 20:11:25,315 - INFO - [Darwinacci] c=03 best=0.2264 acc=False cov=0.25 mut=0.100 cx=0.637 elite=4 worm=c034a9ccdd
+2025-10-05 20:11:27,545 - INFO - [Darwinacci] c=04 best=0.2369 acc=False cov=0.25 mut=0.085 cx=0.723 elite=4 worm=c919ec7e0b
+2025-10-05 20:11:29,697 - INFO - [Darwinacci] c=05 best=0.2121 acc=False cov=0.25 mut=0.110 cx=0.584 elite=4 worm=70bb027a0e
+2025-10-05 20:11:29,713 - INFO - 📊 Results:
+2025-10-05 20:11:29,713 - INFO -    Best score: 0.744756
+2025-10-05 20:11:29,713 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:11:29,713 - INFO -    Coverage: 24.72%
+2025-10-05 20:11:29,713 - INFO -    Archive size: 22
+2025-10-05 20:11:29,718 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen108.json
+2025-10-05 20:11:29,765 - INFO - ⏱️  Generation time: 10.8s
+2025-10-05 20:11:30,766 - INFO - 
+============================================================
+2025-10-05 20:11:30,766 - INFO - 🧬 Generation 109/10000
+2025-10-05 20:11:30,767 - INFO - ============================================================
+2025-10-05 20:11:33,052 - INFO - [Darwinacci] c=01 best=0.2208 acc=False cov=0.25 mut=0.094 cx=0.670 elite=4 worm=dc271c0130
+2025-10-05 20:11:35,801 - INFO - [Darwinacci] c=02 best=0.2356 acc=False cov=0.25 mut=0.119 cx=0.531 elite=4 worm=fb6a71d4b9
+2025-10-05 20:11:38,177 - INFO - [Darwinacci] c=03 best=0.2698 acc=False cov=0.25 mut=0.104 cx=0.617 elite=4 worm=0cf0f949e2
+2025-10-05 20:11:40,749 - INFO - [Darwinacci] c=04 best=0.2280 acc=False cov=0.25 mut=0.088 cx=0.703 elite=4 worm=93241ce389
+2025-10-05 20:11:42,916 - INFO - [Darwinacci] c=05 best=0.2478 acc=False cov=0.25 mut=0.113 cx=0.564 elite=4 worm=1afe76b397
+2025-10-05 20:11:42,921 - INFO - 📊 Results:
+2025-10-05 20:11:42,921 - INFO -    Best score: 0.744756
+2025-10-05 20:11:42,921 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:11:42,921 - INFO -    Coverage: 24.72%
+2025-10-05 20:11:42,921 - INFO -    Archive size: 22
+2025-10-05 20:11:42,925 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen109.json
+2025-10-05 20:11:42,950 - INFO - ⏱️  Generation time: 12.2s
+2025-10-05 20:11:43,951 - INFO - 
+============================================================
+2025-10-05 20:11:43,951 - INFO - 🧬 Generation 110/10000
+2025-10-05 20:11:43,951 - INFO - ============================================================
+2025-10-05 20:11:46,110 - INFO - [Darwinacci] c=01 best=0.2809 acc=False cov=0.25 mut=0.098 cx=0.650 elite=4 worm=b4c40b0135
+2025-10-05 20:11:48,940 - INFO - [Darwinacci] c=02 best=0.2267 acc=False cov=0.25 mut=0.083 cx=0.735 elite=4 worm=8ef92d3434
+2025-10-05 20:11:51,268 - INFO - [Darwinacci] c=03 best=0.2352 acc=False cov=0.25 mut=0.107 cx=0.596 elite=4 worm=78d7ec0c18
+2025-10-05 20:11:53,157 - INFO - [Darwinacci] c=04 best=0.2516 acc=False cov=0.25 mut=0.092 cx=0.682 elite=4 worm=d3220fcbc1
+2025-10-05 20:11:55,957 - INFO - [Darwinacci] c=05 best=0.2811 acc=False cov=0.25 mut=0.117 cx=0.543 elite=4 worm=1c22de7c30
+2025-10-05 20:11:55,962 - INFO - 📊 Results:
+2025-10-05 20:11:55,962 - INFO -    Best score: 0.744756
+2025-10-05 20:11:55,962 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:11:55,962 - INFO -    Coverage: 24.72%
+2025-10-05 20:11:55,962 - INFO -    Archive size: 22
+2025-10-05 20:11:55,968 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen110.json
+2025-10-05 20:11:55,992 - INFO - ⏱️  Generation time: 12.0s
+2025-10-05 20:11:56,993 - INFO - 
+============================================================
+2025-10-05 20:11:56,993 - INFO - 🧬 Generation 111/10000
+2025-10-05 20:11:56,993 - INFO - ============================================================
+2025-10-05 20:11:59,903 - INFO - [Darwinacci] c=01 best=0.2461 acc=False cov=0.25 mut=0.101 cx=0.629 elite=4 worm=c068685d58
+2025-10-05 20:12:02,501 - INFO - [Darwinacci] c=02 best=0.1984 acc=False cov=0.25 mut=0.086 cx=0.715 elite=4 worm=0b2d51f045
+2025-10-05 20:12:04,854 - INFO - [Darwinacci] c=03 best=0.2625 acc=False cov=0.25 mut=0.111 cx=0.576 elite=4 worm=4c361bd108
+2025-10-05 20:12:07,188 - INFO - [Darwinacci] c=04 best=0.2327 acc=False cov=0.25 mut=0.096 cx=0.662 elite=4 worm=58d0e74803
+2025-10-05 20:12:09,472 - INFO - [Darwinacci] c=05 best=0.2768 acc=False cov=0.25 mut=0.080 cx=0.748 elite=4 worm=0aaebdce97
+2025-10-05 20:12:09,476 - INFO - 📊 Results:
+2025-10-05 20:12:09,476 - INFO -    Best score: 0.744756
+2025-10-05 20:12:09,476 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:12:09,476 - INFO -    Coverage: 24.72%
+2025-10-05 20:12:09,476 - INFO -    Archive size: 22
+2025-10-05 20:12:09,476 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen111.json
+2025-10-05 20:12:09,508 - INFO - ⏱️  Generation time: 12.5s
+2025-10-05 20:12:10,509 - INFO - 
+============================================================
+2025-10-05 20:12:10,509 - INFO - 🧬 Generation 112/10000
+2025-10-05 20:12:10,509 - INFO - ============================================================
+2025-10-05 20:12:12,661 - INFO - [Darwinacci] c=01 best=0.2362 acc=False cov=0.25 mut=0.105 cx=0.609 elite=4 worm=1c8a348be7
+2025-10-05 20:12:15,194 - INFO - [Darwinacci] c=02 best=0.2963 acc=False cov=0.25 mut=0.090 cx=0.695 elite=4 worm=5d7dd59e0a
+2025-10-05 20:12:16,835 - INFO - [Darwinacci] c=03 best=0.2625 acc=False cov=0.25 mut=0.115 cx=0.556 elite=4 worm=484738c0b6
+2025-10-05 20:12:18,217 - INFO - [Darwinacci] c=04 best=0.2085 acc=False cov=0.25 mut=0.099 cx=0.642 elite=4 worm=3507932a7a
+2025-10-05 20:12:20,619 - INFO - [Darwinacci] c=05 best=0.2196 acc=False cov=0.25 mut=0.084 cx=0.728 elite=4 worm=6efb6037fe
+2025-10-05 20:12:20,629 - INFO - 📊 Results:
+2025-10-05 20:12:20,629 - INFO -    Best score: 0.744756
+2025-10-05 20:12:20,629 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:12:20,629 - INFO -    Coverage: 24.72%
+2025-10-05 20:12:20,629 - INFO -    Archive size: 22
+2025-10-05 20:12:20,629 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen112.json
+2025-10-05 20:12:20,642 - INFO - ⏱️  Generation time: 10.1s
+2025-10-05 20:12:21,643 - INFO - 
+============================================================
+2025-10-05 20:12:21,643 - INFO - 🧬 Generation 113/10000
+2025-10-05 20:12:21,643 - INFO - ============================================================
+2025-10-05 20:12:23,925 - INFO - [Darwinacci] c=01 best=0.2000 acc=False cov=0.25 mut=0.109 cx=0.589 elite=4 worm=6804469fb6
+2025-10-05 20:12:26,565 - INFO - [Darwinacci] c=02 best=0.2774 acc=False cov=0.25 mut=0.093 cx=0.675 elite=4 worm=35cae9bd18
+2025-10-05 20:12:28,571 - INFO - [Darwinacci] c=03 best=0.2149 acc=False cov=0.25 mut=0.118 cx=0.536 elite=4 worm=c472dafdab
+2025-10-05 20:12:30,633 - INFO - [Darwinacci] c=04 best=0.2377 acc=False cov=0.25 mut=0.103 cx=0.621 elite=4 worm=03ff535734
+2025-10-05 20:12:33,149 - INFO - [Darwinacci] c=05 best=0.3772 acc=False cov=0.25 mut=0.088 cx=0.707 elite=4 worm=d46bd78aa0
+2025-10-05 20:12:33,154 - INFO - 📊 Results:
+2025-10-05 20:12:33,154 - INFO -    Best score: 0.744756
+2025-10-05 20:12:33,155 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:12:33,155 - INFO -    Coverage: 24.72%
+2025-10-05 20:12:33,155 - INFO -    Archive size: 22
+2025-10-05 20:12:33,155 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen113.json
+2025-10-05 20:12:33,183 - INFO - ⏱️  Generation time: 11.5s
+2025-10-05 20:12:34,184 - INFO - 
+============================================================
+2025-10-05 20:12:34,185 - INFO - 🧬 Generation 114/10000
+2025-10-05 20:12:34,185 - INFO - ============================================================
+2025-10-05 20:12:36,387 - INFO - [Darwinacci] c=01 best=0.2203 acc=False cov=0.25 mut=0.112 cx=0.568 elite=4 worm=982aef7011
+2025-10-05 20:12:38,317 - INFO - [Darwinacci] c=02 best=0.2216 acc=False cov=0.25 mut=0.097 cx=0.654 elite=4 worm=fbd5ac59ce
+2025-10-05 20:12:40,699 - INFO - [Darwinacci] c=03 best=0.2385 acc=False cov=0.25 mut=0.082 cx=0.740 elite=4 worm=1bd3a18b37
+2025-10-05 20:12:42,807 - INFO - [Darwinacci] c=04 best=0.2302 acc=False cov=0.25 mut=0.106 cx=0.601 elite=4 worm=9c2b960929
+2025-10-05 20:12:45,443 - INFO - [Darwinacci] c=05 best=0.2096 acc=False cov=0.25 mut=0.091 cx=0.687 elite=4 worm=aea039a8ef
+2025-10-05 20:12:45,452 - INFO - 📊 Results:
+2025-10-05 20:12:45,452 - INFO -    Best score: 0.744756
+2025-10-05 20:12:45,452 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:12:45,452 - INFO -    Coverage: 24.72%
+2025-10-05 20:12:45,453 - INFO -    Archive size: 22
+2025-10-05 20:12:45,455 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen114.json
+2025-10-05 20:12:45,480 - INFO - ⏱️  Generation time: 11.3s
+2025-10-05 20:12:46,483 - INFO - 
+============================================================
+2025-10-05 20:12:46,483 - INFO - 🧬 Generation 115/10000
+2025-10-05 20:12:46,483 - INFO - ============================================================
+2025-10-05 20:12:48,811 - INFO - [Darwinacci] c=01 best=0.1800 acc=False cov=0.25 mut=0.116 cx=0.548 elite=4 worm=0ff6a0efcb
+2025-10-05 20:12:50,887 - INFO - [Darwinacci] c=02 best=0.2299 acc=False cov=0.25 mut=0.101 cx=0.634 elite=4 worm=8d8d4163bd
+2025-10-05 20:12:53,821 - INFO - [Darwinacci] c=03 best=0.2234 acc=False cov=0.25 mut=0.085 cx=0.720 elite=4 worm=63770cdeda
+2025-10-05 20:12:56,339 - INFO - [Darwinacci] c=04 best=0.2127 acc=False cov=0.25 mut=0.110 cx=0.581 elite=4 worm=6cc3a815bb
+2025-10-05 20:12:58,990 - INFO - [Darwinacci] c=05 best=0.2309 acc=False cov=0.25 mut=0.095 cx=0.667 elite=4 worm=d8bb3160b4
+2025-10-05 20:12:58,994 - INFO - 📊 Results:
+2025-10-05 20:12:58,994 - INFO -    Best score: 0.744756
+2025-10-05 20:12:58,994 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:12:58,994 - INFO -    Coverage: 24.72%
+2025-10-05 20:12:58,994 - INFO -    Archive size: 22
+2025-10-05 20:12:59,000 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen115.json
+2025-10-05 20:12:59,013 - INFO - ⏱️  Generation time: 12.5s
+2025-10-05 20:13:00,015 - INFO - 
+============================================================
+2025-10-05 20:13:00,015 - INFO - 🧬 Generation 116/10000
+2025-10-05 20:13:00,015 - INFO - ============================================================
+2025-10-05 20:13:02,107 - INFO - [Darwinacci] c=01 best=0.2343 acc=False cov=0.25 mut=0.120 cx=0.528 elite=4 worm=cecfaffc0b
+2025-10-05 20:13:03,871 - INFO - [Darwinacci] c=02 best=0.2232 acc=False cov=0.25 mut=0.104 cx=0.614 elite=4 worm=a739090480
+2025-10-05 20:13:05,785 - INFO - [Darwinacci] c=03 best=0.2470 acc=False cov=0.25 mut=0.089 cx=0.700 elite=4 worm=25c61d13fd
+2025-10-05 20:13:07,301 - INFO - [Darwinacci] c=04 best=0.2007 acc=False cov=0.25 mut=0.114 cx=0.561 elite=4 worm=01540fa48d
+2025-10-05 20:13:09,007 - INFO - [Darwinacci] c=05 best=0.2184 acc=False cov=0.25 mut=0.098 cx=0.647 elite=4 worm=bab5fd5aac
+2025-10-05 20:13:09,011 - INFO - 📊 Results:
+2025-10-05 20:13:09,011 - INFO -    Best score: 0.744756
+2025-10-05 20:13:09,011 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:13:09,011 - INFO -    Coverage: 24.72%
+2025-10-05 20:13:09,011 - INFO -    Archive size: 22
+2025-10-05 20:13:09,015 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen116.json
+2025-10-05 20:13:09,027 - INFO - ⏱️  Generation time: 9.0s
+2025-10-05 20:13:10,029 - INFO - 
+============================================================
+2025-10-05 20:13:10,029 - INFO - 🧬 Generation 117/10000
+2025-10-05 20:13:10,029 - INFO - ============================================================
+2025-10-05 20:13:11,583 - INFO - [Darwinacci] c=01 best=0.1864 acc=False cov=0.25 mut=0.083 cx=0.733 elite=4 worm=299047132b
+2025-10-05 20:13:13,314 - INFO - [Darwinacci] c=02 best=0.2243 acc=False cov=0.25 mut=0.108 cx=0.593 elite=4 worm=3cc40c0b5e
+2025-10-05 20:13:15,168 - INFO - [Darwinacci] c=03 best=0.2076 acc=False cov=0.25 mut=0.093 cx=0.679 elite=4 worm=8da695f4a0
+2025-10-05 20:13:17,381 - INFO - [Darwinacci] c=04 best=0.1971 acc=False cov=0.25 mut=0.117 cx=0.540 elite=4 worm=107502bb85
+2025-10-05 20:13:18,951 - INFO - [Darwinacci] c=05 best=0.2316 acc=False cov=0.25 mut=0.102 cx=0.626 elite=4 worm=2885badb41
+2025-10-05 20:13:18,966 - INFO - 📊 Results:
+2025-10-05 20:13:18,966 - INFO -    Best score: 0.744756
+2025-10-05 20:13:18,966 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:13:18,966 - INFO -    Coverage: 24.72%
+2025-10-05 20:13:18,966 - INFO -    Archive size: 22
+2025-10-05 20:13:18,966 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen117.json
+2025-10-05 20:13:18,979 - INFO - ⏱️  Generation time: 9.0s
+2025-10-05 20:13:19,980 - INFO - 
+============================================================
+2025-10-05 20:13:19,981 - INFO - 🧬 Generation 118/10000
+2025-10-05 20:13:19,981 - INFO - ============================================================
+2025-10-05 20:13:21,956 - INFO - [Darwinacci] c=01 best=0.1897 acc=False cov=0.25 mut=0.087 cx=0.712 elite=4 worm=355977b3e7
+2025-10-05 20:13:24,444 - INFO - [Darwinacci] c=02 best=0.2468 acc=False cov=0.25 mut=0.111 cx=0.573 elite=4 worm=b73c828050
+2025-10-05 20:13:26,248 - INFO - [Darwinacci] c=03 best=0.2513 acc=False cov=0.25 mut=0.096 cx=0.659 elite=4 worm=d2fb187f4a
+2025-10-05 20:13:28,341 - INFO - [Darwinacci] c=04 best=0.2121 acc=False cov=0.25 mut=0.081 cx=0.745 elite=4 worm=296c323a0f
+2025-10-05 20:13:30,194 - INFO - [Darwinacci] c=05 best=0.2043 acc=False cov=0.25 mut=0.106 cx=0.606 elite=4 worm=abc9ccf05a
+2025-10-05 20:13:30,201 - INFO - 📊 Results:
+2025-10-05 20:13:30,201 - INFO -    Best score: 0.744756
+2025-10-05 20:13:30,201 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:13:30,201 - INFO -    Coverage: 24.72%
+2025-10-05 20:13:30,201 - INFO -    Archive size: 22
+2025-10-05 20:13:30,215 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen118.json
+2025-10-05 20:13:30,230 - INFO - ⏱️  Generation time: 10.2s
+2025-10-05 20:13:31,231 - INFO - 
+============================================================
+2025-10-05 20:13:31,231 - INFO - 🧬 Generation 119/10000
+2025-10-05 20:13:31,231 - INFO - ============================================================
+2025-10-05 20:13:32,965 - INFO - [Darwinacci] c=01 best=0.2174 acc=False cov=0.25 mut=0.090 cx=0.692 elite=4 worm=a698234c61
+2025-10-05 20:13:34,616 - INFO - [Darwinacci] c=02 best=0.2007 acc=False cov=0.25 mut=0.115 cx=0.553 elite=4 worm=a7ed21ca67
+2025-10-05 20:13:36,153 - INFO - [Darwinacci] c=03 best=0.1950 acc=False cov=0.25 mut=0.100 cx=0.639 elite=4 worm=0eb06b811c
+2025-10-05 20:13:37,947 - INFO - [Darwinacci] c=04 best=0.2541 acc=False cov=0.25 mut=0.084 cx=0.725 elite=4 worm=ae034fa304
+2025-10-05 20:13:39,554 - INFO - [Darwinacci] c=05 best=0.2521 acc=False cov=0.25 mut=0.109 cx=0.586 elite=4 worm=b350733b5f
+2025-10-05 20:13:39,558 - INFO - 📊 Results:
+2025-10-05 20:13:39,558 - INFO -    Best score: 0.744756
+2025-10-05 20:13:39,558 - INFO -    Avg fitness: 0.517817
+2025-10-05 20:13:39,558 - INFO -    Coverage: 24.72%
+2025-10-05 20:13:39,558 - INFO -    Archive size: 22
+2025-10-05 20:13:39,558 - INFO - 💾 Report saved: ia3_evolution_V3_report_gen119.json
+2025-10-05 20:13:39,577 - INFO - ⏱️  Generation time: 8.3s

@@ -1,0 +1,700 @@
+✓ Incompletude Infinita carregada automaticamente
+2025-10-05 19:23:30,179 - INFO - ✅ Darwinacci-Ω available
+2025-10-05 19:23:30,180 - INFO - 🧬 Darwin Runner V2 (Darwinacci-Ω) initialized
+2025-10-05 19:23:30,180 - INFO -    Max generations: 10000
+2025-10-05 19:23:30,180 - INFO -    Population: 50
+2025-10-05 19:23:30,180 - INFO - ============================================================
+2025-10-05 19:23:30,180 - INFO - 🧬 DARWIN EVOLUTION V2 (Darwinacci-Ω)
+2025-10-05 19:23:30,180 - INFO - ============================================================
+2025-10-05 19:23:30,180 - INFO - 🚀 Initializing Darwinacci engine...
+2025-10-05 19:23:30,181 - INFO - [Darwinacci] Engine initialized: pop_size=50, max_cycles=10, seed=42
+2025-10-05 19:23:30,181 - INFO - 🧠 Universal Connector initialized
+2025-10-05 19:23:30,181 - INFO - 🔌 Connecting Darwin Runner → Darwinacci...
+2025-10-05 19:23:30,181 - INFO -    ✅ Darwin Runner connected (replacement mode)
+2025-10-05 19:23:30,181 - INFO - 🔌 Connecting Database → Darwinacci...
+2025-10-05 19:23:30,181 - INFO -    ✅ Database connected
+2025-10-05 19:23:31,732 - INFO - Note: NumExpr detected 48 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2025-10-05 19:23:31,732 - INFO - NumExpr defaulting to 16 threads.
+2025-10-05 19:23:39,926 - INFO - 🌟 Darwinacci-Ω modules imported successfully!
+2025-10-05 19:23:39,926 - INFO - ✅ Darwinacci-Ω import successful - advanced evolutionary engine ready
+2025-10-05 19:23:39,927 - INFO -    🔗 V7 import available for future connection
+2025-10-05 19:23:39,927 - INFO - 🧠 Universal Connector ACTIVATED
+2025-10-05 19:23:39,927 - INFO -    Connections: 2
+2025-10-05 19:23:39,927 - INFO -    Synapses: 3
+2025-10-05 19:23:39,927 - INFO -    Synapse map:
+2025-10-05 19:23:39,927 - INFO -       darwinacci→darwin_runner: 1.00
+2025-10-05 19:23:39,928 - INFO -       darwinacci→db: 0.50
+2025-10-05 19:23:39,928 - INFO -       db→darwinacci: 0.30
+2025-10-05 19:23:39,928 - INFO - ✅ Darwinacci engine initialized and connected
+2025-10-05 19:23:39,928 - INFO - 
+============================================================
+2025-10-05 19:23:39,928 - INFO - 🧬 Generation 1/10000
+2025-10-05 19:23:39,928 - INFO - ============================================================
+2025-10-05 19:23:39,937 - ERROR - ❌ Generation 1 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:39,938 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:40,939 - INFO - 
+============================================================
+2025-10-05 19:23:40,939 - INFO - 🧬 Generation 2/10000
+2025-10-05 19:23:40,939 - INFO - ============================================================
+2025-10-05 19:23:40,944 - ERROR - ❌ Generation 2 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:40,944 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:41,945 - INFO - 
+============================================================
+2025-10-05 19:23:41,945 - INFO - 🧬 Generation 3/10000
+2025-10-05 19:23:41,945 - INFO - ============================================================
+2025-10-05 19:23:41,950 - ERROR - ❌ Generation 3 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:41,951 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:42,951 - INFO - 
+============================================================
+2025-10-05 19:23:42,951 - INFO - 🧬 Generation 4/10000
+2025-10-05 19:23:42,951 - INFO - ============================================================
+2025-10-05 19:23:42,955 - ERROR - ❌ Generation 4 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:42,956 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:43,957 - INFO - 
+============================================================
+2025-10-05 19:23:43,957 - INFO - 🧬 Generation 5/10000
+2025-10-05 19:23:43,957 - INFO - ============================================================
+2025-10-05 19:23:43,962 - ERROR - ❌ Generation 5 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:43,962 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:44,963 - INFO - 
+============================================================
+2025-10-05 19:23:44,963 - INFO - 🧬 Generation 6/10000
+2025-10-05 19:23:44,963 - INFO - ============================================================
+2025-10-05 19:23:44,969 - ERROR - ❌ Generation 6 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:44,969 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:45,970 - INFO - 
+============================================================
+2025-10-05 19:23:45,971 - INFO - 🧬 Generation 7/10000
+2025-10-05 19:23:45,971 - INFO - ============================================================
+2025-10-05 19:23:45,975 - ERROR - ❌ Generation 7 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:45,975 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:46,975 - INFO - 
+============================================================
+2025-10-05 19:23:46,975 - INFO - 🧬 Generation 8/10000
+2025-10-05 19:23:46,975 - INFO - ============================================================
+2025-10-05 19:23:46,979 - ERROR - ❌ Generation 8 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:46,979 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:47,981 - INFO - 
+============================================================
+2025-10-05 19:23:47,981 - INFO - 🧬 Generation 9/10000
+2025-10-05 19:23:47,981 - INFO - ============================================================
+2025-10-05 19:23:47,985 - ERROR - ❌ Generation 9 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:47,985 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:48,986 - INFO - 
+============================================================
+2025-10-05 19:23:48,986 - INFO - 🧬 Generation 10/10000
+2025-10-05 19:23:48,986 - INFO - ============================================================
+2025-10-05 19:23:48,990 - ERROR - ❌ Generation 10 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:48,990 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:49,994 - INFO - 
+============================================================
+2025-10-05 19:23:49,994 - INFO - 🧬 Generation 11/10000
+2025-10-05 19:23:49,994 - INFO - ============================================================
+2025-10-05 19:23:49,999 - ERROR - ❌ Generation 11 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:50,000 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:51,001 - INFO - 
+============================================================
+2025-10-05 19:23:51,001 - INFO - 🧬 Generation 12/10000
+2025-10-05 19:23:51,001 - INFO - ============================================================
+2025-10-05 19:23:51,005 - ERROR - ❌ Generation 12 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:51,005 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:52,006 - INFO - 
+============================================================
+2025-10-05 19:23:52,006 - INFO - 🧬 Generation 13/10000
+2025-10-05 19:23:52,006 - INFO - ============================================================
+2025-10-05 19:23:52,010 - ERROR - ❌ Generation 13 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:52,011 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:53,011 - INFO - 
+============================================================
+2025-10-05 19:23:53,011 - INFO - 🧬 Generation 14/10000
+2025-10-05 19:23:53,011 - INFO - ============================================================
+2025-10-05 19:23:53,015 - ERROR - ❌ Generation 14 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:53,016 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:54,017 - INFO - 
+============================================================
+2025-10-05 19:23:54,017 - INFO - 🧬 Generation 15/10000
+2025-10-05 19:23:54,017 - INFO - ============================================================
+2025-10-05 19:23:54,021 - ERROR - ❌ Generation 15 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:54,021 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:55,022 - INFO - 
+============================================================
+2025-10-05 19:23:55,023 - INFO - 🧬 Generation 16/10000
+2025-10-05 19:23:55,024 - INFO - ============================================================
+2025-10-05 19:23:55,028 - ERROR - ❌ Generation 16 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:55,028 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:56,029 - INFO - 
+============================================================
+2025-10-05 19:23:56,029 - INFO - 🧬 Generation 17/10000
+2025-10-05 19:23:56,029 - INFO - ============================================================
+2025-10-05 19:23:56,033 - ERROR - ❌ Generation 17 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:56,033 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:57,056 - INFO - 
+============================================================
+2025-10-05 19:23:57,056 - INFO - 🧬 Generation 18/10000
+2025-10-05 19:23:57,056 - INFO - ============================================================
+2025-10-05 19:23:57,066 - ERROR - ❌ Generation 18 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:57,066 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:58,070 - INFO - 
+============================================================
+2025-10-05 19:23:58,070 - INFO - 🧬 Generation 19/10000
+2025-10-05 19:23:58,070 - INFO - ============================================================
+2025-10-05 19:23:58,076 - ERROR - ❌ Generation 19 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:58,076 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:23:59,077 - INFO - 
+============================================================
+2025-10-05 19:23:59,078 - INFO - 🧬 Generation 20/10000
+2025-10-05 19:23:59,078 - INFO - ============================================================
+2025-10-05 19:23:59,082 - ERROR - ❌ Generation 20 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:23:59,082 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:00,083 - INFO - 
+============================================================
+2025-10-05 19:24:00,083 - INFO - 🧬 Generation 21/10000
+2025-10-05 19:24:00,083 - INFO - ============================================================
+2025-10-05 19:24:00,087 - ERROR - ❌ Generation 21 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:00,087 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:01,088 - INFO - 
+============================================================
+2025-10-05 19:24:01,089 - INFO - 🧬 Generation 22/10000
+2025-10-05 19:24:01,089 - INFO - ============================================================
+2025-10-05 19:24:01,092 - ERROR - ❌ Generation 22 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:01,093 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:02,094 - INFO - 
+============================================================
+2025-10-05 19:24:02,094 - INFO - 🧬 Generation 23/10000
+2025-10-05 19:24:02,094 - INFO - ============================================================
+2025-10-05 19:24:02,098 - ERROR - ❌ Generation 23 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:02,098 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:03,099 - INFO - 
+============================================================
+2025-10-05 19:24:03,099 - INFO - 🧬 Generation 24/10000
+2025-10-05 19:24:03,099 - INFO - ============================================================
+2025-10-05 19:24:03,103 - ERROR - ❌ Generation 24 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:03,103 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:04,104 - INFO - 
+============================================================
+2025-10-05 19:24:04,105 - INFO - 🧬 Generation 25/10000
+2025-10-05 19:24:04,105 - INFO - ============================================================
+2025-10-05 19:24:04,110 - ERROR - ❌ Generation 25 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:04,110 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:05,111 - INFO - 
+============================================================
+2025-10-05 19:24:05,111 - INFO - 🧬 Generation 26/10000
+2025-10-05 19:24:05,111 - INFO - ============================================================
+2025-10-05 19:24:05,115 - ERROR - ❌ Generation 26 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:05,115 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:06,116 - INFO - 
+============================================================
+2025-10-05 19:24:06,117 - INFO - 🧬 Generation 27/10000
+2025-10-05 19:24:06,117 - INFO - ============================================================
+2025-10-05 19:24:06,121 - ERROR - ❌ Generation 27 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:06,121 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:07,122 - INFO - 
+============================================================
+2025-10-05 19:24:07,122 - INFO - 🧬 Generation 28/10000
+2025-10-05 19:24:07,122 - INFO - ============================================================
+2025-10-05 19:24:07,126 - ERROR - ❌ Generation 28 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:07,127 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:08,127 - INFO - 
+============================================================
+2025-10-05 19:24:08,127 - INFO - 🧬 Generation 29/10000
+2025-10-05 19:24:08,127 - INFO - ============================================================
+2025-10-05 19:24:08,131 - ERROR - ❌ Generation 29 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:08,131 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:09,132 - INFO - 
+============================================================
+2025-10-05 19:24:09,133 - INFO - 🧬 Generation 30/10000
+2025-10-05 19:24:09,133 - INFO - ============================================================
+2025-10-05 19:24:09,136 - ERROR - ❌ Generation 30 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:09,137 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:10,138 - INFO - 
+============================================================
+2025-10-05 19:24:10,138 - INFO - 🧬 Generation 31/10000
+2025-10-05 19:24:10,138 - INFO - ============================================================
+2025-10-05 19:24:10,142 - ERROR - ❌ Generation 31 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:10,142 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:11,143 - INFO - 
+============================================================
+2025-10-05 19:24:11,143 - INFO - 🧬 Generation 32/10000
+2025-10-05 19:24:11,143 - INFO - ============================================================
+2025-10-05 19:24:11,147 - ERROR - ❌ Generation 32 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:11,147 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:12,148 - INFO - 
+============================================================
+2025-10-05 19:24:12,149 - INFO - 🧬 Generation 33/10000
+2025-10-05 19:24:12,149 - INFO - ============================================================
+2025-10-05 19:24:12,153 - ERROR - ❌ Generation 33 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:12,153 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:13,154 - INFO - 
+============================================================
+2025-10-05 19:24:13,154 - INFO - 🧬 Generation 34/10000
+2025-10-05 19:24:13,154 - INFO - ============================================================
+2025-10-05 19:24:13,159 - ERROR - ❌ Generation 34 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:13,159 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:14,167 - INFO - 
+============================================================
+2025-10-05 19:24:14,167 - INFO - 🧬 Generation 35/10000
+2025-10-05 19:24:14,167 - INFO - ============================================================
+2025-10-05 19:24:14,171 - ERROR - ❌ Generation 35 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:14,171 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:15,173 - INFO - 
+============================================================
+2025-10-05 19:24:15,173 - INFO - 🧬 Generation 36/10000
+2025-10-05 19:24:15,173 - INFO - ============================================================
+2025-10-05 19:24:15,177 - ERROR - ❌ Generation 36 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:15,177 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:16,178 - INFO - 
+============================================================
+2025-10-05 19:24:16,178 - INFO - 🧬 Generation 37/10000
+2025-10-05 19:24:16,178 - INFO - ============================================================
+2025-10-05 19:24:16,182 - ERROR - ❌ Generation 37 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:16,182 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:17,183 - INFO - 
+============================================================
+2025-10-05 19:24:17,183 - INFO - 🧬 Generation 38/10000
+2025-10-05 19:24:17,183 - INFO - ============================================================
+2025-10-05 19:24:17,189 - ERROR - ❌ Generation 38 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:17,190 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:18,191 - INFO - 
+============================================================
+2025-10-05 19:24:18,191 - INFO - 🧬 Generation 39/10000
+2025-10-05 19:24:18,191 - INFO - ============================================================
+2025-10-05 19:24:18,195 - ERROR - ❌ Generation 39 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:18,195 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:19,196 - INFO - 
+============================================================
+2025-10-05 19:24:19,197 - INFO - 🧬 Generation 40/10000
+2025-10-05 19:24:19,197 - INFO - ============================================================
+2025-10-05 19:24:19,201 - ERROR - ❌ Generation 40 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:19,202 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:20,203 - INFO - 
+============================================================
+2025-10-05 19:24:20,203 - INFO - 🧬 Generation 41/10000
+2025-10-05 19:24:20,205 - INFO - ============================================================
+2025-10-05 19:24:20,211 - ERROR - ❌ Generation 41 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:20,211 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:21,212 - INFO - 
+============================================================
+2025-10-05 19:24:21,212 - INFO - 🧬 Generation 42/10000
+2025-10-05 19:24:21,212 - INFO - ============================================================
+2025-10-05 19:24:21,218 - ERROR - ❌ Generation 42 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:21,218 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:22,219 - INFO - 
+============================================================
+2025-10-05 19:24:22,219 - INFO - 🧬 Generation 43/10000
+2025-10-05 19:24:22,219 - INFO - ============================================================
+2025-10-05 19:24:22,223 - ERROR - ❌ Generation 43 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:22,223 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:23,230 - INFO - 
+============================================================
+2025-10-05 19:24:23,230 - INFO - 🧬 Generation 44/10000
+2025-10-05 19:24:23,230 - INFO - ============================================================
+2025-10-05 19:24:23,234 - ERROR - ❌ Generation 44 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:23,234 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:24,235 - INFO - 
+============================================================
+2025-10-05 19:24:24,235 - INFO - 🧬 Generation 45/10000
+2025-10-05 19:24:24,235 - INFO - ============================================================
+2025-10-05 19:24:24,239 - ERROR - ❌ Generation 45 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:24,239 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:25,240 - INFO - 
+============================================================
+2025-10-05 19:24:25,241 - INFO - 🧬 Generation 46/10000
+2025-10-05 19:24:25,241 - INFO - ============================================================
+2025-10-05 19:24:25,245 - ERROR - ❌ Generation 46 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:25,245 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:26,246 - INFO - 
+============================================================
+2025-10-05 19:24:26,246 - INFO - 🧬 Generation 47/10000
+2025-10-05 19:24:26,246 - INFO - ============================================================
+2025-10-05 19:24:26,250 - ERROR - ❌ Generation 47 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:26,250 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:24:27,251 - INFO - 
+============================================================
+2025-10-05 19:24:27,251 - INFO - 🧬 Generation 48/10000
+2025-10-05 19:24:27,251 - INFO - ============================================================
+2025-10-05 19:24:27,261 - ERROR - ❌ Generation 48 failed: can only concatenate str (not "float") to str
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 131, in run
+    child=gaussian_mut(child, rate=b.mut, scale=0.2, rng=self.rng)
+  File "/root/darwinacci_omega/core/darwin_ops.py", line 19, in gaussian_mut
+    if rng.random()<rate: out[k]=v + rng.gauss(0.0, scale)
+TypeError: can only concatenate str (not "float") to str
+2025-10-05 19:24:27,262 - INFO - ⏱️  Generation time: 0.0s

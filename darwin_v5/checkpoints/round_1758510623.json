@@ -1,0 +1,93 @@
+{
+  "round_id": 1758510623,
+  "timestamp": "2025-09-22T03:10:24.946553Z",
+  "neuron_id": "n17585106237121",
+  "decision": "VIVE",
+  "E": 1,
+  "state": {
+    "current_deaths": 0,
+    "survivors_count": 5,
+    "bonus_births": []
+  },
+  "summary": {
+    "round_id": 1758510623,
+    "neuron_id": "n17585106237121",
+    "metrics": {
+      "loss_initial": 0.953292191028595,
+      "loss_final": 0.07817070186138153,
+      "delta_loss": -0.8751214891672134,
+      "novelty": 0.43333333333333335,
+      "ia3_score": 0.9999999999999999,
+      "consciousness": 0.3625
+    },
+    "death_verdict": {
+      "E": 1,
+      "A": true,
+      "C": true,
+      "decision": "VIVE",
+      "reasons": [
+        "A(t)=1: Melhoria 0.875121 > 0.0001",
+        "C(t)=1: Novidade 0.433333 > 0.001 + IA³ aprovado"
+      ],
+      "metrics": {
+        "delta_loss": -0.8751214891672134,
+        "novelty": 0.43333333333333335,
+        "ia3_passed": true,
+        "beta_threshold": 0.0001,
+        "novelty_threshold": 0.001
+      }
+    },
+    "ia3_details": {
+      "criteria_individual": {
+        "adaptativo": true,
+        "autorecursivo": true,
+        "autoevolutivo": true,
+        "autodidata": true,
+        "autonomo": true,
+        "autossuficiente": true,
+        "autoconstructivo": true,
+        "autosinaptico": true,
+        "autoarquitetavel": true,
+        "consciousness_sufficient": true
+      },
+      "criteria_weights": {
+        "adaptativo": 0.15,
+        "autorecursivo": 0.12,
+        "autoevolutivo": 0.13,
+        "autodidata": 0.11,
+        "autonomo": 0.1,
+        "autossuficiente": 0.12,
+        "autoconstructivo": 0.09,
+        "autosinaptico": 0.08,
+        "autoarquitetavel": 0.1
+      },
+      "ia3_score": 0.9999999999999999,
+      "consciousness_score": 0.3625,
+      "thresholds": {
+        "min_improve": 0.001,
+        "min_actions": 1,
+        "min_steps": 50,
+        "min_consciousness": 0.2,
+        "min_contribution": 0.1
+      },
+      "metrics": {
+        "prev_loss": 0.23055192828178406,
+        "curr_loss": 0.07817070186138153,
+        "improvement": 0.15238122642040253,
+        "contribution": 0.610968828201294,
+        "gate_variance": 0.0003922461182810366,
+        "structural_growth": true,
+        "new_actions": false
+      }
+    },
+    "mutation_result": {
+      "action": "net2wider",
+      "success": true,
+      "details": {
+        "from_hidden": 3,
+        "to_hidden": 4,
+        "duplicated_neuron": 1
+      }
+    }
+  }
+}

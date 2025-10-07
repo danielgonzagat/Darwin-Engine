@@ -1,0 +1,121 @@
+✓ Incompletude Infinita carregada automaticamente
+2025-10-05 21:24:49,113 - INFO - ✅ Darwinacci-Ω available
+2025-10-05 21:24:49,114 - INFO - 🧬 Darwin Runner V2 (Darwinacci-Ω) initialized
+2025-10-05 21:24:49,114 - INFO -    Max generations: 10000
+2025-10-05 21:24:49,114 - INFO -    Population: 50
+2025-10-05 21:24:49,114 - INFO - ============================================================
+2025-10-05 21:24:49,114 - INFO - 🧬 DARWIN EVOLUTION V2 (Darwinacci-Ω)
+2025-10-05 21:24:49,114 - INFO - ============================================================
+2025-10-05 21:24:49,114 - INFO - 🚀 Initializing Darwinacci engine...
+2025-10-05 21:24:49,114 - INFO - [Darwinacci] Engine initialized: pop_size=50, max_cycles=10, seed=42, bins=89, novelty=(k=7, max=2000), arena_hist=8
+2025-10-05 21:24:49,114 - INFO - 🧠 Universal Connector initialized
+2025-10-05 21:24:49,114 - INFO - 🔌 Connecting Darwin Runner → Darwinacci...
+2025-10-05 21:24:49,114 - INFO -    ✅ Darwin Runner connected (replacement mode)
+2025-10-05 21:24:49,114 - INFO - 🔌 Connecting Database → Darwinacci...
+2025-10-05 21:24:49,114 - INFO -    ✅ Database connected
+2025-10-05 21:24:50,871 - INFO - Note: NumExpr detected 48 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2025-10-05 21:24:50,871 - INFO - NumExpr defaulting to 16 threads.
+2025-10-05 21:25:02,852 - INFO - 🌟 Darwinacci-Ω modules imported successfully (core.engine)
+2025-10-05 21:25:02,852 - INFO - ✅ Darwinacci-Ω import successful - advanced evolutionary engine ready
+2025-10-05 21:25:02,853 - INFO -    🔗 V7 import available for future connection
+2025-10-05 21:25:02,853 - INFO - 🧠 Universal Connector ACTIVATED
+2025-10-05 21:25:02,853 - INFO -    Connections: 2
+2025-10-05 21:25:02,853 - INFO -    Synapses: 3
+2025-10-05 21:25:02,853 - INFO -    Synapse map:
+2025-10-05 21:25:02,853 - INFO -       darwinacci→darwin_runner: 1.00
+2025-10-05 21:25:02,853 - INFO -       darwinacci→db: 0.50
+2025-10-05 21:25:02,853 - INFO -       db→darwinacci: 0.30
+2025-10-05 21:25:02,853 - INFO - ✅ Darwinacci engine initialized and connected
+2025-10-05 21:25:02,853 - INFO - 
+============================================================
+2025-10-05 21:25:02,853 - INFO - 🧬 Generation 1/10000
+2025-10-05 21:25:02,854 - INFO - ============================================================
+2025-10-05 21:25:05,799 - INFO - 🧬 Eval: n1=195, n2=30, lr=0.0003, dropout=0.14 → acc=0.1469
+2025-10-05 21:25:12,027 - INFO - 🧬 Eval: n1=195, n2=30, lr=0.0003, dropout=0.14 → acc=0.2844
+2025-10-05 21:25:18,519 - INFO - 🧬 Eval: n1=195, n2=30, lr=0.0003, dropout=0.14 → acc=0.1719
+2025-10-05 21:25:25,089 - INFO - 🧬 Eval: n1=89, n2=33, lr=0.0074, dropout=0.34 → acc=0.2031
+2025-10-05 21:25:29,751 - INFO - 🧬 Eval: n1=89, n2=33, lr=0.0074, dropout=0.34 → acc=0.2188
+2025-10-05 21:25:34,963 - INFO - 🧬 Eval: n1=89, n2=33, lr=0.0074, dropout=0.34 → acc=0.2469
+2025-10-05 21:25:41,459 - INFO - 🧬 Eval: n1=171, n2=27, lr=0.0059, dropout=0.02 → acc=0.3594
+2025-10-05 21:25:43,930 - INFO - 🧬 Eval: n1=171, n2=27, lr=0.0059, dropout=0.02 → acc=0.2750
+2025-10-05 21:25:46,437 - INFO - 🧬 Eval: n1=171, n2=27, lr=0.0059, dropout=0.02 → acc=0.3781
+2025-10-05 21:25:48,695 - INFO - 🧬 Eval: n1=55, n2=43, lr=0.0024, dropout=0.30 → acc=0.2000
+2025-10-05 21:25:51,372 - INFO - 🧬 Eval: n1=55, n2=43, lr=0.0024, dropout=0.30 → acc=0.1812
+2025-10-05 21:25:53,651 - INFO - 🧬 Eval: n1=55, n2=43, lr=0.0024, dropout=0.30 → acc=0.2250
+2025-10-05 21:25:56,518 - INFO - 🧬 Eval: n1=175, n2=41, lr=0.0072, dropout=0.35 → acc=0.2375
+2025-10-05 21:25:59,337 - INFO - 🧬 Eval: n1=175, n2=41, lr=0.0072, dropout=0.35 → acc=0.2687
+2025-10-05 21:26:02,295 - INFO - 🧬 Eval: n1=175, n2=41, lr=0.0072, dropout=0.35 → acc=0.2531
+2025-10-05 21:26:05,355 - INFO - 🧬 Eval: n1=139, n2=44, lr=0.0045, dropout=0.14 → acc=0.3438
+2025-10-05 21:26:07,911 - INFO - 🧬 Eval: n1=139, n2=44, lr=0.0045, dropout=0.14 → acc=0.3594
+2025-10-05 21:26:10,799 - INFO - 🧬 Eval: n1=139, n2=44, lr=0.0045, dropout=0.14 → acc=0.2875
+2025-10-05 21:26:13,701 - INFO - 🧬 Eval: n1=254, n2=16, lr=0.0076, dropout=0.08 → acc=0.2281
+2025-10-05 21:26:15,855 - INFO - 🧬 Eval: n1=254, n2=16, lr=0.0076, dropout=0.08 → acc=0.2281
+2025-10-05 21:26:17,789 - INFO - 🧬 Eval: n1=254, n2=16, lr=0.0076, dropout=0.08 → acc=0.3094
+2025-10-05 21:26:19,707 - INFO - 🧬 Eval: n1=140, n2=59, lr=0.0029, dropout=0.11 → acc=0.3719
+2025-10-05 21:26:22,209 - INFO - 🧬 Eval: n1=140, n2=59, lr=0.0029, dropout=0.11 → acc=0.2844
+2025-10-05 21:26:24,797 - INFO - 🧬 Eval: n1=140, n2=59, lr=0.0029, dropout=0.11 → acc=0.2594
+2025-10-05 21:26:27,047 - INFO - 🧬 Eval: n1=227, n2=59, lr=0.0011, dropout=0.19 → acc=0.3250
+2025-10-05 21:26:29,740 - INFO - 🧬 Eval: n1=227, n2=59, lr=0.0011, dropout=0.19 → acc=0.3125
+2025-10-05 21:26:32,363 - INFO - 🧬 Eval: n1=227, n2=59, lr=0.0011, dropout=0.19 → acc=0.3063
+2025-10-05 21:26:34,293 - INFO - 🧬 Eval: n1=123, n2=124, lr=0.0035, dropout=0.13 → acc=0.2875
+2025-10-05 21:26:36,296 - INFO - 🧬 Eval: n1=123, n2=124, lr=0.0035, dropout=0.13 → acc=0.4062
+2025-10-05 21:26:38,327 - INFO - 🧬 Eval: n1=123, n2=124, lr=0.0035, dropout=0.13 → acc=0.3500
+2025-10-05 21:26:40,287 - INFO - 🧬 Eval: n1=43, n2=109, lr=0.0046, dropout=0.06 → acc=0.3125
+2025-10-05 21:26:42,366 - INFO - 🧬 Eval: n1=43, n2=109, lr=0.0046, dropout=0.06 → acc=0.2875
+2025-10-05 21:26:44,625 - INFO - 🧬 Eval: n1=43, n2=109, lr=0.0046, dropout=0.06 → acc=0.2281
+2025-10-05 21:26:46,324 - INFO - 🧬 Eval: n1=128, n2=26, lr=0.0056, dropout=0.41 → acc=0.2375
+2025-10-05 21:26:47,923 - INFO - 🧬 Eval: n1=128, n2=26, lr=0.0056, dropout=0.41 → acc=0.1656
+2025-10-05 21:26:49,509 - INFO - 🧬 Eval: n1=128, n2=26, lr=0.0056, dropout=0.41 → acc=0.1594
+2025-10-05 21:26:51,419 - INFO - 🧬 Eval: n1=190, n2=126, lr=0.0037, dropout=0.10 → acc=0.3156
+2025-10-05 21:26:53,197 - INFO - 🧬 Eval: n1=190, n2=126, lr=0.0037, dropout=0.10 → acc=0.3125
+2025-10-05 21:26:55,334 - INFO - 🧬 Eval: n1=190, n2=126, lr=0.0037, dropout=0.10 → acc=0.2781
+2025-10-05 21:26:56,827 - INFO - 🧬 Eval: n1=49, n2=21, lr=0.0066, dropout=0.39 → acc=0.2125
+2025-10-05 21:26:58,405 - INFO - 🧬 Eval: n1=49, n2=21, lr=0.0066, dropout=0.39 → acc=0.1406
+2025-10-05 21:26:59,955 - INFO - 🧬 Eval: n1=49, n2=21, lr=0.0066, dropout=0.39 → acc=0.2156
+2025-10-05 21:27:01,845 - INFO - 🧬 Eval: n1=52, n2=125, lr=0.0024, dropout=0.05 → acc=0.2906
+2025-10-05 21:27:03,986 - INFO - 🧬 Eval: n1=52, n2=125, lr=0.0024, dropout=0.05 → acc=0.3063
+2025-10-05 21:27:06,067 - INFO - 🧬 Eval: n1=52, n2=125, lr=0.0024, dropout=0.05 → acc=0.3156
+2025-10-05 21:27:08,643 - INFO - 🧬 Eval: n1=103, n2=74, lr=0.0064, dropout=0.18 → acc=0.3125
+2025-10-05 21:27:11,207 - INFO - 🧬 Eval: n1=103, n2=74, lr=0.0064, dropout=0.18 → acc=0.2875
+2025-10-05 21:27:13,550 - INFO - 🧬 Eval: n1=103, n2=74, lr=0.0064, dropout=0.18 → acc=0.3125
+2025-10-05 21:27:15,947 - INFO - 🧬 Eval: n1=126, n2=61, lr=0.0022, dropout=0.13 → acc=0.3375
+2025-10-05 21:27:18,112 - INFO - 🧬 Eval: n1=126, n2=61, lr=0.0022, dropout=0.13 → acc=0.3906
+2025-10-05 21:27:20,467 - INFO - 🧬 Eval: n1=126, n2=61, lr=0.0022, dropout=0.13 → acc=0.2719
+2025-10-05 21:27:22,936 - INFO - 🧬 Eval: n1=206, n2=98, lr=0.0008, dropout=0.32 → acc=0.2281
+2025-10-05 21:27:25,508 - INFO - 🧬 Eval: n1=206, n2=98, lr=0.0008, dropout=0.32 → acc=0.2094
+2025-10-05 21:27:28,269 - INFO - 🧬 Eval: n1=206, n2=98, lr=0.0008, dropout=0.32 → acc=0.2625
+2025-10-05 21:27:30,847 - INFO - 🧬 Eval: n1=168, n2=109, lr=0.0025, dropout=0.23 → acc=0.2719
+2025-10-05 21:27:33,518 - INFO - 🧬 Eval: n1=168, n2=109, lr=0.0025, dropout=0.23 → acc=0.3344
+2025-10-05 21:27:36,963 - INFO - 🧬 Eval: n1=168, n2=109, lr=0.0025, dropout=0.23 → acc=0.3312
+2025-10-05 21:27:40,123 - INFO - 🧬 Eval: n1=101, n2=97, lr=0.0069, dropout=0.11 → acc=0.2906
+2025-10-05 21:27:42,346 - INFO - 🧬 Eval: n1=101, n2=97, lr=0.0069, dropout=0.11 → acc=0.3219
+2025-10-05 21:27:44,179 - INFO - 🧬 Eval: n1=101, n2=97, lr=0.0069, dropout=0.11 → acc=0.3469
+2025-10-05 21:27:46,368 - INFO - 🧬 Eval: n1=115, n2=123, lr=0.0077, dropout=0.03 → acc=0.3406
+2025-10-05 21:27:48,633 - INFO - 🧬 Eval: n1=115, n2=123, lr=0.0077, dropout=0.03 → acc=0.3469
+2025-10-05 21:27:51,195 - INFO - 🧬 Eval: n1=115, n2=123, lr=0.0077, dropout=0.03 → acc=0.3625
+2025-10-05 21:27:53,843 - INFO - 🧬 Eval: n1=242, n2=20, lr=0.0081, dropout=0.20 → acc=0.2219
+2025-10-05 21:27:56,701 - INFO - 🧬 Eval: n1=242, n2=20, lr=0.0081, dropout=0.20 → acc=0.2281
+2025-10-05 21:27:59,489 - INFO - 🧬 Eval: n1=242, n2=20, lr=0.0081, dropout=0.20 → acc=0.3063
+2025-10-05 21:28:02,275 - INFO - 🧬 Eval: n1=48, n2=43, lr=0.0091, dropout=0.28 → acc=0.2281
+2025-10-05 21:28:05,017 - INFO - 🧬 Eval: n1=48, n2=43, lr=0.0091, dropout=0.28 → acc=0.2313
+2025-10-05 21:28:07,465 - INFO - 🧬 Eval: n1=48, n2=43, lr=0.0091, dropout=0.28 → acc=0.2344
+2025-10-05 21:28:10,261 - INFO - 🧬 Eval: n1=215, n2=56, lr=0.0022, dropout=0.25 → acc=0.3094
+2025-10-05 21:28:13,078 - INFO - 🧬 Eval: n1=215, n2=56, lr=0.0022, dropout=0.25 → acc=0.3000
+2025-10-05 21:28:15,786 - INFO - 🧬 Eval: n1=215, n2=56, lr=0.0022, dropout=0.25 → acc=0.2656
+2025-10-05 21:28:18,720 - INFO - 🧬 Eval: n1=196, n2=74, lr=0.0015, dropout=0.07 → acc=0.3531
+2025-10-05 21:28:21,403 - INFO - 🧬 Eval: n1=196, n2=74, lr=0.0015, dropout=0.07 → acc=0.2969
+2025-10-05 21:28:23,875 - INFO - 🧬 Eval: n1=196, n2=74, lr=0.0015, dropout=0.07 → acc=0.3563
+2025-10-05 21:28:26,695 - INFO - 🧬 Eval: n1=222, n2=87, lr=0.0054, dropout=0.37 → acc=0.2625
+2025-10-05 21:28:29,379 - INFO - 🧬 Eval: n1=222, n2=87, lr=0.0054, dropout=0.37 → acc=0.2562
+2025-10-05 21:28:32,295 - INFO - 🧬 Eval: n1=222, n2=87, lr=0.0054, dropout=0.37 → acc=0.2781
+2025-10-05 21:28:34,887 - INFO - 🧬 Eval: n1=141, n2=90, lr=0.0041, dropout=0.11 → acc=0.3719
+2025-10-05 21:28:37,879 - INFO - 🧬 Eval: n1=141, n2=90, lr=0.0041, dropout=0.11 → acc=0.3469
+2025-10-05 21:28:40,834 - INFO - 🧬 Eval: n1=141, n2=90, lr=0.0041, dropout=0.11 → acc=0.4000
+2025-10-05 21:28:43,895 - INFO - 🧬 Eval: n1=67, n2=81, lr=0.0050, dropout=0.38 → acc=0.2188
+2025-10-05 21:28:46,742 - INFO - 🧬 Eval: n1=67, n2=81, lr=0.0050, dropout=0.38 → acc=0.2031
+2025-10-05 21:28:49,287 - INFO - 🧬 Eval: n1=67, n2=81, lr=0.0050, dropout=0.38 → acc=0.2562
+2025-10-05 21:28:52,051 - INFO - 🧬 Eval: n1=252, n2=30, lr=0.0016, dropout=0.08 → acc=0.2594
+2025-10-05 21:28:54,927 - INFO - 🧬 Eval: n1=252, n2=30, lr=0.0016, dropout=0.08 → acc=0.3844
+2025-10-05 21:28:57,722 - INFO - 🧬 Eval: n1=252, n2=30, lr=0.0016, dropout=0.08 → acc=0.3000
+2025-10-05 21:29:00,717 - INFO - 🧬 Eval: n1=206, n2=70, lr=0.0060, dropout=0.19 → acc=0.3563
+2025-10-05 21:29:03,683 - INFO - 🧬 Eval: n1=206, n2=70, lr=0.0060, dropout=0.19 → acc=0.4250

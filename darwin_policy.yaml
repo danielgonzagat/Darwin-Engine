@@ -1,0 +1,27 @@
+# Configuração do DARWIN (política)
+paths:
+  worm_log: /root/darwin_worm.log
+  manifest: /root/agents_active.json
+  heritage_dir: /root/heritage
+  agents_dir: /root/agents
+  teis_worm_log: /root/teis_worm.log   # opcional: para ler métricas reais do TEIS
+
+thresholds:
+  delta_linf_min: 0.0      # ΔL∞ > 0
+  caos_ratio_min: 1.0      # CAOS ≥ 1.0
+  I_min: 0.60              # Integridade mínima
+  P_min: 0.01              # Convergência mínima
+  novelty_min: 0.02        # Descoberta mínima (critério C(t)=1)
+
+births:
+  deaths_per_birth: 10     # nasce 1 novo agente a cada X mortes
+
+metrics:
+  port: 9092               # Prometheus exporter (localhost:9092/metrics)
+
+operational:
+  interval_seconds: 15     # período do loop
+  dry_run: false           # true => não altera manifest (somente loga decisões)
+  fail_closed: true        # em falha, negar promoção (seguro)
+  max_agents: 64           # limite de agentes simultâneos
+  seed: null               # para reprodutibilidade (opcional)

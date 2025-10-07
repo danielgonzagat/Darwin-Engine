@@ -1,0 +1,81 @@
+✓ Incompletude Infinita carregada automaticamente
+INFO:emergence_runner_storm:=== EMERGENCE BLOCK RUNNER - MUTATION STORM ===
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:🧬 DARWIN EVOLUTION SYSTEM - VERSÃO CORRIGIDA
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:
+✅ CORREÇÕES APLICADAS:
+INFO:core.darwin_evolution_system_FIXED:  1. Treino real de modelos
+INFO:core.darwin_evolution_system_FIXED:  2. População 100, Gerações 100
+INFO:core.darwin_evolution_system_FIXED:  3. Paralelização (8 CPUs)
+INFO:core.darwin_evolution_system_FIXED:  4. Elitismo garantido
+INFO:core.darwin_evolution_system_FIXED:  5. Crossover de ponto único
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:emergence_runner_storm:[BLOCK] MNIST: gens=100, pop=30, MUTATION STORM 🔥
+INFO:core.darwin_evolution_system_FIXED:
+================================================================================
+INFO:core.darwin_evolution_system_FIXED:🎯 EVOLUÇÃO: MNIST CLASSIFIER (VERSÃO CORRIGIDA)
+INFO:core.darwin_evolution_system_FIXED:================================================================================
+INFO:core.darwin_evolution_system_FIXED:População: 30 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:Gerações: 100 (antes: 20)
+INFO:core.darwin_evolution_system_FIXED:
+🧬 Geração 1/100
+INFO:core.darwin_evolution_system_FIXED:   Progresso: 0/30
+/root/darwin-engine-intelligence/core/darwin_evolution_system_FIXED.py:265: RuntimeWarning: coroutine 'backward_with_incompletude' was never awaited
+  loss.backward()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 64, 'learning_rate': 0.0024910314746592003, 'batch_size': 32, 'dropout': 0.202219136029275, 'num_layers': 3, 'activation': 'tanh', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9314 | Complexity: 59210 | L∞: 0.9314 | CAOS+: 0.1710
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.9314
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.001810359828869239, 'batch_size': 64, 'dropout': 0.14632216561382594, 'num_layers': 3, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9716 | Complexity: 932362 | L∞: 0.0676 | CAOS+: 0.0620
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0676
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 64, 'learning_rate': 0.006225745184484488, 'batch_size': 128, 'dropout': 0.2676362377286647, 'num_layers': 4, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9563 | Complexity: 63370 | L∞: 0.9366 | CAOS+: 0.1765
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.9366
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 128, 'learning_rate': 0.00408707954328377, 'batch_size': 64, 'dropout': 0.30982021231619994, 'num_layers': 3, 'activation': 'tanh', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9389 | Complexity: 134794 | L∞: 0.8652 | CAOS+: 0.1639
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.8652
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 128, 'learning_rate': 0.008448314744936396, 'batch_size': 128, 'dropout': 0.15329334417977314, 'num_layers': 4, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9546 | Complexity: 151306 | L∞: 0.8487 | CAOS+: 0.1460
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.8487
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 256, 'learning_rate': 0.0005173282190660305, 'batch_size': 32, 'dropout': 0.30765576301396874, 'num_layers': 4, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9575 | Complexity: 400906 | L∞: 0.5991 | CAOS+: 0.1296
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.5991
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 64, 'learning_rate': 0.0008250557751190596, 'batch_size': 128, 'dropout': 0.4845025947696274, 'num_layers': 3, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9445 | Complexity: 59210 | L∞: 0.9408 | CAOS+: 0.1637
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.9408
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 256, 'learning_rate': 0.00494769748223528, 'batch_size': 128, 'dropout': 0.3152304108460848, 'num_layers': 4, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9518 | Complexity: 400906 | L∞: 0.5991 | CAOS+: 0.1852
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.5991
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.001573976744546457, 'batch_size': 32, 'dropout': 0.49217312463457047, 'num_layers': 3, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9477 | Complexity: 932362 | L∞: 0.0676 | CAOS+: 0.1536
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0676
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 256, 'learning_rate': 0.005576315766276064, 'batch_size': 256, 'dropout': 0.460015934730784, 'num_layers': 4, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9501 | Complexity: 400906 | L∞: 0.5991 | CAOS+: 0.2366
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.5991
+INFO:core.darwin_evolution_system_FIXED:   Progresso: 10/30
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.00896781414839545, 'batch_size': 128, 'dropout': 0.17434655270644256, 'num_layers': 2, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9536 | Complexity: 669706 | L∞: 0.3303 | CAOS+: 0.1464
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.3303
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.0003222555843271693, 'batch_size': 128, 'dropout': 0.4095631864664052, 'num_layers': 4, 'activation': 'tanh', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9650 | Complexity: 1195018 | L∞: -0.1950 | CAOS+: 0.0892
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0000
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.005950205320464942, 'batch_size': 256, 'dropout': 0.3775671965571397, 'num_layers': 4, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9485 | Complexity: 1195018 | L∞: -0.1950 | CAOS+: 0.1473
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0000
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.006668910430021603, 'batch_size': 32, 'dropout': 0.2165486770903307, 'num_layers': 4, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9015 | Complexity: 1195018 | L∞: -0.1950 | CAOS+: 0.4869
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0000
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 64, 'learning_rate': 0.0029074262623519894, 'batch_size': 64, 'dropout': 0.12571242868596477, 'num_layers': 4, 'activation': 'relu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9579 | Complexity: 63370 | L∞: 0.9366 | CAOS+: 0.1349
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.9366
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 512, 'learning_rate': 0.003067402872116961, 'batch_size': 128, 'dropout': 0.14065904271723256, 'num_layers': 3, 'activation': 'tanh', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9575 | Complexity: 932362 | L∞: 0.0676 | CAOS+: 0.0839
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.0676
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 64, 'learning_rate': 0.007571873217055474, 'batch_size': 32, 'dropout': 0.01659991984471415, 'num_layers': 2, 'activation': 'silu', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9332 | Complexity: 55050 | L∞: 0.9332 | CAOS+: 0.1147
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.9332
+INFO:core.darwin_evolution_system_FIXED:   📊 MNIST Genome: {'hidden_size': 256, 'learning_rate': 0.0025927468321783934, 'batch_size': 32, 'dropout': 0.4935061549731454, 'num_layers': 2, 'activation': 'tanh', 'n_epochs': 6}
+INFO:core.darwin_evolution_system_FIXED:   📊 Accuracy: 0.9278 | Complexity: 269322 | L∞: 0.7307 | CAOS+: 0.1537
+INFO:core.darwin_evolution_system_FIXED:   🎯 Fitness(base L∞): 0.7307

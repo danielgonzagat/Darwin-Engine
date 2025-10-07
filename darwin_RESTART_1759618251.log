@@ -1,0 +1,4 @@
+✓ Incompletude Infinita carregada automaticamente
+/usr/lib/python3.10/http/server.py:421: RuntimeWarning: coroutine 'Handler.do_GET' was never awaited
+  method()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback

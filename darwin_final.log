@@ -1,0 +1,8 @@
+✓ Incompletude Infinita carregada automaticamente
+/root/darwin_runner.py:155: RuntimeWarning: coroutine 'Metrics.__init__' was never awaited
+  METRICS = Metrics()
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+Traceback (most recent call last):
+  File "/root/darwin_runner.py", line 155, in <module>
+    METRICS = Metrics()
+TypeError: __init__() should return None, not 'coroutine'

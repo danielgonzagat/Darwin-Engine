@@ -1,0 +1,592 @@
+✓ Incompletude Infinita carregada automaticamente
+2025-10-05 19:24:51,085 - INFO - ✅ Darwinacci-Ω available
+2025-10-05 19:24:51,086 - INFO - 🧬 Darwin Runner V2 (Darwinacci-Ω) initialized
+2025-10-05 19:24:51,086 - INFO -    Max generations: 10000
+2025-10-05 19:24:51,086 - INFO -    Population: 50
+2025-10-05 19:24:51,086 - INFO - ============================================================
+2025-10-05 19:24:51,086 - INFO - 🧬 DARWIN EVOLUTION V2 (Darwinacci-Ω)
+2025-10-05 19:24:51,086 - INFO - ============================================================
+2025-10-05 19:24:51,086 - INFO - 🚀 Initializing Darwinacci engine...
+2025-10-05 19:24:51,086 - INFO - [Darwinacci] Engine initialized: pop_size=50, max_cycles=10, seed=42
+2025-10-05 19:24:51,087 - INFO - 🧠 Universal Connector initialized
+2025-10-05 19:24:51,087 - INFO - 🔌 Connecting Darwin Runner → Darwinacci...
+2025-10-05 19:24:51,087 - INFO -    ✅ Darwin Runner connected (replacement mode)
+2025-10-05 19:24:51,087 - INFO - 🔌 Connecting Database → Darwinacci...
+2025-10-05 19:24:51,087 - INFO -    ✅ Database connected
+2025-10-05 19:24:53,086 - INFO - Note: NumExpr detected 48 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2025-10-05 19:24:53,086 - INFO - NumExpr defaulting to 16 threads.
+2025-10-05 19:25:05,577 - INFO - 🌟 Darwinacci-Ω modules imported successfully!
+2025-10-05 19:25:05,578 - INFO - ✅ Darwinacci-Ω import successful - advanced evolutionary engine ready
+2025-10-05 19:25:05,579 - INFO -    🔗 V7 import available for future connection
+2025-10-05 19:25:05,579 - INFO - 🧠 Universal Connector ACTIVATED
+2025-10-05 19:25:05,579 - INFO -    Connections: 2
+2025-10-05 19:25:05,579 - INFO -    Synapses: 3
+2025-10-05 19:25:05,580 - INFO -    Synapse map:
+2025-10-05 19:25:05,580 - INFO -       darwinacci→darwin_runner: 1.00
+2025-10-05 19:25:05,580 - INFO -       darwinacci→db: 0.50
+2025-10-05 19:25:05,580 - INFO -       db→darwinacci: 0.30
+2025-10-05 19:25:05,580 - INFO - ✅ Darwinacci engine initialized and connected
+2025-10-05 19:25:05,580 - INFO - 
+============================================================
+2025-10-05 19:25:05,580 - INFO - 🧬 Generation 1/10000
+2025-10-05 19:25:05,580 - INFO - ============================================================
+2025-10-05 19:25:05,614 - ERROR - ❌ Generation 1 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:05,615 - INFO - ⏱️  Generation time: 0.0s
+2025-10-05 19:25:06,619 - INFO - 
+============================================================
+2025-10-05 19:25:06,619 - INFO - 🧬 Generation 2/10000
+2025-10-05 19:25:06,619 - INFO - ============================================================
+2025-10-05 19:25:06,692 - ERROR - ❌ Generation 2 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:06,692 - INFO - ⏱️  Generation time: 0.1s
+2025-10-05 19:25:07,693 - INFO - 
+============================================================
+2025-10-05 19:25:07,693 - INFO - 🧬 Generation 3/10000
+2025-10-05 19:25:07,694 - INFO - ============================================================
+2025-10-05 19:25:08,044 - ERROR - ❌ Generation 3 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:08,045 - INFO - ⏱️  Generation time: 0.4s
+2025-10-05 19:25:09,046 - INFO - 
+============================================================
+2025-10-05 19:25:09,046 - INFO - 🧬 Generation 4/10000
+2025-10-05 19:25:09,046 - INFO - ============================================================
+2025-10-05 19:25:09,514 - ERROR - ❌ Generation 4 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:09,514 - INFO - ⏱️  Generation time: 0.5s
+2025-10-05 19:25:10,515 - INFO - 
+============================================================
+2025-10-05 19:25:10,515 - INFO - 🧬 Generation 5/10000
+2025-10-05 19:25:10,515 - INFO - ============================================================
+2025-10-05 19:25:11,078 - ERROR - ❌ Generation 5 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:11,079 - INFO - ⏱️  Generation time: 0.6s
+2025-10-05 19:25:12,079 - INFO - 
+============================================================
+2025-10-05 19:25:12,079 - INFO - 🧬 Generation 6/10000
+2025-10-05 19:25:12,079 - INFO - ============================================================
+2025-10-05 19:25:12,746 - ERROR - ❌ Generation 6 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:12,748 - INFO - ⏱️  Generation time: 0.7s
+2025-10-05 19:25:13,749 - INFO - 
+============================================================
+2025-10-05 19:25:13,750 - INFO - 🧬 Generation 7/10000
+2025-10-05 19:25:13,750 - INFO - ============================================================
+2025-10-05 19:25:14,353 - ERROR - ❌ Generation 7 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:14,353 - INFO - ⏱️  Generation time: 0.6s
+2025-10-05 19:25:15,354 - INFO - 
+============================================================
+2025-10-05 19:25:15,354 - INFO - 🧬 Generation 8/10000
+2025-10-05 19:25:15,357 - INFO - ============================================================
+2025-10-05 19:25:15,955 - ERROR - ❌ Generation 8 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:15,956 - INFO - ⏱️  Generation time: 0.6s
+2025-10-05 19:25:16,957 - INFO - 
+============================================================
+2025-10-05 19:25:16,957 - INFO - 🧬 Generation 9/10000
+2025-10-05 19:25:16,957 - INFO - ============================================================
+2025-10-05 19:25:17,755 - ERROR - ❌ Generation 9 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:17,755 - INFO - ⏱️  Generation time: 0.8s
+2025-10-05 19:25:18,756 - INFO - 
+============================================================
+2025-10-05 19:25:18,756 - INFO - 🧬 Generation 10/10000
+2025-10-05 19:25:18,756 - INFO - ============================================================
+2025-10-05 19:25:19,330 - ERROR - ❌ Generation 10 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:19,331 - INFO - ⏱️  Generation time: 0.6s
+2025-10-05 19:25:20,331 - INFO - 
+============================================================
+2025-10-05 19:25:20,331 - INFO - 🧬 Generation 11/10000
+2025-10-05 19:25:20,331 - INFO - ============================================================
+2025-10-05 19:25:21,010 - ERROR - ❌ Generation 11 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:21,010 - INFO - ⏱️  Generation time: 0.7s
+2025-10-05 19:25:22,011 - INFO - 
+============================================================
+2025-10-05 19:25:22,011 - INFO - 🧬 Generation 12/10000
+2025-10-05 19:25:22,011 - INFO - ============================================================
+2025-10-05 19:25:22,924 - ERROR - ❌ Generation 12 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:22,925 - INFO - ⏱️  Generation time: 0.9s
+2025-10-05 19:25:23,926 - INFO - 
+============================================================
+2025-10-05 19:25:23,926 - INFO - 🧬 Generation 13/10000
+2025-10-05 19:25:23,926 - INFO - ============================================================
+2025-10-05 19:25:25,143 - ERROR - ❌ Generation 13 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:25,150 - INFO - ⏱️  Generation time: 1.2s
+2025-10-05 19:25:26,151 - INFO - 
+============================================================
+2025-10-05 19:25:26,151 - INFO - 🧬 Generation 14/10000
+2025-10-05 19:25:26,151 - INFO - ============================================================
+2025-10-05 19:25:27,193 - ERROR - ❌ Generation 14 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:27,194 - INFO - ⏱️  Generation time: 1.0s
+2025-10-05 19:25:28,195 - INFO - 
+============================================================
+2025-10-05 19:25:28,195 - INFO - 🧬 Generation 15/10000
+2025-10-05 19:25:28,195 - INFO - ============================================================
+2025-10-05 19:25:29,900 - ERROR - ❌ Generation 15 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:29,901 - INFO - ⏱️  Generation time: 1.7s
+2025-10-05 19:25:30,902 - INFO - 
+============================================================
+2025-10-05 19:25:30,902 - INFO - 🧬 Generation 16/10000
+2025-10-05 19:25:30,902 - INFO - ============================================================
+2025-10-05 19:25:32,353 - ERROR - ❌ Generation 16 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:32,354 - INFO - ⏱️  Generation time: 1.5s
+2025-10-05 19:25:33,355 - INFO - 
+============================================================
+2025-10-05 19:25:33,355 - INFO - 🧬 Generation 17/10000
+2025-10-05 19:25:33,355 - INFO - ============================================================
+2025-10-05 19:25:35,132 - ERROR - ❌ Generation 17 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:35,133 - INFO - ⏱️  Generation time: 1.8s
+2025-10-05 19:25:36,136 - INFO - 
+============================================================
+2025-10-05 19:25:36,136 - INFO - 🧬 Generation 18/10000
+2025-10-05 19:25:36,136 - INFO - ============================================================
+2025-10-05 19:25:37,504 - ERROR - ❌ Generation 18 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:37,504 - INFO - ⏱️  Generation time: 1.4s
+2025-10-05 19:25:38,505 - INFO - 
+============================================================
+2025-10-05 19:25:38,506 - INFO - 🧬 Generation 19/10000
+2025-10-05 19:25:38,506 - INFO - ============================================================
+2025-10-05 19:25:40,019 - ERROR - ❌ Generation 19 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:40,031 - INFO - ⏱️  Generation time: 1.5s
+2025-10-05 19:25:41,035 - INFO - 
+============================================================
+2025-10-05 19:25:41,035 - INFO - 🧬 Generation 20/10000
+2025-10-05 19:25:41,035 - INFO - ============================================================
+2025-10-05 19:25:42,696 - ERROR - ❌ Generation 20 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:42,697 - INFO - ⏱️  Generation time: 1.7s
+2025-10-05 19:25:43,698 - INFO - 
+============================================================
+2025-10-05 19:25:43,698 - INFO - 🧬 Generation 21/10000
+2025-10-05 19:25:43,698 - INFO - ============================================================
+2025-10-05 19:25:45,212 - ERROR - ❌ Generation 21 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:45,213 - INFO - ⏱️  Generation time: 1.5s
+2025-10-05 19:25:46,214 - INFO - 
+============================================================
+2025-10-05 19:25:46,214 - INFO - 🧬 Generation 22/10000
+2025-10-05 19:25:46,214 - INFO - ============================================================
+2025-10-05 19:25:47,017 - ERROR - ❌ Generation 22 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:47,018 - INFO - ⏱️  Generation time: 0.8s
+2025-10-05 19:25:48,019 - INFO - 
+============================================================
+2025-10-05 19:25:48,019 - INFO - 🧬 Generation 23/10000
+2025-10-05 19:25:48,019 - INFO - ============================================================
+2025-10-05 19:25:49,741 - ERROR - ❌ Generation 23 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:49,742 - INFO - ⏱️  Generation time: 1.7s
+2025-10-05 19:25:50,743 - INFO - 
+============================================================
+2025-10-05 19:25:50,743 - INFO - 🧬 Generation 24/10000
+2025-10-05 19:25:50,743 - INFO - ============================================================
+2025-10-05 19:25:52,887 - ERROR - ❌ Generation 24 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:52,888 - INFO - ⏱️  Generation time: 2.1s
+2025-10-05 19:25:53,889 - INFO - 
+============================================================
+2025-10-05 19:25:53,889 - INFO - 🧬 Generation 25/10000
+2025-10-05 19:25:53,889 - INFO - ============================================================
+2025-10-05 19:25:55,965 - ERROR - ❌ Generation 25 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:55,966 - INFO - ⏱️  Generation time: 2.1s
+2025-10-05 19:25:56,967 - INFO - 
+============================================================
+2025-10-05 19:25:56,967 - INFO - 🧬 Generation 26/10000
+2025-10-05 19:25:56,967 - INFO - ============================================================
+2025-10-05 19:25:58,348 - ERROR - ❌ Generation 26 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:25:58,349 - INFO - ⏱️  Generation time: 1.4s
+2025-10-05 19:25:59,350 - INFO - 
+============================================================
+2025-10-05 19:25:59,350 - INFO - 🧬 Generation 27/10000
+2025-10-05 19:25:59,350 - INFO - ============================================================
+2025-10-05 19:26:01,520 - ERROR - ❌ Generation 27 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:01,520 - INFO - ⏱️  Generation time: 2.2s
+2025-10-05 19:26:02,522 - INFO - 
+============================================================
+2025-10-05 19:26:02,522 - INFO - 🧬 Generation 28/10000
+2025-10-05 19:26:02,522 - INFO - ============================================================
+2025-10-05 19:26:04,166 - ERROR - ❌ Generation 28 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:04,167 - INFO - ⏱️  Generation time: 1.6s
+2025-10-05 19:26:05,168 - INFO - 
+============================================================
+2025-10-05 19:26:05,168 - INFO - 🧬 Generation 29/10000
+2025-10-05 19:26:05,168 - INFO - ============================================================
+2025-10-05 19:26:06,974 - ERROR - ❌ Generation 29 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:06,975 - INFO - ⏱️  Generation time: 1.8s
+2025-10-05 19:26:07,979 - INFO - 
+============================================================
+2025-10-05 19:26:07,979 - INFO - 🧬 Generation 30/10000
+2025-10-05 19:26:07,979 - INFO - ============================================================
+2025-10-05 19:26:10,790 - ERROR - ❌ Generation 30 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:10,791 - INFO - ⏱️  Generation time: 2.8s
+2025-10-05 19:26:11,791 - INFO - 
+============================================================
+2025-10-05 19:26:11,791 - INFO - 🧬 Generation 31/10000
+2025-10-05 19:26:11,791 - INFO - ============================================================
+2025-10-05 19:26:13,838 - ERROR - ❌ Generation 31 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:13,838 - INFO - ⏱️  Generation time: 2.0s
+2025-10-05 19:26:14,839 - INFO - 
+============================================================
+2025-10-05 19:26:14,839 - INFO - 🧬 Generation 32/10000
+2025-10-05 19:26:14,839 - INFO - ============================================================
+2025-10-05 19:26:18,318 - ERROR - ❌ Generation 32 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:18,319 - INFO - ⏱️  Generation time: 3.5s
+2025-10-05 19:26:19,319 - INFO - 
+============================================================
+2025-10-05 19:26:19,319 - INFO - 🧬 Generation 33/10000
+2025-10-05 19:26:19,319 - INFO - ============================================================
+2025-10-05 19:26:22,105 - ERROR - ❌ Generation 33 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:22,105 - INFO - ⏱️  Generation time: 2.8s
+2025-10-05 19:26:23,106 - INFO - 
+============================================================
+2025-10-05 19:26:23,107 - INFO - 🧬 Generation 34/10000
+2025-10-05 19:26:23,107 - INFO - ============================================================
+2025-10-05 19:26:25,400 - ERROR - ❌ Generation 34 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:25,400 - INFO - ⏱️  Generation time: 2.3s
+2025-10-05 19:26:26,402 - INFO - 
+============================================================
+2025-10-05 19:26:26,402 - INFO - 🧬 Generation 35/10000
+2025-10-05 19:26:26,402 - INFO - ============================================================
+2025-10-05 19:26:28,536 - ERROR - ❌ Generation 35 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:28,536 - INFO - ⏱️  Generation time: 2.1s
+2025-10-05 19:26:29,537 - INFO - 
+============================================================
+2025-10-05 19:26:29,537 - INFO - 🧬 Generation 36/10000
+2025-10-05 19:26:29,537 - INFO - ============================================================
+2025-10-05 19:26:32,531 - ERROR - ❌ Generation 36 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:32,532 - INFO - ⏱️  Generation time: 3.0s
+2025-10-05 19:26:33,535 - INFO - 
+============================================================
+2025-10-05 19:26:33,535 - INFO - 🧬 Generation 37/10000
+2025-10-05 19:26:33,535 - INFO - ============================================================
+2025-10-05 19:26:36,678 - ERROR - ❌ Generation 37 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:36,679 - INFO - ⏱️  Generation time: 3.1s
+2025-10-05 19:26:37,680 - INFO - 
+============================================================
+2025-10-05 19:26:37,680 - INFO - 🧬 Generation 38/10000
+2025-10-05 19:26:37,680 - INFO - ============================================================
+2025-10-05 19:26:40,479 - ERROR - ❌ Generation 38 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:40,480 - INFO - ⏱️  Generation time: 2.8s
+2025-10-05 19:26:41,483 - INFO - 
+============================================================
+2025-10-05 19:26:41,483 - INFO - 🧬 Generation 39/10000
+2025-10-05 19:26:41,483 - INFO - ============================================================
+2025-10-05 19:26:44,813 - ERROR - ❌ Generation 39 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:44,813 - INFO - ⏱️  Generation time: 3.3s
+2025-10-05 19:26:45,814 - INFO - 
+============================================================
+2025-10-05 19:26:45,815 - INFO - 🧬 Generation 40/10000
+2025-10-05 19:26:45,815 - INFO - ============================================================
+2025-10-05 19:26:49,679 - ERROR - ❌ Generation 40 failed: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/root/darwin-engine-intelligence/darwin_main/darwin_runner_darwinacci.py", line 168, in run
+    champion = self.engine.run(max_cycles=5)  # 5 cycles per generation
+  File "/root/darwinacci_omega/core/engine.py", line 168, in run
+    sup=self.arena.superpose()
+  File "/root/darwinacci_omega/core/champion.py", line 30, in superpose
+    for k in keys: out[k]+= c.genome.get(k,0.0)*wi
+TypeError: can't multiply sequence by non-int of type 'float'
+2025-10-05 19:26:49,679 - INFO - ⏱️  Generation time: 3.9s
+2025-10-05 19:26:50,682 - INFO - 
+============================================================
+2025-10-05 19:26:50,683 - INFO - 🧬 Generation 41/10000
+2025-10-05 19:26:50,683 - INFO - ============================================================

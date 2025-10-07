@@ -1,0 +1,213 @@
+{
+  "round": 2,
+  "generation": 0,
+  "round_time": 0.04767894744873047,
+  "neurons_count": 10,
+  "total_params": 181,
+  "births_total": 2,
+  "deaths_total": 0,
+  "extinctions_total": 0,
+  "train_loss": 3.3665554881095887,
+  "val_loss_fp32": 2.969094467163086,
+  "val_loss_quant": 3.2997810363769533,
+  "death_results": {
+    "evaluations": [
+      {
+        "neuron_idx": 0,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.541881721496582,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 1,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.528047402381897,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 2,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.5304606513977052,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 3,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.5273415784835817,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 4,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.540889232635498,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 5,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.530234001159668,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 6,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.5097258143424988,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 7,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.5283091669082641,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.8058295249938965,
+        "age": 2,
+        "survival_rounds": 2
+      },
+      {
+        "neuron_idx": 8,
+        "passed": true,
+        "ia3_score": 1.0,
+        "consciousness": 0.3081543483734131,
+        "criteria": {
+          "adaptativo": true,
+          "autoevolutivo": true,
+          "autodidata": true,
+          "autonomo": true,
+          "autossuficiente": true,
+          "autoconstructivo": true,
+          "autosinaptico": true,
+          "autorecursivo": true,
+          "autoarquitetavel": true
+        },
+        "improvement": 0.0,
+        "age": 1,
+        "survival_rounds": 1
+      }
+    ],
+    "survivors": 9,
+    "casualties": 0,
+    "removed_count": 0,
+    "total_neurons_before": 9,
+    "total_neurons_after": 9
+  },
+  "dataset_info": {
+    "type": "synthetic",
+    "input_dim": 16,
+    "complexity": 2,
+    "target_bias": 0.46165722608566284
+  },
+  "ia3_score_avg": 1.0,
+  "consciousness_avg": 0.5050048796865675,
+  "survival_rate": 1.0,
+  "timestamp": "2025-09-22T19:06:37Z",
+  "unix_time": 1758567997.5254998
+}

@@ -1,0 +1,1894 @@
+✓ Incompletude Infinita carregada automaticamente
+INFO:DarwinConnector:🧬 Starting Darwin Evolver with Bridge integration
+INFO:SystemBridge:🌉 SystemBridge initialized for: darwin_evolver
+INFO:SystemBridge:📥 Subscriber connected: metrics @ port 5555
+INFO:SystemBridge:📤 Publisher bound: genome @ port 5556
+INFO:SystemBridge:✅ SystemBridge started: 1 subscriber threads
+INFO:SystemBridge:📌 Callback registered for topic: metrics
+INFO:DarwinConnector:🧬 Starting evolutionary loop...
+INFO:darwin_godelian_evolver:
+================================================================================
+INFO:darwin_godelian_evolver:🎯 EVOLUÇÃO: GÖDELIAN INCOMPLETENESS (Anti-Stagnation)
+INFO:darwin_godelian_evolver:================================================================================
+INFO:darwin_godelian_evolver:
+🧬 Geração 1/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.06411601833134573, 'sigma_threshold': 4.579817169364276, 'memory_length': 50, 'intervention_strength': 0.3306694613966679, 'multi_signal_weight': 0.7031486528242212}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09609800860349603, 'sigma_threshold': 1.1604124820587969, 'memory_length': 20, 'intervention_strength': 0.19880495615640426, 'multi_signal_weight': 0.768158262905986}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08288029656983974, 'sigma_threshold': 2.3974713519214093, 'memory_length': 5, 'intervention_strength': 0.29822553018765574, 'multi_signal_weight': 0.5564367888400313}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09194740637088068, 'sigma_threshold': 2.788088110304101, 'memory_length': 50, 'intervention_strength': 0.19412041936873647, 'multi_signal_weight': 1.2115673761088281}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.01936903568734248, 'sigma_threshold': 4.497080556993453, 'memory_length': 10, 'intervention_strength': 0.29815439344615324, 'multi_signal_weight': 0.8635784507171472}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0753540399755232, 'sigma_threshold': 1.4367832635814164, 'memory_length': 10, 'intervention_strength': 0.3248986348280777, 'multi_signal_weight': 1.0511770657166024}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.053686858165224206, 'sigma_threshold': 4.875719919227815, 'memory_length': 20, 'intervention_strength': 0.17409622872643038, 'multi_signal_weight': 1.276317233259764}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.049138181921115895, 'sigma_threshold': 4.820280314093153, 'memory_length': 10, 'intervention_strength': 0.20172058297141604, 'multi_signal_weight': 1.445126573943467}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.023682439442811284, 'sigma_threshold': 1.2860903806917396, 'memory_length': 10, 'intervention_strength': 0.21241960060244278, 'multi_signal_weight': 1.220877156779236}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.048534881705517764, 'sigma_threshold': 3.756226772611207, 'memory_length': 5, 'intervention_strength': 0.4320134931677616, 'multi_signal_weight': 1.3298323768789855}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07641632130645354, 'sigma_threshold': 1.9939016122211024, 'memory_length': 5, 'intervention_strength': 0.23599118532859495, 'multi_signal_weight': 0.6297295697249841}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07559433662293065, 'sigma_threshold': 1.473482772612658, 'memory_length': 50, 'intervention_strength': 0.3367975830049775, 'multi_signal_weight': 1.103739341786893}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 2/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.45344996071716165, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 2.571413501539889, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 50, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 3/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 2.9510111498433726, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 5, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.7707252394429804, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0350274800032358, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 1.9229053398080511, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 0.5131339069883328}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 4/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 1.9229053398080511, 'memory_length': 50, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 1.9229053398080511, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 5/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.3013990853821171}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 5, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 1.6508720459676094, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.551062885652138, 'memory_length': 10, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 3.1894788074703606, 'memory_length': 10, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 6/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.9167896752518748}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.671558153937023, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 7/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 2.571413501539889, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.571413501539889, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.7433982110440884, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 8/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 5, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 1.6508720459676094, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 5, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 10, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 3.376531428290738, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 9/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.1894788074703606, 'memory_length': 5, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.571537161316532, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.173960613434407}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.003849661242796911, 'sigma_threshold': 2.9510111498433726, 'memory_length': 5, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 10/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.3900736238844442}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 50, 'intervention_strength': 0.18266633695952617, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 11/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 5, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 1.6508720459676094, 'memory_length': 20, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.771391380044927, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 2.5718396202668488, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.571413501539889, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 0.9957857161550855}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 12/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.44801131693352125, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.414196864956743, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0569667028397198, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.218342324167596, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 13/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.9479809704907334, 'memory_length': 5, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 2.5845128475145223, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 4.354288696352046, 'memory_length': 5, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6042201588840677, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 14/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 1.9229053398080511, 'memory_length': 50, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 20, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 4.354288696352046, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 3.571537161316532, 'memory_length': 10, 'intervention_strength': 0.20976882510586603, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+🧬 Geração 15/15
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 1/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 2/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 3.571537161316532, 'memory_length': 50, 'intervention_strength': 0.22874967606325464, 'multi_signal_weight': 1.0719920646811951}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 3/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 4/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09742107361824436, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.6184319494463157}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 5/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 3.9479809704907334, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 6/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 7/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.47200596796597405, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 8/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02311064733545201, 'sigma_threshold': 2.9510111498433726, 'memory_length': 10, 'intervention_strength': 0.40662182494133525, 'multi_signal_weight': 1.126006405862206}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 9/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.038516224133457254, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.4594902525600316, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 10/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 11/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.02861481853559919, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 12/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 4.354288696352046, 'memory_length': 50, 'intervention_strength': 0.43880247628350877, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 13/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 14/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 15/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.030511243476724, 'memory_length': 50, 'intervention_strength': 0.41200584740797774, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 16/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 2.571413501539889, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 17/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.08613035089621981, 'sigma_threshold': 1.9229053398080511, 'memory_length': 10, 'intervention_strength': 0.10643468158332087, 'multi_signal_weight': 1.2392398055430949}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 18/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.002074596227848979, 'sigma_threshold': 1.6508720459676094, 'memory_length': 5, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 1.46140350241355}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 19/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.0024482604230650165, 'sigma_threshold': 1.6508720459676094, 'memory_length': 10, 'intervention_strength': 0.3679669647077354, 'multi_signal_weight': 0.8995927849045331}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   Avaliando indivíduo 20/20...
+INFO:darwin_godelian_evolver:   🔍 Gödelian Genome: {'delta_0': 0.07622623446335795, 'sigma_threshold': 3.9479809704907334, 'memory_length': 50, 'intervention_strength': 0.4256593256982717, 'multi_signal_weight': 1.436757940790213}
+INFO:darwin_godelian_evolver:   🔍 Detection Accuracy: 0.0000
+INFO:darwin_godelian_evolver:   🔍 False Positive Rate: 0.0000
+INFO:darwin_godelian_evolver:   🎯 Fitness: 0.0000
+INFO:darwin_godelian_evolver:
+   🏆 Melhor fitness: 0.0000
+INFO:darwin_godelian_evolver:   🔍 Genoma: {'delta_0': 0.09719425679823668, 'sigma_threshold': 3.1894788074703606, 'memory_length': 50, 'intervention_strength': 0.2187785664271297, 'multi_signal_weight': 0.9175935360744533}
+INFO:darwin_godelian_evolver:
+✅ Gödelian Evolution Complete!
+INFO:darwin_godelian_evolver:   Best fitness: 0.0000
+INFO:darwin_godelian_evolver:   Saved to: /root/darwin_evolved/godelian_best_evolved.json
+INFO:DarwinConnector:📡 Publishing best genome to bridge...
+INFO:DarwinConnector:✅ Darwin evolution complete and published!
+INFO:DarwinConnector:👂 Listening for brain metrics...

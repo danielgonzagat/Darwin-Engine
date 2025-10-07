@@ -1,0 +1,256 @@
+{
+  "timestamp": "2025-10-03T12:02:08.788166",
+  "total_evolutions": 20,
+  "log": [
+    {
+      "system": "MNIST",
+      "generation": 1,
+      "best_fitness": 0.10068860000000002,
+      "best_genome": {
+        "hidden_size": 256,
+        "learning_rate": 0.005039656535487071,
+        "batch_size": 256,
+        "dropout": 0.3596038689683665,
+        "num_layers": 3
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 2,
+      "best_fitness": 0.103595,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 3,
+      "best_fitness": 0.14279499999999998,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.009048877941017901,
+        "batch_size": 64,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 4,
+      "best_fitness": 0.149895,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 5,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 6,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 7,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 8,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 9,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "MNIST",
+      "generation": 10,
+      "best_fitness": 0.158495,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.001775670886400815,
+        "batch_size": 128,
+        "dropout": 0.3184026397420491,
+        "num_layers": 2
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 1,
+      "best_fitness": 0.0824,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0003812107153167156,
+        "gamma": 0.9733481063905645,
+        "gae_lambda": 0.9396807711820095,
+        "clip_coef": 0.2286234819560734,
+        "entropy_coef": 0.015628777265187983
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 2,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 3,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 4,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 5,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 6,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 7,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 8,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 9,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    },
+    {
+      "system": "CartPole",
+      "generation": 10,
+      "best_fitness": 0.15280000000000002,
+      "best_genome": {
+        "hidden_size": 64,
+        "learning_rate": 0.0006286370762463933,
+        "gamma": 0.9781741044906171,
+        "gae_lambda": 0.9303712293652598,
+        "clip_coef": 0.18764863079703137,
+        "entropy_coef": 0.04647116225023506
+      }
+    }
+  ]
+}

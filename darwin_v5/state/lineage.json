@@ -1,0 +1,30 @@
+{
+  "id": "n17585106401850",
+  "birth_time": "2025-09-22T03:10:40.786272",
+  "generation": 0,
+  "hidden_dim": 4,
+  "act": "silu",
+  "param_hash": "a658936f9aa6eb5229a99296940b8197cbe75e5551a42afd159c870ea1288e57",
+  "evolution_steps": 1,
+  "architect_actions": [
+    {
+      "type": "activation_change",
+      "from": "tanh",
+      "to": "silu",
+      "timestamp": "2025-09-22T03:10:40.786453"
+    }
+  ],
+  "last_loss": 0.27626585960388184,
+  "trained_steps": 50,
+  "consciousness_score": 0.11250000000000002,
+  "survival_rounds": 0,
+  "total_mutations": 1,
+  "successful_mutations": 0,
+  "gate_values": [
+    1.2494920492172241,
+    1.1080517768859863,
+    1.2511415481567383,
+    1.2514387369155884
+  ],
+  "weight_norm": 3.0695362091064453
+}

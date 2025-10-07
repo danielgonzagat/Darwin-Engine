@@ -1,0 +1,11 @@
+{
+  "genome": {
+    "delta_0": 0.04003898236294836,
+    "sigma_threshold": 1.4895251365457312,
+    "memory_length": 20,
+    "intervention_strength": 0.2330418592024861,
+    "multi_signal_weight": 0.8344996956553623
+  },
+  "fitness": 0.5,
+  "generations": 15
+}
